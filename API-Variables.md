@@ -3,6 +3,10 @@
 ### Tuition
 | Description  | Variable Name |
 | ------------- | ------------- |
+|Year|year|
+|Course code|cip|
+|University|university|
+|Sector|sector|
 | Out of state tuition | oos_tuition|
 | Out of state fee | oos_fee|
 | In-state tuition | state_tuition|
