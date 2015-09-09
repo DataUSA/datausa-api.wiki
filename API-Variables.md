@@ -40,4 +40,40 @@
 | Enrolled Women|enrolled_women|
 
 ### Graduates
-* Total
+| Description  | Variable Name |
+| ------------- | ------------- |
+| Year | year|
+| University | university|
+| Course code|cip|
+| Degree type| degree|
+| [[Geography]] | geo_id|
+|Total graduates|grads_total|
+|Black men graduates|grads_black_men|
+|Multiracial graduates|grads_multi|
+||grads_white_women|
+||grads_hispanic_men|
+||grads_nonresident|
+||grads_native|
+||grads_hispanic|
+||grads_hawaiian|
+|Multiracial men graduates|grads_multi_men|
+||grads_black|
+||grads_native_women|
+|Multiracial women graduates|grads_multi_women|
+||grads_women|
+||grads_asian_women|
+||grads_unknown|
+||grads_hawaiian_men|
+||grads_hawaiian_women|
+||grads_asian|
+||grads_nonresident_women|
+||grads_unknown_men|
+||grads_native_men|
+||grads_asian_men|
+||grads_unknown_women|
+||grads_black_women|
+||grads_white_men|
+||grads_white|
+||grads_men|
+||grads_nonresident_men|
+||grads_hispanic_women|
