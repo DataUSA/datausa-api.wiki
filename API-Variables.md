@@ -9,6 +9,12 @@
 | In-state fee | state_fee|
 | In-district tuition | district_tuition|
 | In-district fee | district_fee|
+| State tuition (Graduate students) | state_tuition_grads|
+| District tuition (Graduate students) | district_tuition_grads|
+| Out of state tuition (Graduate students) | oss_tuition_grads|
+| State fee (Graduate students) | state_fee_grads|
+| District fee (Graduate students) | district_fee_grads|
+| Out of state fee (Graduate students) | oss_fee_grads|
 
 ### Enrollment
 | Description  | Variable Name |
