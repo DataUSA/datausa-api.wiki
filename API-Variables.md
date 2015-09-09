@@ -48,32 +48,32 @@
 | Degree type| degree|
 | [[Geography]] | geo_id|
 |Total graduates|grads_total|
+|Men graduates|grads_men|
+|Women graduates|grads_women|
 |Black men graduates|grads_black_men|
 |Multiracial graduates|grads_multi|
-||grads_white_women|
-||grads_hispanic_men|
-||grads_nonresident|
-||grads_native|
-||grads_hispanic|
-||grads_hawaiian|
+|White women graduates|grads_white_women|
+|Hispanic men graduates|grads_hispanic_men|
+|Non-resident graduates|grads_nonresident|
+|Native American graduates|grads_native|
+|Hispanic graduates|grads_hispanic|
+|Hawaiian and Pacific Islander graduates|grads_hawaiian|
 |Multiracial men graduates|grads_multi_men|
-||grads_black|
-||grads_native_women|
+|Black graduates|grads_black|
+|Native women graduates|grads_native_women|
 |Multiracial women graduates|grads_multi_women|
-||grads_women|
-||grads_asian_women|
-||grads_unknown|
-||grads_hawaiian_men|
-||grads_hawaiian_women|
-||grads_asian|
-||grads_nonresident_women|
-||grads_unknown_men|
-||grads_native_men|
-||grads_asian_men|
-||grads_unknown_women|
-||grads_black_women|
-||grads_white_men|
-||grads_white|
-||grads_men|
-||grads_nonresident_men|
-||grads_hispanic_women|
+|Asian women graduates|grads_asian_women|
+|Unknown race graduates|grads_unknown|
+|Hawaiian men graduates|grads_hawaiian_men|
+|Hawaiian women graduates|grads_hawaiian_women|
+|Asian graduates|grads_asian|
+|Non-resident women graduates|grads_nonresident_women|
+|Unknown race men graduates|grads_unknown_men|
+|Native American men graduates|grads_native_men|
+|Asian men graduates|grads_asian_men|
+|Unknown race women graduates|grads_unknown_women|
+|Black women graduates|grads_black_women|
+|White men graduates|grads_white_men|
+|White graduates|grads_white|
+|Non-resident men graduates|grads_nonresident_men|
+|Hispanic women graduates|grads_hispanic_women|
