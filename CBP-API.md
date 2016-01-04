@@ -12,5 +12,5 @@
 |emp_nf|Number of employees noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
 
 # Example:
-Number of employees by industry, by state:
+Number of employees by top-level industry, by state:
 * http://db.datausa.io/api/?show=geo,naics&sumlevel=state,0&required=emp
