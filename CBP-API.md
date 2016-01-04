@@ -13,4 +13,4 @@
 
 # Example:
 Number of employees by industry, by state:
-http://db.datausa.io/api/?show=geo,naics&sumlevel=state,0&required=emp
+* http://db.datausa.io/api/?show=geo,naics&sumlevel=state,0&required=emp
