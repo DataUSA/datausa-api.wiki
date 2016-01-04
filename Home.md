@@ -1,4 +1,4 @@
-* [[IPEDS API Variables]]
+* [[IPEDS API]]
 * [[ACS PUMS API]]
 * [[ACS API]]
 * [[ONET API]]
