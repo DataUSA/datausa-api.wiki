@@ -4,9 +4,9 @@
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
-|Course code|cip|
-|University|university|
-|Sector|sector|
+|[[Course code]]|cip|
+|[[University]]|university|
+|[[Sector]]|sector|
 | Out of state tuition | oos_tuition|
 | Out of state fee | oos_fee|
 | In-state tuition | state_tuition|
@@ -24,7 +24,7 @@
 | Description  | Variable Name |
 | ------------- | ------------- |
 | Year | year|
-| University | university|
+| [[University]] | university|
 | [[Geography]] | geo_id|
 | Enrolled Non-residents|enrolled_nonresident|
 | Enrolled Hawaiian|enrolled_hawaiian|
@@ -43,9 +43,9 @@
 | Description  | Variable Name |
 | ------------- | ------------- |
 | Year | year|
-| University | university|
-| Course code|cip|
-| Degree type| degree|
+| [[University]] | university|
+| [[Course code]]|cip|
+| [[Degree type]]| degree|
 | [[Geography]] | geo_id|
 |Total graduates|grads_total|
 |Men graduates|grads_men|
