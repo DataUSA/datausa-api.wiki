@@ -43,7 +43,9 @@ Here are the breakdown tables available and example API calls:
 * Year, Geography
   * http://db.datausa.io/api/?show=geo&sumlevel=state&required=avg_wage
 * Year, Geography, Birthplace
+  * http://db.datausa.io/api/?show=geo,birthplace&sumlevel=state,all&required=num_ppl
 * Year, Geography, Course
+  * http://db.datausa.io/api/?show=cip&sumlevel=all&required=num_ppl&geo=04000US25
 * Year, Geography, Degree
 * Year, Geography, Industry
 * Year, Geography, Industry, Occupation
