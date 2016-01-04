@@ -55,3 +55,12 @@ Here are tables that are available:
 * Year, Industry, Occupation, Sex
 * Year, Industry, Race
 * Year, Industry, Sex
+* Year, Industry, Wage Bin
+* Year, Occupation
+* Year, Occupation, Age, Sex
+* Year, Occupation, Course
+* Year, Occupation, Course, Degree
+* Year, Occupation, Degree
+* Year, Occupation, Race
+* Year, Occupation, Sex
+* Year, Occupation, Wage Bin
