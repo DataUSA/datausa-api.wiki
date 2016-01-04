@@ -33,3 +33,10 @@ Here are tables that are available:
 * Year, Course
 * Year, Course, Age
 * Year, Course, Birthplace
+* Year, Course, Degree
+* Year, Course, Sector
+* Year, Geography
+* Year, Geography, Birthplace
+* Year, Geography, Course
+* Year, Geography, Degree
+* Year, Geography
