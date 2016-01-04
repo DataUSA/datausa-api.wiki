@@ -28,11 +28,16 @@ Every ACS PUMS table supports querying the following values:
 |avg_age_ft_moe|Average age margin of error full-time employees|
 |avg_age_pt_moe|Average age margin of error part-time employees|
 
-Here are tables that are available:
+Here are the breakdown tables available and example API calls:
+
 * Year, Age
-* Year, Course
-* Year, Course, Age
+  * http://db.datausa.io/api/?show=age&sumlevel=all&required=avg_wage
+* Year, CIP Course
+  * http://db.datausa.io/api/?show=cip&sumlevel=all&required=avg_wage
+* Year, CIP Course, Age
+  * http://db.datausa.io/api/?show=age,cip&sumlevel=all,all&required=avg_wage 
 * Year, Course, Birthplace
+  * http://db.datausa.io/api/?show=birthplace&sumlevel=all&required=avg_wage&cip=40 
 * Year, Course, Degree
 * Year, Course, Sector
 * Year, Geography
