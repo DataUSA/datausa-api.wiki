@@ -39,4 +39,19 @@ Here are tables that are available:
 * Year, Geography, Birthplace
 * Year, Geography, Course
 * Year, Geography, Degree
-* Year, Geography
+* Year, Geography, Industry
+* Year, Geography, Industry, Occupation
+* Year, Geography, Occupation
+* Year, Geography, Occupation, Race
+* Year, Geography, Occupation, Sex
+* Year, Geography, Race
+* Year, Geography, Sex
+* Year, Geography, Wage Bin
+* Year, Industry
+* Year, Industry, Course
+* Year, Industry, Degree
+* Year, Industry, Occupation
+* Year, Industry, Occupation, Race
+* Year, Industry, Occupation, Sex
+* Year, Industry, Race
+* Year, Industry, Sex
