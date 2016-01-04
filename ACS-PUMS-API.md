@@ -7,6 +7,8 @@ Every ACS PUMS table supports querying the following values:
 |Name|Description|
 |---|---|
 |num_records|The number of PUMS records collapsed to generate the estimate|
+|num_records_ft|The number of full-time records collapsed to generate the estimate|
+|num_records_pt|The number of part-time records collapsed to generate the estimate|
 |avg_wage|Average wage estimate|
 |avg_wage_ft|Average wage full-time employees estimate|
 |avg_wage_pt|Average wage part-time employees estimate|
@@ -19,8 +21,12 @@ Every ACS PUMS table supports querying the following values:
 |num_ppl_moe|Estimated number of people margin of error|
 |num_ppl_ft_moe|Estimated number of people full-time margin of error|
 |num_ppl_pt_moe|Estimated number of people part-time margin of error|
-
-
+|avg_age|Average age estimate|
+|avg_age_ft|Average age full-time employees estimate|
+|avg_age_pt|Average age part-time employees estimate|
+|avg_age_moe|Average age margin of error|
+|avg_age_ft_moe|Average age margin of error full-time employees|
+|avg_age_pt_moe|Average age margin of error part-time employees|
 
 Here are tables that are available:
 * Year, Age
