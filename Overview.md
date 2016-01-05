@@ -1,0 +1,12 @@
+# Introduction
+
+The DataUSA API allows users to access slices of data across multiple government sources. Data is available in both JSON and CSV formats. 
+
+
+# Using the API
+
+Let's breakdown an example API call:
+
+    http://db.datausa.io/api/?**show**=cip&**sumlevel**=all
+
+In its most basic form, all API calls required two parameters: a show variable and a sumlevel variable. In this example we are showing "cip" (aka CIP, Classification of Instructional Programs) across all sumlevels. CIP codes are available at four basic sumlevels: 0 (high level), 1, 2 (most detailed) and all (0, 1 and 2).
