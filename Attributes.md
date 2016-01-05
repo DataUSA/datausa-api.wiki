@@ -8,7 +8,7 @@ The majority of the data sets contains numeric data, but for visualization purpo
 * Occupation (soc)
 
 
-## Course
+## Course (cip)
 
 Courses
 
