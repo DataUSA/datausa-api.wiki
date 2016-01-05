@@ -26,3 +26,28 @@ Supported sumlevels:
 - 2-digit (_In ACS PUMS data only 2-digit data is available._)
 - 4-digit
 - 6-digit
+
+# Geography (geo)
+
+Geographies represent the spatial extent of associated data. 
+
+To access all course attributes:
+
+    http://db.datausa.io/attrs/geo/
+
+or to access attribute data on a particular geo code
+
+    http://db.datausa.io/attrs/geo/04000US25/
+
+Supported sumlevels in ACS data:
+- Nation
+- State
+- County
+- Place
+- Metro Area
+- Tract
+
+Supported sumlevels in ACS PUMS data:
+- Nation
+- State
+- PUMA (Public Use Microdata Area)
