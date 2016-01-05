@@ -15,6 +15,6 @@ Courses
 Courses represent instructional programs and can be found in both IPEDS and ACS PUMS data. 
 
 Supported sumlevels:
-- 2-digit _In ACS PUMS data only 2-digit data is available._
+- 2-digit (_In ACS PUMS data only 2-digit data is available._)
 - 4-digit
 - 6-digit
