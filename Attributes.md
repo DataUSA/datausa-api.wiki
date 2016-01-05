@@ -39,23 +39,6 @@ or to access attribute data on a particular geo code
 
     http://db.datausa.io/attrs/geo/04000US25/
 
-Supported sumlevels in ACS data:
-- Nation
-- State
-- County
-- Metro Area
-- Place
-- PUMA (Public Use Microdata Area)
-- Tract
+To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
 
-Supported sumlevels in ACS PUMS data:
-- Nation
-- State
-- PUMA (Public Use Microdata Area)
-
-Supported sumlevels in IPEDS data:
-- Nation
-- State
-- County
-- Place
-- PUMA (Public Use Microdata Area)
+    http://db.datausa.io/api/logic/?show=geo&sumlevel=all
