@@ -2,7 +2,9 @@
 
 The majority of the data sets contains numeric data, but for visualization purposes, rich attribute data is helpful for explaining the nature of the data. For example, when looking at the courses (CIP codes) offered it is helpful to know the name of the course, or retrieve the icon image for the course. These types of data we refer to as attributes. Below are the list of highlighted attributes (for the full list, [see here](http://db.datausa.io/attrs/list/).
 
-* soc
-* cip
-* naics
-* geo
+* Course (cip)
+* Geography (geo)
+* Industry naics
+* Occupation (soc)
+
+
