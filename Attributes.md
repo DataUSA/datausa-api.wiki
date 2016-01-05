@@ -32,9 +32,7 @@ To see the full list of tables that include course attribute data and their supp
 
 # Geography (geo)
 
-Geographies represent the spatial extent of associated data. 
-
-To access all course attributes:
+To access all geographic attributes:
 
 * http://db.datausa.io/attrs/geo/
 
@@ -47,9 +45,7 @@ To see the full list of tables that include geographic attribute data and their 
 
 # Industry (naics)
 
-Geographies represent the spatial extent of associated data. 
-
-To access all course attributes:
+To access all industry attributes:
 
 * http://db.datausa.io/attrs/naics/
 
@@ -59,3 +55,16 @@ or to access attribute data on a particular naics code
 
 To see the full list of tables that include industry attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=naics&sumlevel=all
+
+# Occupation (soc)
+
+To access all occupation attributes:
+
+* http://db.datausa.io/attrs/soc/
+
+or to access attribute data on a particular naics code
+
+* http://db.datausa.io/attrs/soc/110000/
+
+To see the full list of tables that include occupation attribute data and their supported sumlevels, visit:
+* http://db.datausa.io/api/logic/?show=soc&sumlevel=all
