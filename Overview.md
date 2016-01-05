@@ -18,3 +18,7 @@ If we only want the high level CIP codes, we could ask for:
 If we look at the response, we are receiveing many columns. If we are only interested an a particular column we can ask for just that:
 
     http://db.datausa.io/api/?show=cip&sumlevel=2&required=grads_total
+
+If we want multiple columns, we can provide a comma-separated list to required:
+
+    http://db.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
