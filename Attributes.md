@@ -27,6 +27,9 @@ Supported sumlevels:
 - 4-digit
 - 6-digit
 
+To see the full list of tables that include course attribute data and their supported sumlevels, visit:
+* http://db.datausa.io/api/logic/?show=cip&sumlevel=all
+
 # Geography (geo)
 
 Geographies represent the spatial extent of associated data. 
