@@ -7,10 +7,10 @@ The DataUSA API allows users to access slices of data across multiple government
 
 Let's breakdown an example API call:
 
-    http://db.datausa.io/api/?**show**=cip&**sumlevel**=all
+    http://db.datausa.io/api/?show=cip&sumlevel=all
 
 In its most basic form, all API calls required two parameters: a show variable and a sumlevel variable. In this example we are showing "cip" (aka CIP, Classification of Instructional Programs) across all sumlevels. CIP codes are available at four basic sumlevels: 2-digit (high level), 4 digit, 6-digit (most detailed) and all (2, 4 and 6).
 
 If we only want the high level CIP codes, we could ask for:
 
-    http://db.datausa.io/api/?**show**=cip&**sumlevel**=2
+    http://db.datausa.io/api/?show=cip&sumlevel=2
