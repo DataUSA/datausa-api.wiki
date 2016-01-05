@@ -16,11 +16,11 @@ Courses represent instructional programs and can be found in both IPEDS and ACS 
 
 To access all course attributes:
 
-    http://db.datausa.io/attrs/cip/
+* http://db.datausa.io/attrs/cip/
 
 or to access attribute data on a particular CIP code
 
-    http://db.datausa.io/attrs/cip/40/
+* http://db.datausa.io/attrs/cip/40/
 
 Supported sumlevels:
 - 2-digit (_In ACS PUMS data only 2-digit data is available._)
@@ -33,12 +33,11 @@ Geographies represent the spatial extent of associated data.
 
 To access all course attributes:
 
-    http://db.datausa.io/attrs/geo/
+* http://db.datausa.io/attrs/geo/
 
 or to access attribute data on a particular geo code
 
-    http://db.datausa.io/attrs/geo/04000US25/
+* http://db.datausa.io/attrs/geo/04000US25/
 
 To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
-
-    http://db.datausa.io/api/logic/?show=geo&sumlevel=all
+* http://db.datausa.io/api/logic/?show=geo&sumlevel=all
