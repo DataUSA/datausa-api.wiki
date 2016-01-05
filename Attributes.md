@@ -44,3 +44,18 @@ or to access attribute data on a particular geo code
 
 To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=geo&sumlevel=all
+
+# Industry (naics)
+
+Geographies represent the spatial extent of associated data. 
+
+To access all course attributes:
+
+* http://db.datausa.io/attrs/naics/
+
+or to access attribute data on a particular naics code
+
+* http://db.datausa.io/attrs/naics/111/
+
+To see the full list of tables that include industry attribute data and their supported sumlevels, visit:
+* http://db.datausa.io/api/logic/?show=naics&sumlevel=all
