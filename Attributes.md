@@ -14,6 +14,14 @@ Courses
 
 Courses represent instructional programs and can be found in both IPEDS and ACS PUMS data. 
 
+To access all course attributes:
+
+    http://db.datausa.io/attrs/cip/
+
+or to access attribute data on a particular CIP code
+
+    http://db.datausa.io/attrs/cip/40/
+
 Supported sumlevels:
 - 2-digit (_In ACS PUMS data only 2-digit data is available._)
 - 4-digit
