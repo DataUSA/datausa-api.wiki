@@ -43,11 +43,19 @@ Supported sumlevels in ACS data:
 - Nation
 - State
 - County
-- Place
 - Metro Area
+- Place
+- PUMA (Public Use Microdata Area)
 - Tract
 
 Supported sumlevels in ACS PUMS data:
 - Nation
 - State
+- PUMA (Public Use Microdata Area)
+
+Supported sumlevels in IPEDS data:
+- Nation
+- State
+- County
+- Place
 - PUMA (Public Use Microdata Area)
