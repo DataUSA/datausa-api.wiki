@@ -55,9 +55,13 @@ Here are the breakdown tables available and example API calls:
 * Year, Geography, Occupation
   * http://db.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&soc=110000
 * Year, Geography, Occupation, Race
+  * http://db.datausa.io/api/?show=geo,race&sumlevel=state,all&required=num_ppl&soc=110000
 * Year, Geography, Occupation, Sex
+  * http://db.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl&soc=110000
 * Year, Geography, Race
+  * http://db.datausa.io/api/?show=geo,race&sumlevel=state,all&required=num_ppl
 * Year, Geography, Sex
+  * http://db.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl
 * Year, Geography, Wage Bin
 * Year, Industry
 * Year, Industry, Course
