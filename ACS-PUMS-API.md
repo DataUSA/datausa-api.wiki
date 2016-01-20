@@ -63,14 +63,23 @@ Here are the breakdown tables available and example API calls:
 * Year, Geography, Sex
   * http://db.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl
 * Year, Geography, Wage Bin
+  * http://db.datausa.io/api/?show=geo,wage_bin&sumlevel=state,all&required=num_ppl
 * Year, Industry
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl
 * Year, Industry, Course
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&cip=40
 * Year, Industry, Degree
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&degree=19
 * Year, Industry, Occupation
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000
 * Year, Industry, Occupation, Race
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000&race=1
 * Year, Industry, Occupation, Sex
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000&sex=1
 * Year, Industry, Race
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&race=1
 * Year, Industry, Sex
+  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&sex=1
 * Year, Industry, Wage Bin
 * Year, Occupation
 * Year, Occupation, Age, Sex
