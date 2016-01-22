@@ -23,6 +23,8 @@ If we want multiple columns, we can provide a comma-separated list to required:
 
     http://db.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
 
-To download the data as a CSV:
+## Download data as CSV 
+
+To download the data as a CSV, simply add csv into the URL as follows:
 
     http://db.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_women
