@@ -2,12 +2,26 @@
 
 The majority of the data sets contains numeric data, but for visualization purposes, rich attribute data is helpful for explaining the nature of the data. For example, when looking at the courses (CIP codes) offered it is helpful to know the name of the course, or retrieve the icon image for the course. These types of data we refer to as attributes. Below are the list of highlighted attributes.
 
-* Course (cip)
 * Geography (geo)
+* Course (cip)
 * Industry naics
 * Occupation (soc)
 
+## Geography (geo)
 
+To access all geographic attributes:
+
+* http://db.datausa.io/attrs/geo/
+
+or to access attribute data on a particular geo code
+
+* http://db.datausa.io/attrs/geo/04000US25/
+
+To view only states you may use:
+* http://db.datausa.io/attrs/geo/?sumlevel=state
+
+To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
+* http://db.datausa.io/api/logic/?show=geo&sumlevel=all
 ## Course (cip)
 
 Courses
@@ -27,21 +41,11 @@ Supported sumlevels:
 - 4-digit
 - 6-digit
 
+
 To see the full list of tables that include course attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=cip&sumlevel=all
 
-# Geography (geo)
 
-To access all geographic attributes:
-
-* http://db.datausa.io/attrs/geo/
-
-or to access attribute data on a particular geo code
-
-* http://db.datausa.io/attrs/geo/04000US25/
-
-To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
-* http://db.datausa.io/api/logic/?show=geo&sumlevel=all
 
 # Industry (naics)
 
