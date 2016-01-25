@@ -85,7 +85,9 @@ Here are the breakdown tables available and example API calls:
 * Year, Occupation
   * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest
 * Year, Occupation, Course
+  * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest&cip=40
 * Year, Occupation, Course, Degree
+  * http://db.datausa.io/api/?show=soc,degree&sumlevel=0,all&year=latest&cip=40
 * Year, Occupation, Degree
 * Year, Occupation, Race
 * Year, Occupation, Sex
