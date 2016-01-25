@@ -22,6 +22,8 @@ To view only states you may use:
 
 To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=geo&sumlevel=all
+
+
 ## Course (cip)
 
 Courses
