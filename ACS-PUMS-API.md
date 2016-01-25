@@ -81,8 +81,9 @@ Here are the breakdown tables available and example API calls:
 * Year, Industry, Sex
   * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&sex=1
 * Year, Industry, Wage Bin
+  * http://db.datausa.io/api/?show=wage_bin,naics&sumlevel=all,0&year=latest
 * Year, Occupation
-* Year, Occupation, Age, Sex
+  * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest
 * Year, Occupation, Course
 * Year, Occupation, Course, Degree
 * Year, Occupation, Degree
