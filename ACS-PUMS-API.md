@@ -93,4 +93,6 @@ Here are the breakdown tables available and example API calls:
 * Year, Occupation, Race
   * http://db.datausa.io/api/?show=soc,race&sumlevel=0,all&year=latest
 * Year, Occupation, Sex
+  * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest&sex=1
 * Year, Occupation, Wage Bin
+  * http://db.datausa.io/api/?show=soc,wage_bin&sumlevel=0,all&year=latest
