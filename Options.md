@@ -6,3 +6,8 @@ For any data table API call you may use the following options:
 |---|---|---|
 |limit|Limit the number of rows returned|http://db.datausa.io/api/?show=naics&sumlevel=0&limit=1|
 |force|Force the use of a particular data table. Takes the form of schema_name.table_name|[/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5](http://db.datausa.io/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5)|
+
+
+
+### Getting latest/oldest year from dataset
+For any dataset that has a year component you may retrieve the latest year by using year=latest or year=oldest to get the newest or oldest year.
