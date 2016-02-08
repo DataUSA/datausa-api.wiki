@@ -18,4 +18,7 @@ Below are a list of the support data tables and variables for ACS:
 |Percentage of housing units that are Owner occupied|owner_occupied_housing_units|
 |Median property value| median_property_value|
 |Median property value, margin of error| median_property_value_moe|
+|Rank of population (for its sumlevel)|pop_rank|
+|Rank of income (for its sumlevel)|income_rank|
+
 ...
