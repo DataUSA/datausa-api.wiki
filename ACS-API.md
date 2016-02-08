@@ -20,5 +20,6 @@ Below are a list of the support data tables and variables for ACS:
 |Median property value, margin of error| median_property_value_moe|
 |Rank of population (for its sumlevel)|pop_rank|
 |Rank of income (for its sumlevel)|income_rank|
-
+|Percentage of population that are US citizen|us_citizens|
+|Percentage of population that speak a language other than English|non_eng_speakers_pct|
 ...
