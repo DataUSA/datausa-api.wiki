@@ -4,7 +4,7 @@
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
-|[[Course code]]|cip|
+|[Course code](https://github.com/DataUSA/datausa-api/wiki/Attributes#course-cip)|cip|
 |[[University]]|university|
 |[[Sector]]|sector|
 | Out of state tuition | oos_tuition|
