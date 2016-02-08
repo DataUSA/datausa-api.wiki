@@ -5,8 +5,8 @@
 | ------------- | ------------- |
 |Year|year|
 |[Course code](https://github.com/DataUSA/datausa-api/wiki/Attributes#course-cip)|cip|
-|[[University]]|university|
-|[[Sector]]|sector|
+|[University](https://github.com/DataUSA/datausa-api/wiki/Attributes#university)|university|
+|[Sector](https://github.com/DataUSA/datausa-api/wiki/Attributes#sector)|sector|
 | Out of state tuition | oos_tuition|
 | Out of state fee | oos_fee|
 | In-state tuition | state_tuition|
