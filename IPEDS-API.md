@@ -44,7 +44,7 @@
 | ------------- | ------------- |
 | Year | year|
 | [[University]] | university|
-| [[Course code]]|cip|
+| [Course code](https://github.com/DataUSA/datausa-api/wiki/Attributes#course-cip)|cip|
 | [[Degree type]]| degree|
 | [[Geography]] | geo_id|
 |Total graduates|grads_total|
