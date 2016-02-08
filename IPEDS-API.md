@@ -24,7 +24,7 @@
 | Description  | Variable Name |
 | ------------- | ------------- |
 | Year | year|
-| [[University]] | university|
+|[University](https://github.com/DataUSA/datausa-api/wiki/Attributes#university)|university|
 | [[Geography]] | geo_id|
 | Enrolled Non-residents|enrolled_nonresident|
 | Enrolled Hawaiian|enrolled_hawaiian|
@@ -43,7 +43,7 @@
 | Description  | Variable Name |
 | ------------- | ------------- |
 | Year | year|
-| [[University]] | university|
+|[University](https://github.com/DataUSA/datausa-api/wiki/Attributes#university)|university|
 | [Course code](https://github.com/DataUSA/datausa-api/wiki/Attributes#course-cip)|cip|
 | [[Degree type]]| degree|
 | [[Geography]] | geo_id|
