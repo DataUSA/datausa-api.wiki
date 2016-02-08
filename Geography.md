@@ -1,9 +1,25 @@
 Geographic data in DataUSA is available at the following levels:
 
-* Nation
-* State
-* PUMA
-* County
-* MSA
-* Place
-* Tract
+* Nation (nation)
+* State (state)
+* PUMA (puma)
+* County (county)
+* MSA (msa)
+* Place (place)
+* Tract (tract)
+
+## Typical Usage
+ 
+    http://db.datausa.io/api/?show=geo&sumlevel=county&required=pop&year=latest
+
+Here we are getting the population for all counties in the latest available year. To get all counties within a state, we can use:
+
+    http://db.datausa.io/api/?show=geo&sumlevel=county&required=pop&year=latest&where=geo:^05000US25
+
+Since the FIPS code for Massachusetts is 25, all counties within Massachusetts will have their IDs begin with 05000US25. Using `where=geo:^05000US25` tells the API to only return results where the Geo ID begins with 05000US25. 
+
+## Special API Usage
+We have also included a special mechanism for getting both the counties inside an MSA or the tracts inside a place. To do this you indicate `sumlevel=county` but **also specify the geo ID of an MSA** e.g. `geo=31000US10420`. The following API call returns all counties within the `31000US10420` MSA.
+
+http://nightly-api.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US10420&year=latest
+
