@@ -75,5 +75,14 @@ or to access attribute data on a particular naics code
 To see the full list of tables that include occupation attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=soc&sumlevel=all
 
+# University
+To access data on a university:
+* http://db.datausa.io/attrs/university/142115/
+
+# Sector
+To list all available education sectors:
+* http://db.datausa.io/attrs/sector
+
+
 ## List all Available Attributes
 * http://db.datausa.io/attrs/list/
