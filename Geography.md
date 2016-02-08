@@ -22,4 +22,3 @@ Since the FIPS code for Massachusetts is 25, all counties within Massachusetts w
 We have also included a special mechanism for getting both the counties inside an MSA or the tracts inside a place. To do this you indicate `sumlevel=county` but **also specify the geo ID of an MSA** e.g. `geo=31000US10420`. The following API call returns all counties within the `31000US10420` MSA.
 
 http://nightly-api.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US10420&year=latest
-
