@@ -8,12 +8,14 @@ Below are a list of the support data tables and variables for ACS:
 |Year|year|
 |[[Geography]]|geo|
 |?? Age|age|
-|Age, Margin of Error|age_moe|
+|Age, margin of error|age_moe|
 |Population|pop|
-|Population, Margin of Error|pop_moe|
+|Population, margin of error|pop_moe|
 |Percentage of population that are Non-US Citizens|non_us_citizens|
 |Mean Commute Time in Minutes|mean_commute_minutes|
 |Median Household?? Income|income|
 |Median Household?? Income, Margin of Error|income_moe|
 |Percentage of housing units that are Owner occupied|owner_occupied_housing_units|
+|Median property value| median_property_value|
+|Median property value, margin of error| median_property_value_moe|
 ...
