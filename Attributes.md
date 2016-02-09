@@ -24,6 +24,9 @@ To see the full list of tables that include geographic attribute data and their 
 * http://db.datausa.io/api/logic/?show=geo&sumlevel=all
 
 
+More more detail on the [[Geography]] attribute, visit the [[Geography]] page
+
+
 ## Course (cip)
 
 Courses
