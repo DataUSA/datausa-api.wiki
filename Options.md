@@ -6,6 +6,8 @@ For any data table API call you may use the following options:
 |---|---|---|
 |limit|Limit the number of rows returned|http://db.datausa.io/api/?show=naics&sumlevel=0&limit=1|
 |force|Force the use of a particular data table. Takes the form of schema_name.table_name|[/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5](http://db.datausa.io/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5)|
+|order|Column to use for ordering the resulting data array|
+|sort|Use desc for descending or asc for ascending sorting|
 
 
 
