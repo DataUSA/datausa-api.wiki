@@ -28,3 +28,4 @@ Here is how we would write that:
 |Description|Operator|Example Syntax|
 |----|----|----|
 |Greater than|>|[&where=num_ppl:>10000000](http://db.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:>10000000)|
+|Less than|<|[&where=num_ppl:<10000000](http://db.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:<10000000)|
