@@ -31,4 +31,4 @@ Here is how we would write that:
 |Less than|<|[&where=num_ppl:<10000000](http://db.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:<10000000)|
 |String starts with|^|[&where=naics:^23](http://db.datausa.io/api/?show=naics&sumlevel=0&where=naics:^23)|
 |String ends with|$ (placed after text)|[&where=naics:3$](http://db.datausa.io/api/?show=naics&sumlevel=0&where=naics:3$)|
-|Not equal (integer)|!|[&where=num_records:!4](http://db.datausa.io/api/?show=naics&sumlevel=0&where=num_records:!4)|
+|Not equal (integer)|!|[&where=year:!2014](http://db.datausa.io/api/?show=naics&sumlevel=0&where=year:!2014)|
