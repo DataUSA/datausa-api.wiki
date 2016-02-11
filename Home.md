@@ -1,6 +1,8 @@
 * [[Overview]]
     * [[Download data as CSV|Overview#Download data as csv]]
 * [[Attributes]]
+* [[Filtering the Data]]
+* [[Options]]
 * Dataset APIs
   * [[IPEDS API]]
   * [[ACS PUMS API]]
@@ -8,4 +10,3 @@
   * [[ONET API]]
   * [[BLS API]]
   * [[CBP API]]
-* [[Options]]
