@@ -32,3 +32,4 @@ Here is how we would write that:
 |String starts with|^|[&where=naics:^23](http://db.datausa.io/api/?show=naics&sumlevel=0&where=naics:^23)|
 |String ends with|$ (placed after text)|[&where=naics:3$](http://db.datausa.io/api/?show=naics&sumlevel=0&where=naics:3$)|
 |Not equal (integer)|!|[&where=avg_wage_rank:!1](http://db.datausa.io/api/?show=naics&sumlevel=0&where=avg_wage_rank:!1&order=avg_wage_rank&required=avg_wage_rank)|
+|Not equal (string)|str!|[&where=geo:str!04000US25](http://db.datausa.io/api/?show=geo&sumlevel=state&where=geo:str!04000US25)|
