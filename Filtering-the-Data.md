@@ -10,11 +10,17 @@ You could filter the results to only show data from NAICS code 23, by adding `&n
 
 This is true for any column: you may restrict API results to that column through strict equality by using **column_name**=**value**.
 
+
+
 ## Advanced Filtering
 
 Sometimes, however, you would like to filter not merely by equality but by other mechanisms. Using the **where** clause in an API call lets us express more complicated expressions. The basic syntax of using where is: &**where**=**column_name**:**condition**
 
-Here is an example:
+Let's say we wanted to filter the results to only show top-level industries containing more than an estimated 10M people in the workforce. 
+
+Here is how we would write that:
+
+    http://db.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:>10000000
 
 
 ### Table of Advanced Filters
