@@ -17,6 +17,7 @@ Sometimes, however, you would like to filter not merely by equality but by other
 Here is an example:
 
 
+### Table of Advanced Filters
 
 |Description|Operator|Example Syntax|
 |----|----|----|
