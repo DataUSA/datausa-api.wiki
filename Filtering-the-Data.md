@@ -14,4 +14,10 @@ This is true for any column: you may restrict API results to that column through
 
 Sometimes, however, you would like to filter not merely by equality but by other mechanisms. Using the **where** clause in an API call lets us express more complicated expressions. The basic syntax of using where is: &**where**=**column_name**:**condition**
 
-Here:
+Here is an example:
+
+
+
+|Description|Operator|Example Syntax|
+|----|----|----|
+|a|b|c|
