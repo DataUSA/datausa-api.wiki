@@ -15,6 +15,16 @@ DataUSA contains growth projects for industries and occupations from the Bureau 
 |emp_2012_thousands|Number of employees in 2012 (in thousands)|
 |emp_2022_thousands|Number of employees in 2022 (in thousands)|
 
+## CES Data
+|---|---|
+|year|Year|
+|naics|NAICS (industry) code|
+|employees_thousands|Employees (in thousands)|
+|avg_hrly_earnings|Average hourly earnings|
+|avg_wkly_hrs|Average weekly hours|
+
+
+
 ## Examples
 
 * http://db.datausa.io/api/?show=naics&sumlevel=all&naics=111&required=emp_2012_thousands
