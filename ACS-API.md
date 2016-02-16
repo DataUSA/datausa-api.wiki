@@ -103,6 +103,11 @@ Below are a list of the support data tables and variables for ACS:
 
 ## ygl_speakers
 ## ygo_med_earnings
+|Year|year|
+|[[Geography]]|geo|
+|[[ACS Occupation]]|acs_occ|
+|Median earnings| med_earnings |
+
 ## ygo_num_emp
 | Description  | Variable Name |
 | ------------- | ------------- |
