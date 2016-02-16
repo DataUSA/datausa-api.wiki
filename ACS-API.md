@@ -113,5 +113,4 @@ Below are a list of the support data tables and variables for ACS:
 |Number of male employees| num_emp_male |
 |Number of female employees| num_emp_female |
 |Number of employees [RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage)| num_emp_rca |
-
 |[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|num_emp_rca|
