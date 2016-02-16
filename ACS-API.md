@@ -85,14 +85,21 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|Number of owner-occupied households| households_owner_occupied |
-|Number of renter-occupied households| households_renter_occupied |
-|Number of households| households|
+|[[ACS Industry]]|acs_ind|
+
+|Number of employees| num_emp |
+|Number of num_emp_rca|RCA metric based on the number of employees in a given year and geography for a particular industry|
 
 ## yg_transport
+
 ## yg_travel_time
 ## yg_vehicles
 ## ygi_num_emp
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Number of owner-occupied households| households_owner_occupied |
 ## ygl_speakers
 ## ygo_med_earnings
 ## ygo_num_emp
