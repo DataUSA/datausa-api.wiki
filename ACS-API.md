@@ -23,3 +23,20 @@ Below are a list of the support data tables and variables for ACS:
 |Percentage of population that are US citizen|us_citizens|
 |Percentage of population that speak a language other than English|non_eng_speakers_pct|
 ...
+### yg_conflict
+### yg_income
+## yg_income_distribution
+## yg_nativity_age
+## yg_poverty
+## yg_poverty_race
+## yg_property_tax
+## yg_property_value
+## yg_race
+## yg_tenure
+## yg_transport
+## yg_travel_time
+## yg_vehicles
+## ygi_num_emp
+## ygl_speakers
+## ygo_med_earnings
+## ygo_num_emp
