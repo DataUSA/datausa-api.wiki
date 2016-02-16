@@ -102,6 +102,13 @@ Below are a list of the support data tables and variables for ACS:
 |[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|num_emp_rca|
 
 ## ygl_speakers
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|[[Language]]|language|
+|Number of speakers of the language| num_speakers |
+
 ## ygo_med_earnings
 | Description  | Variable Name |
 | ------------- | ------------- |
