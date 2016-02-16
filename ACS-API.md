@@ -53,23 +53,24 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|Number of people whose income is $10K or less|income_under10|
-|Number of people whose income is between $10-15K|income_10to15|
-|Number of people whose income is between $15-20K|income_15to20|
-|Number of people whose income is between $20-25K|income_20to25|
-|Number of people whose income is between $25-30K|income_25to30|
-|Number of people whose income is between $30-35K|income_30to35|
-|Number of people whose income is between $35-40K|income_35to40|
-|Number of people whose income is between $40-45K|income_40to45|
-|Number of people whose income is between $45-50K|income_45to50|
-|Number of people whose income is between $50-60K|income_50to60|
-|Number of people whose income is between $50-60K|income_50to60|
-|Number of people whose income is between $60-75K|income_60to75|
-|Number of people whose income is between $75-100K|income_75to100|
-|Number of people whose income is between $100-125K|income_100to125|
-|Number of people whose income is between $125-150K|income_125to150|
-|Number of people whose income is between $150-200K|income_150to200|
-|Number of people whose income is $200K+|income_200over|
+|Number of households whose income is $10K or less|income_under10|
+|Number of households whose income is between $10-15K|income_10to15|
+|Number of households whose income is between $15-20K|income_15to20|
+|Number of households whose income is between $20-25K|income_20to25|
+|Number of households whose income is between $25-30K|income_25to30|
+|Number of households whose income is between $30-35K|income_30to35|
+|Number of households whose income is between $35-40K|income_35to40|
+|Number of households whose income is between $40-45K|income_40to45|
+|Number of households whose income is between $45-50K|income_45to50|
+|Number of households whose income is between $50-60K|income_50to60|
+|Number of households whose income is between $50-60K|income_50to60|
+|Number of households whose income is between $60-75K|income_60to75|
+|Number of households whose income is between $75-100K|income_75to100|
+|Number of households whose income is between $100-125K|income_100to125|
+|Number of households whose income is between $125-150K|income_125to150|
+|Number of households whose income is between $150-200K|income_150to200|
+|Number of households whose income is $200K+|income_200over|
+|Total number of households|totalhouseholds|
 
 
 ## yg_nativity_age
@@ -78,7 +79,16 @@ Below are a list of the support data tables and variables for ACS:
 ## yg_property_tax
 ## yg_property_value
 ## yg_race
+
 ## yg_tenure
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Number of owner-occupied households| households_owner_occupied |
+|Number of renter-occupied households| households_renter_occupied |
+|Number of households| households|
+
 ## yg_transport
 ## yg_travel_time
 ## yg_vehicles
