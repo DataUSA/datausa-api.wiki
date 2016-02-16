@@ -16,6 +16,7 @@ DataUSA contains growth projects for industries and occupations from the Bureau 
 |emp_2022_thousands|Number of employees in 2022 (in thousands)|
 
 ## CES Data
+|Name|Description|
 |---|---|
 |year|Year|
 |naics|NAICS (industry) code|
