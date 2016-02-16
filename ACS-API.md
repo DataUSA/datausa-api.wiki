@@ -49,6 +49,7 @@ Below are a list of the support data tables and variables for ACS:
 |Median income for people of two or more|income_2ormore|
 
 ## yg_income_distribution
+| Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
