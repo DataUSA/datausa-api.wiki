@@ -99,7 +99,7 @@ Below are a list of the support data tables and variables for ACS:
 |Year|year|
 |[[Geography]]|geo|
 |Number of employees| num_emp |
-|Number of num_emp_rca|RCA metric based on the number of employees in a given year and geography for a particular industry|
+|The relative number of employees|RCA metric based on the number of employees in a given year and geography for a particular industry|
 
 ## ygl_speakers
 ## ygo_med_earnings
