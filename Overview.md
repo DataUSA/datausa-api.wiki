@@ -23,6 +23,9 @@ If we want multiple columns, we can provide a comma-separated list to required:
 
     http://db.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
 
+## Limitations
+The API mirrors the underlying aggregated table structure. Consequently, currently not all possible variables are available for simultaneous retrieval from the API. Check each dataset's table lists to understand supported variable combinations.
+
 ## Download data as CSV 
 
 To download the data as a CSV, simply add csv into the URL as follows:
