@@ -49,6 +49,12 @@ Below are a list of the support data tables and variables for ACS:
 |Median income for people of two or more|income_2ormore|
 
 ## yg_income_distribution
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Number of people whose income is between $100-125K|income_100to125|
+|Number of people whose income is between $125-150K|income_125to150|
+
 ## yg_nativity_age
 ## yg_poverty
 ## yg_poverty_race
