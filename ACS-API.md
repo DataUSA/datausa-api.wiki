@@ -92,6 +92,21 @@ Below are a list of the support data tables and variables for ACS:
 ## yg_transport
 
 ## yg_travel_time
+|Year|year|
+|[[Geography]]|geo|
+|Number of households whose commute time is 10-14 minutes|travel_10to14|
+|Number of households whose commute time is 15-19 minutes|travel_15to19|
+|Number of households whose commute time is 20-24 minutes| travel_20to24 |
+|Number of households whose commute time is 25-29 minutes| travel_25to29 |
+|Number of households whose commute time is 30-34 minutes| travel_30to34 |
+|Number of households whose commute time is 35-39 minutes| travel_35to39 |
+|Number of households whose commute time is 40-44 minutes| travel_40to44 |
+|Number of households whose commute time is 45-59 minutes| travel_45to59 |
+|Number of households whose commute time is 60-89 minutes| travel_60to89 |
+|Number of households whose commute time is 90+ minutes| travel_90over |
+
+
+
 ## yg_vehicles
 | Description  | Variable Name |
 | ------------- | ------------- |
