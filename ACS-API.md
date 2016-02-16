@@ -24,6 +24,17 @@ Below are a list of the support data tables and variables for ACS:
 |Percentage of population that speak a language other than English|non_eng_speakers_pct|
 ...
 ### yg_conflict
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Total number of Veterans|conflict_total|
+|Total number of World War II Veterans| conflict_wwii|
+|Total number of Korean War Veterans| conflict_korea|
+|Total number of Vietnam Veterans| conflict_vietnam|
+|Total number of Gulf War (90s) Veterans| conflict_gulf90s|
+|Total number of Gulf War (01-present) Veterans| conflict_gulf01|
+
 ### yg_income
 ## yg_income_distribution
 ## yg_nativity_age
