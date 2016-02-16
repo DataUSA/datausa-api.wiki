@@ -93,6 +93,18 @@ Below are a list of the support data tables and variables for ACS:
 
 ## yg_travel_time
 ## yg_vehicles
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Households with no vehicles| vehicles_none |
+|Households with 1 vehicle| vehicles_1 |
+|Households with 2 vehicles| vehicles_2 |
+|Households with 3 vehicles| vehicles_3 |
+|Households with 4 vehicles| vehicles_4 |
+|Households with 5+ vehicles| vehicles_5over |
+
+
 ## ygi_num_emp
 | Description  | Variable Name |
 | ------------- | ------------- |
