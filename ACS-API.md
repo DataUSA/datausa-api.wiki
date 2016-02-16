@@ -22,7 +22,7 @@ Below are a list of the support data tables and variables for ACS:
 |Rank of income (for its sumlevel)|income_rank|
 |Percentage of population that are US citizen|us_citizens|
 |Percentage of population that speak a language other than English|non_eng_speakers_pct|
-...
+
 ### yg_conflict
 | Description  | Variable Name |
 | ------------- | ------------- |
