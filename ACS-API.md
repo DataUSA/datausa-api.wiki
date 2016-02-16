@@ -96,6 +96,8 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
+|Number of households whose commute time is less than 5 minutes| travel_less5 |
+|Number of households whose commute time is 5-9 minutes| travel_5to9 |
 |Number of households whose commute time is 10-14 minutes|travel_10to14|
 |Number of households whose commute time is 15-19 minutes|travel_15to19|
 |Number of households whose commute time is 20-24 minutes| travel_20to24 |
