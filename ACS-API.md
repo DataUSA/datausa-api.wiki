@@ -53,6 +53,8 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
+|Number of people whose income is $10K or less|income_under10|
+|Number of people whose income is between $10-15K|income_10to15|
 |Number of people whose income is between $15-20K|income_15to20|
 |Number of people whose income is between $20-25K|income_20to25|
 |Number of people whose income is between $25-30K|income_25to30|
