@@ -104,3 +104,12 @@ Below are a list of the support data tables and variables for ACS:
 ## ygl_speakers
 ## ygo_med_earnings
 ## ygo_num_emp
+|Year|year|
+|[[Geography]]|geo|
+|[[ACS Occupation]]|acs_occ|
+|Number of employees| num_emp |
+|Number of male employees| num_emp_male |
+|Number of female employees| num_emp_female |
+|Number of employees [RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage)| num_emp_rca |
+
+|[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|num_emp_rca|
