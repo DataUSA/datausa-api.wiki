@@ -36,6 +36,18 @@ Below are a list of the support data tables and variables for ACS:
 |Total number of Gulf War (01-present) Veterans| conflict_gulf01|
 
 ### yg_income
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Median income for Black people|income_black|
+|Median income for Native American people|income_native|
+|Median income for Asian people|income_asian|
+|Median income for Hawaiian people|income_hawaiian|
+|Median income for White people|income_white|
+|Median income for Hispanic people| income_hispanic |
+|Median income for people of two or more|income_2ormore|
+
 ## yg_income_distribution
 ## yg_nativity_age
 ## yg_poverty
