@@ -7,7 +7,7 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|?? Age|age|
+|Median Age|age|
 |Age, margin of error|age_moe|
 |Population|pop|
 |Population, margin of error|pop_moe|
