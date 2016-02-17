@@ -161,6 +161,20 @@ Below are a list of the support data tables and variables for ACS:
 |??| poverty_hispanic |
 
 ## yg_property_tax
+#### Table source: B25102
+#### Universe: Total population Owner-occupied Housing Units (_Only looking at units with a mortgage_)
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Owner-occupied Housing Units with a mortgage and property taxes less than $800| propertytax_less800 |
+|Owner-occupied Housing Units with a mortgage and property taxes $800-$1,499| propertytax_800to1500 |
+|Owner-occupied Housing Units with a mortgage and property taxes $1,500-$1,999| propertytax_1500to2000 |
+|Owner-occupied Housing Units with a mortgage and property taxes $2,000-$2,999| propertytax_2000to3000 |
+|Owner-occupied Housing Units with a mortgage and property taxes $3000+| propertytax_3000over |
+|Owner-occupied Housing Units with a mortgage and property taxes $3000+| propertytax_3000over |
+|Owner-occupied Housing Units with a mortgage and  no property taxes| propertytax_none |
+
 ## yg_property_value
 ## yg_race (Universe: Total population)
 | Description  | Variable Name |
