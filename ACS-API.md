@@ -73,7 +73,8 @@ Below are a list of the support data tables and variables for ACS:
 |Total number of households|totalhouseholds|
 
 
-## yg_nativity_age (Universe: Total Population in the United States, Table: B06001)
+## yg_nativity_age 
+#### Universe: Total Population in the United States, Table: B06001
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
