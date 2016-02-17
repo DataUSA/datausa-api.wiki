@@ -3,7 +3,7 @@ DataUSA provides a view onto several American Community survey data tables. Thes
 Below are a list of the support data tables and variables for ACS:
 
 ### yg
-#### Sources: B01002, B01003, B19013, B08136, B08006, B05001, B25003, B25077, B16001
+##### Sources: B01002, B01003, B19013, B08136, B08006, B05001, B25003, B25077, B16001
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -25,6 +25,7 @@ Below are a list of the support data tables and variables for ACS:
 |Percentage of population that speak a language other than English|non_eng_speakers_pct|
 
 ### yg_conflict
+##### Source: B21002
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
