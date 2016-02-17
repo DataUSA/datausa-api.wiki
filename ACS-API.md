@@ -156,10 +156,10 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|Asian population where income was below poverty level past 12 months| poverty_asian |
-|??| poverty_white |
-|??| poverty_black |
-|??| poverty_native |
+|Asian population below poverty level| poverty_asian |
+|White population below poverty level| poverty_white |
+|Black population below poverty level| poverty_black |
+|American Indian and Alaska Native Alone population below poverty level| poverty_native |
 |??| poverty_other |
 |??| poverty_hawaiian |
 |??| poverty_2ormore |
