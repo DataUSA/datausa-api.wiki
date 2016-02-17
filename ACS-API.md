@@ -87,7 +87,7 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|??| nativity_foreign |
+|Number of foreign born (non-Native citizens)| nativity_foreign |
 |Population of Foreign born people under the age of 5| nativity_foreign_under5 |
 |5-17 years old| nativity_foreign_5to17 |
 |18-24 years old| nativity_foreign_18to24 |
