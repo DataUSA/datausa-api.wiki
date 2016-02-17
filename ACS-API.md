@@ -115,7 +115,7 @@ Below are a list of the support data tables and variables for ACS:
 |??| nativity_us_75over |
 
 ## yg_poverty
-##### Table: B17001 
+##### Source: B17001 
 ##### Universe: Population for Whom Poverty Status Is Determined
 | Description  | Variable Name |
 | ------------- | ------------- |
