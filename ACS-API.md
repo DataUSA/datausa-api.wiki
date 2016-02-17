@@ -54,6 +54,8 @@ Below are a list of the support data tables and variables for ACS:
 |Median income for people of two or more|income_2ormore|
 
 ## yg_income_distribution
+##### Source: B19001
+##### Universe: Households
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -79,7 +81,8 @@ Below are a list of the support data tables and variables for ACS:
 
 
 ## yg_nativity_age 
-#### Universe: Total Population in the United States, Table: B06001
+##### Source: B06001
+##### Universe: Total Population in the United States
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
