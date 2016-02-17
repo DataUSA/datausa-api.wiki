@@ -99,19 +99,18 @@ Below are a list of the support data tables and variables for ACS:
 |62-64 years old| nativity_foreign_62to64 |
 |65-74 years old| nativity_foreign_65to74 |
 |75+ years old| nativity_foreign_75over |
-|Number of US Natives?| nativity_us |
-|??| nativity_us_under5 |
-|??| nativity_us_5to17 |
-|??| nativity_us_18to24 |
-|??| nativity_us_18to24 |
-|??| nativity_us_25to34 |
-|??| nativity_us_35to44 |
-|??| nativity_us_45to54 |
-|??| nativity_us_55to59 |
-|??| nativity_us_60to61 |
-|??| nativity_us_62to64 |
-|??| nativity_us_65to74 |
-|??| nativity_us_75over |
+|Number of US Natives (includes those born in the US as well as those born as natives outside the US)| nativity_us |
+|Number of US Natives under 5 years old| nativity_us_under5 |
+|5-17 years old|nativity_us_5to17 |
+|18-24 years old|  nativity_us_18to24 |
+|25-34 years old| nativity_us_25to34 |
+|35-44 years old| nativity_us_35to44 |
+|45-54 years old|  nativity_us_45to54 |
+|54-59 years old| nativity_us_55to59 |
+|60-61 years old| nativity_us_60to61 |
+|62-64 years old|  nativity_us_62to64 |
+|65-74 years old| nativity_us_65to74 |
+|75+ years old| nativity_us_75over |
 
 ## yg_poverty
 ##### Source: B17001 
