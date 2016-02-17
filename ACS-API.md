@@ -160,11 +160,11 @@ Below are a list of the support data tables and variables for ACS:
 |White population below poverty level| poverty_white |
 |Black population below poverty level| poverty_black |
 |American Indian and Alaska Native Alone population below poverty level| poverty_native |
-|??| poverty_other |
-|??| poverty_hawaiian |
-|??| poverty_2ormore |
-|??| poverty_white_non_hispanic |
-|??| poverty_hispanic |
+|Other Race population below poverty level| poverty_other |
+|Native Hawaiian and Other Pacific Islander population below poverty level| poverty_hawaiian |
+|2 or more races population below poverty level| poverty_2ormore |
+|White non-Hispanic population below poverty level| poverty_white_non_hispanic |
+|Hispanic population below poverty level| poverty_hispanic |
 
 ## yg_property_tax
 ##### Source: B25102
