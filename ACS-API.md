@@ -307,6 +307,8 @@ Below are a list of the support data tables and variables for ACS:
 |[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|num_emp_rca|
 
 ## ygl_speakers
+##### Source: B16001
+##### Universe: Population 5 Years and Over
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -315,6 +317,8 @@ Below are a list of the support data tables and variables for ACS:
 |Number of speakers of the language| num_speakers |
 
 ## ygo_med_earnings
+##### Source: B24012
+##### Universe: Civilian Employed Population 16 Years and Over With Earnings
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -323,6 +327,8 @@ Below are a list of the support data tables and variables for ACS:
 |Median earnings| med_earnings |
 
 ## ygo_num_emp
+##### Source: C24010
+##### Universe: Civilian Employed Population 16 Years and Over
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
