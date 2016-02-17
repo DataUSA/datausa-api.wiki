@@ -107,6 +107,40 @@ Below are a list of the support data tables and variables for ACS:
 |??| nativity_us_75over |
 
 ## yg_poverty
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|??| income_below_poverty |
+|??| pop_poverty_status |
+|??| poverty_female |
+|??| poverty_male |
+|??| poverty_female_5 |
+|??| poverty_female_6to11 |
+|??| poverty_female_12to14 |
+|??| poverty_female_15 |
+|??| poverty_female_16to17 |
+|??| poverty_female_18to24 |
+|??| poverty_female_25to34 |
+|??| poverty_female_35to44 |
+|??| poverty_female_45to54 |
+|??| poverty_female_55to64 |
+|??| poverty_female_65to74 |
+|??| poverty_female_75over |
+|??| poverty_male_5 |
+|??| poverty_male_6to11 |
+|??| poverty_male_12to14 |
+|??| poverty_male_15 |
+|??| poverty_male_16to17 |
+|??| poverty_male_18to24 |
+|??| poverty_male_25to34 |
+|??| poverty_male_35to44 |
+|??| poverty_male_45to54 |
+|??| poverty_male_55to64 |
+|??| poverty_male_65to74 |
+|??| poverty_male_75over |
+
+
 ## yg_poverty_race
 ## yg_property_tax
 ## yg_property_value
