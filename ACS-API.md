@@ -121,32 +121,32 @@ Below are a list of the support data tables and variables for ACS:
 |[[Geography]]|geo|
 |??| income_below_poverty |
 |??| pop_poverty_status |
-|??| poverty_female |
-|??| poverty_male |
-|??| poverty_female_5 |
-|??| poverty_female_6to11 |
-|??| poverty_female_12to14 |
-|??| poverty_female_15 |
-|??| poverty_female_16to17 |
-|??| poverty_female_18to24 |
-|??| poverty_female_25to34 |
-|??| poverty_female_35to44 |
-|??| poverty_female_45to54 |
-|??| poverty_female_55to64 |
-|??| poverty_female_65to74 |
-|??| poverty_female_75over |
-|??| poverty_male_5 |
-|??| poverty_male_6to11 |
-|??| poverty_male_12to14 |
-|??| poverty_male_15 |
-|??| poverty_male_16to17 |
-|??| poverty_male_18to24 |
-|??| poverty_male_25to34 |
-|??| poverty_male_35to44 |
-|??| poverty_male_45to54 |
-|??| poverty_male_55to64 |
-|??| poverty_male_65to74 |
-|??| poverty_male_75over |
+|Females with income below poverty level| poverty_female |
+|Males with income below poverty level| poverty_male |
+|Females under 5 years old with income below poverty level| poverty_female_5 |
+|Females 6-11 years old with income below poverty level| poverty_female_6to11 |
+|Females 12-14 years old with income below poverty level| poverty_female_12to14 |
+|Females 15 years old with income below poverty level| poverty_female_15 |
+|Females 16-17 years old with income below poverty level| poverty_female_16to17 |
+|Females 18-24 years old with income below poverty level| poverty_female_18to24 |
+|Females 25-34 years old with income below poverty level| poverty_female_25to34 |
+|Females 35-44 years old with income below poverty level| poverty_female_35to44 |
+|Females 45-54 years old with income below poverty level| poverty_female_45to54 |
+|Females 55-64 years old with income below poverty level| poverty_female_55to64 |
+|Females 65-74 years old with income below poverty level| poverty_female_65to74 |
+|Females 75+ years old with income below poverty level| poverty_female_75over |
+|Males under 5 years old with income below poverty level| poverty_male_5 |
+|Males 6-11 years old with income below poverty level| poverty_male_6to11 |
+|Males 12-14 years old with income below poverty level| poverty_male_12to14 |
+|Males 15 years old with income below poverty level| poverty_male_15 |
+|Males 16-17 years old with income below poverty level| poverty_male_16to17 |
+|Males 18-24 years old with income below poverty level| poverty_male_18to24 |
+|Males 25-34 years old with income below poverty level| poverty_male_25to34 |
+|Males 35-44 years old with income below poverty level| poverty_male_35to44 |
+|Males 45-54 years old with income below poverty level| poverty_male_45to54 |
+|Males 55-64 years old with income below poverty level| poverty_male_55to64 |
+|Males 65-74 years old with income below poverty level| poverty_male_65to74 |
+|Males 75+ years old with income below poverty level| poverty_male_75over |
 
 
 ## yg_poverty_race
