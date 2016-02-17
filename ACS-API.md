@@ -78,7 +78,19 @@ Below are a list of the support data tables and variables for ACS:
 ## yg_poverty_race
 ## yg_property_tax
 ## yg_property_value
-## yg_race
+## yg_race (Universe: Total population)
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Population that is American Indian and Alaska Native| pop_native |
+|Population that is Black or African American| pop_black |
+|Population that is White|pop_white|
+|Population that is Asian |pop_asian|
+|Population that is Native Hawaiian and Other Pacific Islander|pop_hawaiian |
+|Population that is some other race|pop_other |
+|Population that is 2 or more races|pop_2ormore |
+|Population that is Hispanic or Latino|pop_latino |
 
 ## yg_tenure
 | Description  | Variable Name |
