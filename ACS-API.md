@@ -144,6 +144,22 @@ Below are a list of the support data tables and variables for ACS:
 
 
 ## yg_poverty_race
+##### Table: B17001D 
+##### Universe: Population for Whom Poverty Status Is Determined
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|??| poverty_asian |
+|??| poverty_white |
+|??| poverty_black |
+|??| poverty_native |
+|??| poverty_other |
+|??| poverty_hawaiian |
+|??| poverty_2ormore |
+|??| poverty_white_non_hispanic |
+|??| poverty_hispanic |
+
 ## yg_property_tax
 ## yg_property_value
 ## yg_race (Universe: Total population)
