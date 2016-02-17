@@ -102,7 +102,7 @@ Below are a list of the support data tables and variables for ACS:
 |Number of workers? who commute by public transit|transport_publictrans|
 |Number of workers? who commute by taxi|transport_taxi|
 |Number of workers? who commute by walking|transport_walked|
-|Number of workers? who commute by ???|transport_home|
+|Number of workers? who work at home|transport_home|
 |Total number of workers|workers|
 
 ## yg_travel_time
