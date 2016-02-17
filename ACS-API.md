@@ -152,7 +152,7 @@ Below are a list of the support data tables and variables for ACS:
 
 
 ## yg_poverty_race
-##### Table: B17001D 
+##### Source: B17001D 
 ##### Universe: Population for Whom Poverty Status Is Determined
 | Description  | Variable Name |
 | ------------- | ------------- |
@@ -169,7 +169,7 @@ Below are a list of the support data tables and variables for ACS:
 |??| poverty_hispanic |
 
 ## yg_property_tax
-#### Table source: B25102
+#### Source: B25102
 #### Universe: Total population Owner-occupied Housing Units (_Only looking at units with a mortgage_)
 | Description  | Variable Name |
 | ------------- | ------------- |
@@ -215,7 +215,8 @@ Below are a list of the support data tables and variables for ACS:
 |$1,000,000 or more| propertyval_1Mormore |
 
 ## yg_race 
-#### Universe: Total population
+##### Source: B03002
+##### Universe: Total population
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
