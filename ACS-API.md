@@ -96,10 +96,10 @@ Below are a list of the support data tables and variables for ACS:
 |45-54 years old| nativity_foreign_45to54 |
 |54-59 years old| nativity_foreign_55to59 |
 |60-61 years old| nativity_foreign_60to61 |
-|??| nativity_foreign_62to64 |
-|??| nativity_foreign_65to74 |
-|??| nativity_foreign_75over |
-|??| nativity_us |
+|62-64 years old| nativity_foreign_62to64 |
+|65-74 years old| nativity_foreign_65to74 |
+|75+ years old| nativity_foreign_75over |
+|Number of US Natives?| nativity_us |
 |??| nativity_us_under5 |
 |??| nativity_us_5to17 |
 |??| nativity_us_18to24 |
