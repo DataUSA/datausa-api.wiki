@@ -176,6 +176,37 @@ Below are a list of the support data tables and variables for ACS:
 |Owner-occupied Housing Units with a mortgage and  no property taxes| propertytax_none |
 
 ## yg_property_value
+#### Table source: B25075
+#### Universe: Total population Owner-occupied Housing Units
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Less than $10,000| propertyval_less10k |
+|$10,000 to $14,999| propertyval_10kto15k |
+|$15,000 to $19,999| propertyval_15kto20k |
+|$20,000 to $24,999| propertyval_20kto25k |
+|$25,000 to $29,999|propertyval_25kto30k|
+|$30,000 to $34,999| propertyval_30kto35k |
+|$35,000 to $39,999| propertyval_35kto40k |
+|$40,000 to $49,999| propertyval_40kto50k |
+|$50,000 to $59,999| propertyval_50kto60k |
+|$60,000 to $69,999| propertyval_60kto70k |
+|$70,000 to $79,999| propertyval_70kto80k |
+|$80,000 to $89,999| propertyval_80kto90k |
+|$90,000 to $99,999| propertyval_90kto100k |
+|$100,000 to $124,999| propertyval_100kto125k |
+|$125,000 to $149,999| propertyval_125kto150k |
+|$150,000 to $174,999| propertyval_150kto175k |
+|$175,000 to $199,999| propertyval_175kto200k |
+|$200,000 to $249,999| propertyval_200kto250k |
+|$250,000 to $299,999| propertyval_250kto300k |
+|$300,000 to $399,999| propertyval_300kto400k |
+|$400,000 to $499,999| propertyval_400kto500k |
+|$500,000 to $749,999| propertyval_500kto750k |
+|$750,000 to $999,999| propertyval_750kto1M |
+|$1,000,000 or more| propertyval_1Mormore |
+
 ## yg_race (Universe: Total population)
 | Description  | Variable Name |
 | ------------- | ------------- |
