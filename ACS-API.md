@@ -89,28 +89,28 @@ Below are a list of the support data tables and variables for ACS:
 |[[Geography]]|geo|
 |Number of foreign born (non-Native citizens)| nativity_foreign |
 |Population of Foreign born people under the age of 5| nativity_foreign_under5 |
-|5-17 years old| nativity_foreign_5to17 |
-|18-24 years old| nativity_foreign_18to24 |
-|25-34 years old| nativity_foreign_25to34 |
-|35-44 years old| nativity_foreign_35to44 |
-|45-54 years old| nativity_foreign_45to54 |
-|54-59 years old| nativity_foreign_55to59 |
-|60-61 years old| nativity_foreign_60to61 |
-|62-64 years old| nativity_foreign_62to64 |
-|65-74 years old| nativity_foreign_65to74 |
-|75+ years old| nativity_foreign_75over |
+|Foreign born people 5-17 years old| nativity_foreign_5to17 |
+|Foreign born people 18-24 years old| nativity_foreign_18to24 |
+|Foreign born people 25-34 years old| nativity_foreign_25to34 |
+|Foreign born people 35-44 years old| nativity_foreign_35to44 |
+|Foreign born people 45-54 years old| nativity_foreign_45to54 |
+|Foreign born people 54-59 years old| nativity_foreign_55to59 |
+|Foreign born people 60-61 years old| nativity_foreign_60to61 |
+|Foreign born people 62-64 years old| nativity_foreign_62to64 |
+|Foreign born people 65-74 years old| nativity_foreign_65to74 |
+|Foreign born people 75+ years old| nativity_foreign_75over |
 |Number of US Natives (includes those born in the US as well as those born as natives outside the US)| nativity_us |
 |Number of US Natives under 5 years old| nativity_us_under5 |
-|5-17 years old|nativity_us_5to17 |
-|18-24 years old|  nativity_us_18to24 |
-|25-34 years old| nativity_us_25to34 |
-|35-44 years old| nativity_us_35to44 |
-|45-54 years old|  nativity_us_45to54 |
-|54-59 years old| nativity_us_55to59 |
-|60-61 years old| nativity_us_60to61 |
-|62-64 years old|  nativity_us_62to64 |
-|65-74 years old| nativity_us_65to74 |
-|75+ years old| nativity_us_75over |
+|US Natives 5-17 years old|nativity_us_5to17 |
+|US Natives 18-24 years old|  nativity_us_18to24 |
+|US Natives 25-34 years old| nativity_us_25to34 |
+|US Natives 35-44 years old| nativity_us_35to44 |
+|US Natives 45-54 years old|  nativity_us_45to54 |
+|US Natives 54-59 years old| nativity_us_55to59 |
+|US Natives 60-61 years old| nativity_us_60to61 |
+|US Natives 62-64 years old|  nativity_us_62to64 |
+|US Natives 65-74 years old| nativity_us_65to74 |
+|US Natives 75+ years old| nativity_us_75over |
 
 ## yg_poverty
 ##### Source: B17001 
