@@ -26,6 +26,7 @@ Below are a list of the support data tables and variables for ACS:
 
 ### yg_conflict
 ##### Source: B21002
+##### Universe: Civilian Veterans 18 Years and Over
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
