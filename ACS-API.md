@@ -181,7 +181,7 @@ Below are a list of the support data tables and variables for ACS:
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|Less than $10,000| propertyval_less10k |
+|Number of units with property value less than $10,000| propertyval_less10k |
 |$10,000 to $14,999| propertyval_10kto15k |
 |$15,000 to $19,999| propertyval_15kto20k |
 |$20,000 to $24,999| propertyval_20kto25k |
