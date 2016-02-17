@@ -150,13 +150,13 @@ Below are a list of the support data tables and variables for ACS:
 
 
 ## yg_poverty_race
-##### Source: B17001D 
+##### Source: B17001A,B17001B,B17001C,B17001D,B17001E,B17001F
 ##### Universe: Population for Whom Poverty Status Is Determined
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
 |[[Geography]]|geo|
-|??| poverty_asian |
+|Asian population where income was below poverty level past 12 months| poverty_asian |
 |??| poverty_white |
 |??| poverty_black |
 |??| poverty_native |
