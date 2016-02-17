@@ -169,8 +169,8 @@ Below are a list of the support data tables and variables for ACS:
 |??| poverty_hispanic |
 
 ## yg_property_tax
-#### Source: B25102
-#### Universe: Total population Owner-occupied Housing Units (_Only looking at units with a mortgage_)
+##### Source: B25102
+##### Universe: Total population Owner-occupied Housing Units (_Only looking at units with a mortgage_)
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
