@@ -282,6 +282,8 @@ Below are a list of the support data tables and variables for ACS:
 
 
 ## yg_vehicles
+##### Source: B08014
+##### Universe: Workers 16 Years and Over in Households
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -295,6 +297,8 @@ Below are a list of the support data tables and variables for ACS:
 
 
 ## ygi_num_emp
+##### Source: C24030
+##### Universe: Civilian Employed Population 16 Years and Over
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
