@@ -260,6 +260,8 @@ Below are a list of the support data tables and variables for ACS:
 |Total number of workers|workers|
 
 ## yg_travel_time
+##### Source: B08303
+##### Universe: Workers 16 Years and Over Who Did Not Work at Home
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
