@@ -90,6 +90,16 @@ Below are a list of the support data tables and variables for ACS:
 |Number of households| households |
 
 ## yg_transport
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|Number of households? who commute by bicycle|transport_bicycle|
+|Number of households? who commute by carpool|transport_carpooled|
+|Number of households? who commute by driving alone?|transport_drove|
+|Number of households? who commute by carpool|transport_motorcycle|
+|Number of households? who commute by other methods|transport_other|
+|Number of households? who commute by public transit|transport_publictrans|
 
 ## yg_travel_time
 | Description  | Variable Name |
