@@ -39,6 +39,8 @@ Below are a list of the support data tables and variables for ACS:
 |Total number of Gulf War (01-present) Veterans| conflict_gulf01|
 
 ### yg_income
+##### Source: B19013
+##### Universe: Households
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
