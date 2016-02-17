@@ -73,7 +73,38 @@ Below are a list of the support data tables and variables for ACS:
 |Total number of households|totalhouseholds|
 
 
-## yg_nativity_age
+## yg_nativity_age (Universe: Total Population in the United States, Table: B06001)
+| Description  | Variable Name |
+| ------------- | ------------- |
+|Year|year|
+|[[Geography]]|geo|
+|??| nativity_foreign |
+|??| nativity_foreign_under5 |
+|??| nativity_foreign_5to17 |
+|??| nativity_foreign_18to24 |
+|??| nativity_foreign_18to24 |
+|??| nativity_foreign_25to34 |
+|??| nativity_foreign_35to44 |
+|??| nativity_foreign_45to54 |
+|??| nativity_foreign_55to59 |
+|??| nativity_foreign_60to61 |
+|??| nativity_foreign_62to64 |
+|??| nativity_foreign_65to74 |
+|??| nativity_foreign_75over |
+|??| nativity_us |
+|??| nativity_us_under5 |
+|??| nativity_us_5to17 |
+|??| nativity_us_18to24 |
+|??| nativity_us_18to24 |
+|??| nativity_us_25to34 |
+|??| nativity_us_35to44 |
+|??| nativity_us_45to54 |
+|??| nativity_us_55to59 |
+|??| nativity_us_60to61 |
+|??| nativity_us_62to64 |
+|??| nativity_us_65to74 |
+|??| nativity_us_75over |
+
 ## yg_poverty
 ## yg_poverty_race
 ## yg_property_tax
