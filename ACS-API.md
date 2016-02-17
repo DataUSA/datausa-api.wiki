@@ -172,7 +172,6 @@ Below are a list of the support data tables and variables for ACS:
 |Owner-occupied Housing Units with a mortgage and property taxes $1,500-$1,999| propertytax_1500to2000 |
 |Owner-occupied Housing Units with a mortgage and property taxes $2,000-$2,999| propertytax_2000to3000 |
 |Owner-occupied Housing Units with a mortgage and property taxes $3000+| propertytax_3000over |
-|Owner-occupied Housing Units with a mortgage and property taxes $3000+| propertytax_3000over |
 |Owner-occupied Housing Units with a mortgage and  no property taxes| propertytax_none |
 
 ## yg_property_value
