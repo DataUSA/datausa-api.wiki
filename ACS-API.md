@@ -206,7 +206,8 @@ Below are a list of the support data tables and variables for ACS:
 |$750,000 to $999,999| propertyval_750kto1M |
 |$1,000,000 or more| propertyval_1Mormore |
 
-## yg_race (Universe: Total population)
+## yg_race 
+#### Universe: Total population
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
