@@ -183,8 +183,8 @@ Below are a list of the support data tables and variables for ACS:
 |Owner-occupied Housing Units with a mortgage and  no property taxes| propertytax_none |
 
 ## yg_property_value
-#### Table source: B25075
-#### Universe: Total population Owner-occupied Housing Units
+##### Source: B25075
+##### Universe: Total population Owner-occupied Housing Units
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -231,6 +231,8 @@ Below are a list of the support data tables and variables for ACS:
 |Population that is Hispanic or Latino|pop_latino |
 
 ## yg_tenure
+##### Source: B25003
+##### Universe: Occupied Housing Units
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
@@ -240,6 +242,8 @@ Below are a list of the support data tables and variables for ACS:
 |Number of households| households |
 
 ## yg_transport
+##### Source: B08301
+##### Universe: Workers 16 Years and Over
 | Description  | Variable Name |
 | ------------- | ------------- |
 |Year|year|
