@@ -1,8 +1,8 @@
 * [[Overview]]
     * [[Download data as CSV|Overview#Download data as csv]]
 * [[Attributes]]
-* [[Filtering the Data]]
 * [[Options]]
+    * [[Filtering the Data]]
 * Dataset APIs
   * [[IPEDS API]]
   * [[ACS PUMS API]]
