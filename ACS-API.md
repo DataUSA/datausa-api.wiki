@@ -1,5 +1,13 @@
 DataUSA provides a view onto several American Community survey data tables. These tables include information on: population, income, veteran status, nativity, poverty, race, property, transportation, language and more. 
 
+In general ACS tables support the following geographies:
+
+* Nation
+* State
+* County
+* MSA
+* Place
+
 Below are a list of the support data tables and variables for ACS:
 
 ### yg
