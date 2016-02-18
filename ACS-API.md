@@ -7,6 +7,7 @@ In general ACS tables support the following geographies:
 * County
 * MSA
 * Place
+* PUMA
 
 Below are a list of the support data tables and variables for ACS:
 
