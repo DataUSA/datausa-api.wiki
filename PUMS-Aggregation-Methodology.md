@@ -14,6 +14,11 @@ Other universes used in aggregation include, "full time", "part time" and "5+".
     * WKHP >= 35
     * ESR is one of: 1, 2, 4, 5
 
+#### Part-time Universe
+    * WAGP > 0
+    * AGEP >= 16
+    * WKHP < 35
+    * ESR is one of: 1, 2, 4, 5
 
 #### 5+ Universe
     * AGEP >= 5
