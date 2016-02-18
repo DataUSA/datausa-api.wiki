@@ -6,7 +6,7 @@
     * AGEP >= 16
     * ESR is one of: 1, 2, 4, 5
 
-Other universes used in aggregation include, "full time", "part time" and "5+":
+Other universes used in aggregation include, "full time", "part time" and "5+".
 
 #### Full-time Universe
     * WAGP > 0
