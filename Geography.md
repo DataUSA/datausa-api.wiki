@@ -21,4 +21,4 @@ Since the FIPS code for Massachusetts is 25, all counties within Massachusetts w
 ## Advanced Geo API Usage
 The previous example works well when we are dealing with entities whose IDs follow a clean convention, but this is not always the case. We have also included a special mechanism for getting both the counties inside an MSA or the tracts inside a place. To do this you indicate `sumlevel=county` but **also specify the geo ID of an MSA** e.g. `geo=31000US10420`. Ordinarily this would be an API call that would return no data since `geo=31000US10420` is mutually exclusive to `sumlevel=county`, however when this special case arises the API recognizes the discrepency between the specified geo and the desired sumlevel, and uses that to return all counties within the `31000US10420` MSA.
 
-http://nightly-api.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US10420&year=latest
+http://db.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US10420&year=latest
