@@ -29,7 +29,7 @@ More more detail on the [[Geography]] attribute, visit the [[Geography]] page
 
 ## Course (cip)
 
-Courses
+Course data is based upon the 2010 CIP standard. 
 
 Courses represent instructional programs and can be found in both IPEDS and ACS PUMS data. 
 
@@ -54,7 +54,7 @@ To see the full list of tables that include course attribute data and their supp
 
 # Industry (naics)
 
-Industry data in DataUSA is based around the NAICS-based codes from ACS PUMS. 
+Industry data in DataUSA is based around the 2012 NAICS-based codes from ACS PUMS. 
 
 To access all industry attributes:
 
@@ -69,7 +69,7 @@ To see the full list of tables that include industry attribute data and their su
 
 # Occupation (soc)
 
-Occupation data in DataUSA is based around the SOC-based codes from ACS PUMS. 
+Occupation data in DataUSA is based around the 2012 SOC-based codes from ACS PUMS. 
 
 
 To access all occupation attributes:
