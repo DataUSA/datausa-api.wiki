@@ -54,6 +54,8 @@ To see the full list of tables that include course attribute data and their supp
 
 # Industry (naics)
 
+Industry data in DataUSA is based around the NAICS-based codes from ACS PUMS. 
+
 To access all industry attributes:
 
 * http://db.datausa.io/attrs/naics/
@@ -66,6 +68,9 @@ To see the full list of tables that include industry attribute data and their su
 * http://db.datausa.io/api/logic/?show=naics&sumlevel=all
 
 # Occupation (soc)
+
+Occupation data in DataUSA is based around the SOC-based codes from ACS PUMS. 
+
 
 To access all occupation attributes:
 
