@@ -15,7 +15,7 @@ Every ACS PUMS table supports querying the following values:
 |avg_wage_moe|Average wage margin of error|
 |avg_wage_ft_moe|Average wage full-time margin of error|
 |avg_wage_pt_moe|Average wage part-time margin of error|
-|num_ppl|Estimated number of people|
+|num_ppl|Estimated number of people in the workforce**|
 |num_ppl_ft|Estimated number of full-time employed people|
 |num_ppl_pt|Estimated number of part-time employed people|
 |num_ppl_moe|Estimated number of people margin of error|
@@ -27,6 +27,9 @@ Every ACS PUMS table supports querying the following values:
 |avg_age_moe|Average age margin of error|
 |avg_age_ft_moe|Average age margin of error full-time employees|
 |avg_age_pt_moe|Average age margin of error part-time employees|
+
+**In almost all cases, num_ppl represents people over the age of 16 in the workforce, see [[PUMS Aggregation Methodology
+]]. The only exception is in the ygb table, where num_ppl represents all people over the age of 5 years old.
 
 Here are the breakdown tables available and example API calls:
 
