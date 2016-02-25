@@ -10,3 +10,4 @@ DataUSA contains data from the University of Wisconsin's County Health Rankings.
 |excessive_drinking|Percentage of adults that report excessive drinking|
 |motor_vehicle_crash_deaths|Motor vehicle crash deaths per 100,000 population|
 |homicide_rate|Homicide rate|
+|sexually_transmitted_infections|Number of newly diagnosed chlamydia cases per 100,000 population|
