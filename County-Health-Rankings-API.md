@@ -8,5 +8,5 @@ DataUSA contains data from the University of Wisconsin's County Health Rankings.
 |adult_smoking|Percentage of adults that reported currently smoking|
 |adult_obesity|Percentage of adults that report BMI >= 30|
 |excessive_drinking|Percentage of adults that report excessive drinking|
-|motor_vehicle_crash_deaths|Motor vehicle crash deaths|
+|motor_vehicle_crash_deaths|Motor vehicle crash deaths per 100,000 population|
 |homicide_rate|Homicide rate|
