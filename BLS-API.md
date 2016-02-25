@@ -1,4 +1,4 @@
-DataUSA contains growth projections for industries and occupations from the Bureau of Labor and Statistics.
+DataUSA contains growth projections for industries and occupations as well as [CES](http://www.bls.gov/ces/) data on employment from the Bureau of Labor and Statistics.
 
 ## Industry Growth
 |Name|Description|
