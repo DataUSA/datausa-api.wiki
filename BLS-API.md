@@ -1,4 +1,4 @@
-DataUSA contains growth projects for industries and occupations from the Bureau of Labor and Statistics.
+DataUSA contains growth projections for industries and occupations from the Bureau of Labor and Statistics.
 
 ## Industry Growth
 |Name|Description|
