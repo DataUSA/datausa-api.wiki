@@ -1,6 +1,6 @@
 DataUSA contains data from the University of Wisconsin's County Health Rankings. Visit the [CHR website for more detailed documentation](http://www.countyhealthrankings.org/rankings/data).
 
-## Health Indicators
+## Measures
 |Column Name|Description|
 |---|---|
 |year|Year|
