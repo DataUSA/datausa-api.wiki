@@ -1,12 +1,12 @@
-DataUSA contains data from the University of Wisconsin's County Health Rankings
+DataUSA contains data from the University of Wisconsin's County Health Rankings. Visit the [CHR website for more detailed documentation](http://www.countyhealthrankings.org/rankings/data).
 
 ## Health Indicators
 |Column Name|Description|
 |---|---|
 |year|Year|
 |geo|[[Geography]] (State or County)|
-|adult_smoking|Adult Smoking|
-|adult_obesity|Adult obesity|
-|excessive_drinking|Excessive drinking|
+|adult_smoking|Percentage of adults that reported currently smoking|
+|adult_obesity|Percentage of adults that report BMI >= 30|
+|excessive_drinking|Percentage of adults that report excessive drinking|
 |motor_vehicle_crash_deaths|Motor vehicle crash deaths|
 |homicide_rate|Homicide rate|
