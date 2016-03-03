@@ -20,9 +20,16 @@ or to access attribute data on a particular geo code
 To view only states you may use:
 * http://db.datausa.io/attrs/geo/?sumlevel=state
 
+Supported sumlevels:
+- Nation (010)
+- State (040)
+- County (050)
+- Public Use Microdata Area (795)
+- Metropolitan Statistical Area (310)
+- Census Designated Place (160)
+
 To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=geo&sumlevel=all
-
 
 More more detail on the [[Geography]] attribute, visit the [[Geography]] page
 
@@ -64,6 +71,11 @@ or to access attribute data on a particular naics code
 
 * http://db.datausa.io/attrs/naics/111/
 
+Supported sumlevels:
+- Sector (0)
+- Sub Sector (1)
+- Group (2)
+
 To see the full list of tables that include industry attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=naics&sumlevel=all
 
@@ -79,6 +91,12 @@ To access all occupation attributes:
 or to access attribute data on a particular naics code
 
 * http://db.datausa.io/attrs/soc/110000/
+
+Supported sumlevels:
+- Major Group (0)
+- Minor Group (1)
+- Broad Occupation (2)
+- Detailed Occupation (3)
 
 To see the full list of tables that include occupation attribute data and their supported sumlevels, visit:
 * http://db.datausa.io/api/logic/?show=soc&sumlevel=all
