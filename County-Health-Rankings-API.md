@@ -13,3 +13,6 @@ DataUSA contains data from the University of Wisconsin's County Health Rankings.
 |sexually_transmitted_infections|Number of newly diagnosed chlamydia cases per 100,000 population|
 |health_care_costs|Amount of price-adjusted Medicare reimbursements per enrollee|
 |diabetes|Percentage of adults aged 20 and above with diagnosed diabetes|
+|hiv_prevalence_rate|Number of persons living with a diagnosis of human immunodeficiency virus (HIV) infection per 100,000 population|
+|violent_crime|Number of reported violent crime offenses per 100,000 population|
+|alcoholimpaired_driving_deaths|Percentage of driving deaths with alcohol involvement|
