@@ -21,7 +21,7 @@ Other universes used in aggregation include, "full time", "part time" and "5+".
 * WKHP < 35
 * ESR is one of: 1, 2, 4, 5
 
-#### 5+ Universe
+#### 5+ Universe (only for num_over5)
 * AGEP >= 5
 
 All wage estimate values are adjusted using the ADJINC variable.
