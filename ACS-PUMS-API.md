@@ -2,7 +2,7 @@
 
 Note that Course codes are only available at the two-digit levels in the PUMS DataUSA API.
 
-Every ACS PUMS table supports querying the following values:
+Every ACS PUMS table* supports querying the following values:
 
 |Name|Description|
 |---|---|
@@ -28,7 +28,8 @@ Every ACS PUMS table supports querying the following values:
 |avg_age_ft_moe|Average age margin of error full-time employees|
 |avg_age_pt_moe|Average age margin of error part-time employees|
 
-**In almost all cases, num_ppl represents people over the age of 16 in the workforce, see [[PUMS Aggregation Methodology]]. The only exception is in the ygb table, where num_ppl represents all people over the age of 5 years old.
+
+** num_ppl represents people over the age of 16 in the workforce, see [[PUMS Aggregation Methodology]]. In the ygb table, num_ppl is replaced by num_over5 to represent all people over the age of 5 years old.
 
 Here are the breakdown tables available and example API calls:
 
@@ -45,7 +46,7 @@ Here are the breakdown tables available and example API calls:
 * Year, Geography
   * http://db.datausa.io/api/?show=geo&sumlevel=state&required=avg_wage
 * Year, Geography, Birthplace
-  * http://db.datausa.io/api/?show=geo,birthplace&sumlevel=state,all&required=num_ppl
+  * http://db.datausa.io/api/?show=geo,birthplace&sumlevel=state,all&required=num_over5
 * Year, Geography, Course
   * http://db.datausa.io/api/?show=cip&sumlevel=all&required=num_ppl&geo=04000US25
 * Year, Geography, Degree
