@@ -34,68 +34,68 @@ Every ACS PUMS table** supports querying the following values:
 Here are the breakdown tables available and example API calls:
 
 * Year, Age
-  * http://db.datausa.io/api/?show=age&sumlevel=all&required=avg_wage
+  * http://api.datausa.io/api/?show=age&sumlevel=all&required=avg_wage
 * Year, CIP Course
-  * http://db.datausa.io/api/?show=cip&sumlevel=all&required=avg_wage
+  * http://api.datausa.io/api/?show=cip&sumlevel=all&required=avg_wage
 * Year, CIP Course, Age
-  * http://db.datausa.io/api/?show=age,cip&sumlevel=all,all&required=avg_wage 
+  * http://api.datausa.io/api/?show=age,cip&sumlevel=all,all&required=avg_wage 
 * Year, Course, Birthplace
-  * http://db.datausa.io/api/?show=birthplace&sumlevel=all&required=avg_wage&cip=40 
+  * http://api.datausa.io/api/?show=birthplace&sumlevel=all&required=avg_wage&cip=40 
 * Year, Course, Degree
-  * http://db.datausa.io/api/?show=degree&sumlevel=all&required=avg_wage,num_ppl&cip=40
+  * http://api.datausa.io/api/?show=degree&sumlevel=all&required=avg_wage,num_ppl&cip=40
 * Year, Geography
-  * http://db.datausa.io/api/?show=geo&sumlevel=state&required=avg_wage
+  * http://api.datausa.io/api/?show=geo&sumlevel=state&required=avg_wage
 * Year, Geography, Birthplace
-  * http://db.datausa.io/api/?show=geo,birthplace&sumlevel=state,all&required=num_over5
+  * http://api.datausa.io/api/?show=geo,birthplace&sumlevel=state,all&required=num_over5
 * Year, Geography, Course
-  * http://db.datausa.io/api/?show=cip&sumlevel=all&required=num_ppl&geo=04000US25
+  * http://api.datausa.io/api/?show=cip&sumlevel=all&required=num_ppl&geo=04000US25
 * Year, Geography, Degree
-  * http://db.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&degree=19
+  * http://api.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&degree=19
 * Year, Geography, Industry
-  * http://db.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&naics=111
+  * http://api.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&naics=111
 * Year, Geography, Industry, Occupation
-  * http://db.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&naics=111&soc=110000
+  * http://api.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&naics=111&soc=110000
 * Year, Geography, Occupation
-  * http://db.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&soc=110000
+  * http://api.datausa.io/api/?show=geo&sumlevel=state&required=num_ppl&soc=110000
 * Year, Geography, Occupation, Race
-  * http://db.datausa.io/api/?show=geo,race&sumlevel=state,all&required=num_ppl&soc=110000
+  * http://api.datausa.io/api/?show=geo,race&sumlevel=state,all&required=num_ppl&soc=110000
 * Year, Geography, Occupation, Sex
-  * http://db.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl&soc=110000
+  * http://api.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl&soc=110000
 * Year, Geography, Race
-  * http://db.datausa.io/api/?show=geo,race&sumlevel=state,all&required=num_ppl
+  * http://api.datausa.io/api/?show=geo,race&sumlevel=state,all&required=num_ppl
 * Year, Geography, Sex
-  * http://db.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl
+  * http://api.datausa.io/api/?show=geo,sex&sumlevel=state,all&required=num_ppl
 * Year, Geography, Wage Bin
-  * http://db.datausa.io/api/?show=geo,wage_bin&sumlevel=state,all&required=num_ppl
+  * http://api.datausa.io/api/?show=geo,wage_bin&sumlevel=state,all&required=num_ppl
 * Year, Industry
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl
 * Year, Industry, Course
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&cip=40
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&cip=40
 * Year, Industry, Degree
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&degree=19
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&degree=19
 * Year, Industry, Occupation
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000
 * Year, Industry, Occupation, Race
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000&race=1
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000&race=1
 * Year, Industry, Occupation, Sex
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000&sex=1
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&soc=110000&sex=1
 * Year, Industry, Race
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&race=1
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&race=1
 * Year, Industry, Sex
-  * http://db.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&sex=1
+  * http://api.datausa.io/api/?show=naics&sumlevel=0&required=num_ppl&sex=1
 * Year, Industry, Wage Bin
-  * http://db.datausa.io/api/?show=wage_bin,naics&sumlevel=all,0&year=latest
+  * http://api.datausa.io/api/?show=wage_bin,naics&sumlevel=all,0&year=latest
 * Year, Occupation
-  * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest
+  * http://api.datausa.io/api/?show=soc&sumlevel=0&year=latest
 * Year, Occupation, Course
-  * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest&cip=40
+  * http://api.datausa.io/api/?show=soc&sumlevel=0&year=latest&cip=40
 * Year, Occupation, Course, Degree
-  * http://db.datausa.io/api/?show=soc,degree&sumlevel=0,all&year=latest&cip=40
+  * http://api.datausa.io/api/?show=soc,degree&sumlevel=0,all&year=latest&cip=40
 * Year, Occupation, Degree
-  * http://db.datausa.io/api/?show=soc,degree&sumlevel=0,all&year=latest
+  * http://api.datausa.io/api/?show=soc,degree&sumlevel=0,all&year=latest
 * Year, Occupation, Race
-  * http://db.datausa.io/api/?show=soc,race&sumlevel=0,all&year=latest
+  * http://api.datausa.io/api/?show=soc,race&sumlevel=0,all&year=latest
 * Year, Occupation, Sex
-  * http://db.datausa.io/api/?show=soc&sumlevel=0&year=latest&sex=1
+  * http://api.datausa.io/api/?show=soc&sumlevel=0&year=latest&sex=1
 * Year, Occupation, Wage Bin
-  * http://db.datausa.io/api/?show=soc,wage_bin&sumlevel=0,all&year=latest
+  * http://api.datausa.io/api/?show=soc,wage_bin&sumlevel=0,all&year=latest
