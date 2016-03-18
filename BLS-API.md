@@ -28,5 +28,5 @@ DataUSA contains growth projections for industries and occupations as well as [C
 
 ## Examples
 
-* http://db.datausa.io/api/?show=naics&sumlevel=all&naics=111&required=emp_2012_thousands
-* http://db.datausa.io/api/?show=soc&sumlevel=all&soc=110000&required=emp_2012_thousands
+* http://api.datausa.io/api/?show=naics&sumlevel=all&naics=111&required=emp_2012_thousands
+* http://api.datausa.io/api/?show=soc&sumlevel=all&soc=110000&required=emp_2012_thousands
