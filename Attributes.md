@@ -11,14 +11,14 @@ The majority of the data sets contains numeric data, but for visualization purpo
 
 To access all geographic attributes:
 
-* http://db.datausa.io/attrs/geo/
+* http://api.datausa.io/attrs/geo/
 
 or to access attribute data on a particular geo code
 
-* http://db.datausa.io/attrs/geo/04000US25/
+* http://api.datausa.io/attrs/geo/04000US25/
 
 To view only states you may use:
-* http://db.datausa.io/attrs/geo/?sumlevel=state
+* http://api.datausa.io/attrs/geo/?sumlevel=state
 
 Supported sumlevels:
 - Nation (010)
@@ -29,7 +29,7 @@ Supported sumlevels:
 - Census Designated Place (160)
 
 To see the full list of tables that include geographic attribute data and their supported sumlevels, visit:
-* http://db.datausa.io/api/logic/?show=geo&sumlevel=all
+* http://api.datausa.io/api/logic/?show=geo&sumlevel=all
 
 More more detail on the [[Geography]] attribute, visit the [[Geography]] page
 
@@ -42,11 +42,11 @@ Courses represent instructional programs and can be found in both IPEDS and ACS 
 
 To access all course attributes:
 
-* http://db.datausa.io/attrs/cip/
+* http://api.datausa.io/attrs/cip/
 
 or to access attribute data on a particular CIP code
 
-* http://db.datausa.io/attrs/cip/40/
+* http://api.datausa.io/attrs/cip/40/
 
 Supported sumlevels:
 - 2-digit (_In ACS PUMS data only 2-digit data is available._)
@@ -55,7 +55,7 @@ Supported sumlevels:
 
 
 To see the full list of tables that include course attribute data and their supported sumlevels, visit:
-* http://db.datausa.io/api/logic/?show=cip&sumlevel=all
+* http://api.datausa.io/api/logic/?show=cip&sumlevel=all
 
 
 
@@ -65,11 +65,11 @@ Industry data in DataUSA is based around the 2012 NAICS-based codes from ACS PUM
 
 To access all industry attributes:
 
-* http://db.datausa.io/attrs/naics/
+* http://api.datausa.io/attrs/naics/
 
 or to access attribute data on a particular naics code
 
-* http://db.datausa.io/attrs/naics/111/
+* http://api.datausa.io/attrs/naics/111/
 
 Supported sumlevels:
 - Sector (0)
@@ -77,7 +77,7 @@ Supported sumlevels:
 - Group (2)
 
 To see the full list of tables that include industry attribute data and their supported sumlevels, visit:
-* http://db.datausa.io/api/logic/?show=naics&sumlevel=all
+* http://api.datausa.io/api/logic/?show=naics&sumlevel=all
 
 # Occupation (soc)
 
@@ -86,11 +86,11 @@ Occupation data in DataUSA is based around the 2012 SOC-based codes from ACS PUM
 
 To access all occupation attributes:
 
-* http://db.datausa.io/attrs/soc/
+* http://api.datausa.io/attrs/soc/
 
 or to access attribute data on a particular naics code
 
-* http://db.datausa.io/attrs/soc/110000/
+* http://api.datausa.io/attrs/soc/110000/
 
 Supported sumlevels:
 - Major Group (0)
@@ -99,16 +99,16 @@ Supported sumlevels:
 - Detailed Occupation (3)
 
 To see the full list of tables that include occupation attribute data and their supported sumlevels, visit:
-* http://db.datausa.io/api/logic/?show=soc&sumlevel=all
+* http://api.datausa.io/api/logic/?show=soc&sumlevel=all
 
 # University
 To access data on a university:
-* http://db.datausa.io/attrs/university/142115/
+* http://api.datausa.io/attrs/university/142115/
 
 # Sector
 To list all available education sectors:
-* http://db.datausa.io/attrs/sector
+* http://api.datausa.io/attrs/sector
 
 
 ## List all Available Attributes
-* http://db.datausa.io/attrs/list/
+* http://api.datausa.io/attrs/list/
