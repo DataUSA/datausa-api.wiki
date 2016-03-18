@@ -7,21 +7,21 @@ The DataUSA API allows users to access slices of data across multiple government
 
 Let's breakdown an example API call:
 
-    http://db.datausa.io/api/?show=cip&sumlevel=all
+    http://api.datausa.io/api/?show=cip&sumlevel=all
 
 In its most basic form, all API calls required two parameters: a show variable and a sumlevel variable. In this example we are showing "cip" (aka CIP, Classification of Instructional Programs) across all sumlevels. CIP codes are available at four basic sumlevels: 2-digit (high level), 4 digit, 6-digit (most detailed) and all (2, 4 and 6).
 
 If we only want the high level CIP codes, we could ask for:
 
-    http://db.datausa.io/api/?show=cip&sumlevel=2
+    http://api.datausa.io/api/?show=cip&sumlevel=2
 
 If we look at the response, we are receiveing many columns. If we are only interested an a particular column we can ask for just that:
 
-    http://db.datausa.io/api/?show=cip&sumlevel=2&required=grads_total
+    http://api.datausa.io/api/?show=cip&sumlevel=2&required=grads_total
 
 If we want multiple columns, we can provide a comma-separated list to required:
 
-    http://db.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
+    http://api.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
 
 ## Limitations
 The API mirrors the underlying aggregated table structure. Consequently, currently not all possible variables are available for simultaneous retrieval from the API. Check each dataset's table lists to understand supported variable combinations.
@@ -30,4 +30,4 @@ The API mirrors the underlying aggregated table structure. Consequently, current
 
 To download the data as a CSV, simply add csv into the URL as follows:
 
-    http://db.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_women
+    http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_women
