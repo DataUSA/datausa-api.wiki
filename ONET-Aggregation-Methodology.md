@@ -1,6 +1,6 @@
 # ONET Data
 
-We use the Skills.txt file from the [O*NET Database](http://www.onetcenter.org/dl_files/db_20_0.zip), currently we are using revision 20.0 of the database.
+We use the Skills.txt file from the [O*NET Database](http://www.onetcenter.org/dl_files/db_19_0.zip), currently we are using revision 19.0 of the database.
 
 
 # Skills by Occupation
