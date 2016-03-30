@@ -2,20 +2,20 @@
 
 The default universe for DataUSA aggregations is the "workforce" universe, which includes rows meeting the following criteria:
 
-#### Workforce Universe
+#### Workforce Universe (e.g. num_ppl)
 * WAGP > 0
 * AGEP >= 16
 * ESR is one of: 1, 2, 4, 5
 
 Other universes used in aggregation include, "full time", "part time" and "5+".
 
-#### Full-time Universe
+#### Full-time Universe (e.g. num_ppl_ft)
 * WAGP > 0
 * AGEP >= 16
 * WKHP >= 35
 * ESR is one of: 1, 2, 4, 5
 
-#### Part-time Universe
+#### Part-time Universe (e.g. num_ppl_pt)
 * WAGP > 0
 * AGEP >= 16
 * WKHP < 35
