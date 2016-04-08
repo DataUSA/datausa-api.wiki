@@ -4,4 +4,4 @@ The search API powers the autocomplete search on the site, you may use it as fol
 
 http://api.datausa.io/attrs/search/?q=new
 
-http://api.datausa.io/attrs/search/?q=mass&kind=geo
+http://api.datausa.io/attrs/search/?q=phys&kind=soc
