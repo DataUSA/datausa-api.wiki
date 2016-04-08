@@ -11,6 +11,6 @@
   * [[BLS API]]
   * [[CBP API]]
   * [[County Health Rankings API]]
-
+* [[Search API]]
 * [[PUMS Aggregation Methodology]]
 * [[ONET Aggregation Methodology]]
