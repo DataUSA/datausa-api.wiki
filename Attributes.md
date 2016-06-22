@@ -120,5 +120,10 @@ The ACS occupation codes are identifiers created by Data USA to impose a structu
 
 * http://api.datausa.io/attrs/acs_occ
 
+# ACS Industry Codes
+The ACS industry codes are identifiers created by Data USA to impose a structure on the textual identifiers used in ACS tables. You can see a listing of ACS industry codes and their descriptions using the attributes API:
+
+* http://api.datausa.io/attrs/acs_ind
+
 ## List all Available Attributes
 * http://api.datausa.io/attrs/list/
