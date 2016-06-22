@@ -115,6 +115,10 @@ To access data on a university:
 To list all available education sectors:
 * http://api.datausa.io/attrs/sector
 
+# ACS Occupation Codes
+The ACS occupation codes are identifiers created by Data USA to impose a structure on the textual identifiers used in ACS tables. You can see a listing of ACS occupation codes and their descriptions using the attributes API:
+
+* http://api.datausa.io/attrs/acs_occ
 
 ## List all Available Attributes
 * http://api.datausa.io/attrs/list/
