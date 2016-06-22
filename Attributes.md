@@ -17,6 +17,10 @@ or to access attribute data on a particular geo code
 
 * http://api.datausa.io/attrs/geo/04000US25/
 
+to find a geography's parents use:
+* http://api.datausa.io/attrs/geo/04000US25/parents
+
+
 To view only states you may use:
 * http://api.datausa.io/attrs/geo/?sumlevel=state
 
