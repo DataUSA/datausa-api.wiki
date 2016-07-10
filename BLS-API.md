@@ -12,8 +12,8 @@ DataUSA contains growth projections for industries and occupations as well as [C
 |Name|Description|
 |---|---|
 |soc|NAICS occupation code|
-|emp_2012_thousands|Number of employees in 2012 (in thousands)|
-|emp_2022_thousands|Number of employees in 2022 (in thousands)|
+|emp_2014_thousands|Number of employees in 2014 (in thousands)|
+|emp_2024_thousands|Number of employees in 2024 (in thousands)|
 
 ## CES Data
 |Name|Description|
