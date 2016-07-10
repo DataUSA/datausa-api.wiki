@@ -4,9 +4,9 @@ DataUSA contains growth projections for industries and occupations as well as [C
 |Name|Description|
 |---|---|
 |naics|NAICS (industry) code|
-|emp_2002_thousands|Number of employees in 2002 (in thousands)|
-|emp_2012_thousands|Number of employees in 2012 (in thousands)|
-|emp_2022_thousands|Number of employees in 2022 (in thousands)|
+|emp_2004_thousands|Number of employees in 2004 (in thousands)|
+|emp_2014_thousands|Number of employees in 2014 (in thousands)|
+|emp_2024_thousands|Number of employees in 2024 (in thousands)|
 
 ## Occupation Growth
 |Name|Description|
@@ -28,5 +28,5 @@ DataUSA contains growth projections for industries and occupations as well as [C
 
 ## Examples
 
-* http://api.datausa.io/api/?show=naics&sumlevel=all&naics=111&required=emp_2012_thousands
-* http://api.datausa.io/api/?show=soc&sumlevel=all&soc=110000&required=emp_2012_thousands
+* http://api.datausa.io/api/?show=naics&sumlevel=all&naics=111&required=emp_2014_thousands
+* http://api.datausa.io/api/?show=soc&sumlevel=all&soc=110000&required=emp_2014_thousands
