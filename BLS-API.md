@@ -11,7 +11,7 @@ DataUSA contains growth projections for industries and occupations as well as [C
 ## Occupation Growth
 |Name|Description|
 |---|---|
-|soc|NAICS occupation code|
+|soc|SOC occupation code|
 |emp_2014_thousands|Number of employees in 2014 (in thousands)|
 |emp_2024_thousands|Number of employees in 2024 (in thousands)|
 
