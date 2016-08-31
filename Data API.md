@@ -1,7 +1,8 @@
 ## Contents
 * [Introduction](#intro)
 * [Query Parameters](#params)
-* [Filtering by Attributes](#filter)
+* [Basic Filtering](#filter)
+* [Advanced Filtering](#where)
 * [Substitutions](#subs)
 * [Limitations](#limitations)
 * [Download as CSV](#csv)
@@ -49,7 +50,7 @@ parameter|accepted values|description
 force|schema_name.table_name ([Example](http://api.datausa.io/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5))|Forces the use of a particular data table.
 limit|integer|Limits the number of rows returned by the query.
 order|any available column name|Column name to use for ordering the resulting data array.
-show (required)|any available attribute|A comma-separated list of attributes to show in the query.
+show (required)|any available [attribute](Attribute API)|A comma-separated list of attributes to show in the query.
 sort|`desc` or `asc`|Changes the sort order of the returned data array.
 sumlevel (required)|any available sumlevel for the given attribute|This restricts the data fetched to only display the specified sumlevel(s). If more than one "show" attribute is specified, sumlevel must be a comma-separated list with a value for each attribute.
 required|any available column name|A comma-separated list of column names to be returned in the query.
@@ -93,7 +94,7 @@ string ends with|$ (placed after text)|[&where=naics:3$](http://api.datausa.io/a
 not equal (integer)|!|[&where=avg_wage_rank:!1](http://api.datausa.io/api/?show=naics&sumlevel=0&where=avg_wage_rank:!1&order=avg_wage_rank&required=avg_wage_rank)
 not equal (string)|str!|[&where=geo:str!04000US25](http://api.datausa.io/api/?show=geo&sumlevel=state&where=geo:str!04000US25)
 
-## <a name="params" href="#subs">Substitutions</a>
+## <a name="subs" href="#subs">Substitutions</a>
 
 Sometimes, when requesting data for a specific attribute, the underlying dataset may only contain data for a higher level. For example, the [County Health Records (CHR)](#chr) dataset only contains geographies down to the county, so when requesting health data for a deeper geography the API will automatically find the closest parent. Take this example:
 
@@ -280,7 +281,7 @@ Geographies, industries and occupation classifications can change in the middle 
 |sex|SEX|
 
 
-## <a name="config" href="#acs">American Community Survey (ACS)</a>
+## <a name="acs" href="#acs">American Community Survey (ACS)</a>
 Data USA provides a view onto several American Community survey data tables. These tables include information on: population, income, veteran status, nativity, poverty, race, property, transportation, language and more. Below are a list of the support data tables and variables for ACS:
 
 #### yg

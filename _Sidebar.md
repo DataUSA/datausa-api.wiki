@@ -1,4 +1,4 @@
-* [Overview](Overview)
+* [Home](Home)
 * [Getting Started](Getting Started)
 	* [Javascript](Getting Started#js)
 	* [Python](Getting Started#python)
