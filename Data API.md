@@ -1,0 +1,729 @@
+## Contents
+* [Introduction](#intro)
+* [Query Parameters](#params)
+* [Filtering by Attributes](#filter)
+* [Substitutions](#subs)
+* [Limitations](#limitations)
+* [Download as CSV](#csv)
+* Variables by Dataset
+  * [IPEDS](#ipeds)
+  * [ACS PUMS](#pums)
+  * [American Community Survey (ACS)](#acs)
+  * [O*NET](#onet)
+  * [Bureau of Labor and Statistics (BLS)](#bls)
+  * [County Health Records (CHR)](#chr)
+  * [Bureau of Economic Analysis (BEA)](#bea)
+  * [County Business Patterns (CBP)](#cbp)
+
+## <a name="intro" href="#intro">Introduction</a>
+
+Let's breakdown an example data call:
+
+```
+http://api.datausa.io/api/?show=cip&sumlevel=all
+```
+
+In its most basic form, all API calls required two parameters: a show variable and a sumlevel variable. In this example we are showing "cip" (aka CIP, Classification of Instructional Programs) across all sumlevels. CIP codes are available at four basic sumlevels: 2-digit (high level), 4 digit, 6-digit (most detailed) and all (2, 4 and 6).
+
+If we only want the high level CIP codes, we could ask for:
+
+```
+http://api.datausa.io/api/?show=cip&sumlevel=2
+```
+
+If we look at the response, we are receiveing many columns. If we are only interested an a particular column we can ask for just that:
+
+```
+http://api.datausa.io/api/?show=cip&sumlevel=2&required=grads_total
+```
+
+If we want multiple columns, we can provide a comma-separated list to required:
+
+```
+http://api.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
+```
+
+## <a name="params" href="#params">Query Parameters</a>
+parameter|accepted values|description
+:--|:--|:--
+force|schema_name.table_name ([Example](http://api.datausa.io/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5))|Forces the use of a particular data table.
+limit|integer|Limits the number of rows returned by the query.
+order|any available column name|Column name to use for ordering the resulting data array.
+show (required)|any available attribute|A comma-separated list of attributes to show in the query.
+sort|`desc` or `asc`|Changes the sort order of the returned data array.
+sumlevel (required)|any available sumlevel for the given attribute|This restricts the data fetched to only display the specified sumlevel(s). If more than one "show" attribute is specified, sumlevel must be a comma-separated list with a value for each attribute.
+required|any available column name|A comma-separated list of column names to be returned in the query.
+where|[see documentation](#where)|Advanced filtering of columns, similar to the WHERE clause on SQL.
+year|`latest`, `oldest`, `all`, 4-digit year|Filters the returned data to the given year.
+
+## <a name="filter" href="#filter">Basic Filtering</a>
+
+There are two main ways to filter rows in the DataUSA API. One way is through strict equality. For example, if you were looking at all top level NAICS:
+
+```
+http://api.datausa.io/api?show=naics&sumlevel=0
+```
+
+You could filter the results to only show data from NAICS code 23, by adding `&naics=23` to the URL:
+
+```
+http://api.datausa.io/api?show=naics&sumlevel=0&naics=23
+```
+
+This is true for any column: you may restrict API results to that column through strict equality by using **column_name**=**value**.
+
+## <a name="where" href="#where">Advanced Filtering</a>
+
+Sometimes, however, it's necessary to filter not merely by equality but by other mechanisms. Using the `where` query parameter provides access to more complicated expressions. The basic syntax of using where is: `&where**=column_name:condition`
+
+Let's say we wanted to filter the results of an API call to only show top-level industries containing more than an estimated 10M people in the workforce. Here is how we would write that:
+
+```
+http://api.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:>10000000
+```
+
+Here is a list of the available expressions:
+
+expression|operator|example syntax|
+---|---|---
+greater than|>|[&where=num_ppl:>10000000](http://api.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:>10000000)
+less than|<|[&where=num_ppl:<10000000](http://api.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:<10000000)
+string starts with|^|[&where=naics:^23](http://api.datausa.io/api/?show=naics&sumlevel=0&where=naics:^23)
+string ends with|$ (placed after text)|[&where=naics:3$](http://api.datausa.io/api/?show=naics&sumlevel=0&where=naics:3$)
+not equal (integer)|!|[&where=avg_wage_rank:!1](http://api.datausa.io/api/?show=naics&sumlevel=0&where=avg_wage_rank:!1&order=avg_wage_rank&required=avg_wage_rank)
+not equal (string)|str!|[&where=geo:str!04000US25](http://api.datausa.io/api/?show=geo&sumlevel=state&where=geo:str!04000US25)
+
+## <a name="params" href="#subs">Substitutions</a>
+
+Sometimes, when requesting data for a specific attribute, the underlying dataset may only contain data for a higher level. For example, the [County Health Records (CHR)](#chr) dataset only contains geographies down to the county, so when requesting health data for a deeper geography the API will automatically find the closest parent. Take this example:
+
+```
+http://api.datausa.io/api/?show=geo&required=diabetes&sumlevel=all&geo=31000US14460
+```
+
+Here we are requesting the diabetes rate for the Boston-Cambridge-Newtown, MA-NH Metro Area, but because that depth is not available for this dataset, the API returns data for the state of Massachusetts. When looking at the JSON data that is returned, this substitution is passed as the `"subs"` key:
+
+```json
+{
+  "data": ...,
+  "headers": ...,
+  "source": ...,
+  "subs": {
+    "geo": "04000US25"
+  },
+  "logic": ...
+}
+```
+
+## <a name="limitations" href="#limitations">Limitations</a>
+The API mirrors the underlying aggregated table structure. Consequently, currently not all possible variables are available for simultaneous retrieval from the API. Check each dataset's table lists to understand supported variable combinations.
+
+## <a name="csv" href="#csv">Download as CSV</a>
+
+To download the data as a CSV, simply add csv into the URL as follows:
+
+```
+http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_women
+```
+
+## <a name="ipeds" href="#ipeds">IPEDS</a>
+
+#### Tuition
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|cip|[course ID](Attribute API#cip)|
+|university|[university ID](Attribute API#university)|
+|sector|[sector ID](Attribute API#sector)|
+|oos_tuition|out of state tuition|
+|oos_fee|out of state fee|
+|state_tuition|in-state tuition|
+|state_fee|in-state fee|
+|district_tuition|in-district tuition|
+|district_fee|in-district fee|
+|state_tuition_grads|state tuition (graduate students)|
+|district_tuition_grads|district tuition (graduate students)|
+|oss_tuition_grads|out of state tuition (graduate students)|
+|state_fee_grads|state fee (graduate students)|
+|district_fee_grads|district fee (graduate students)|
+|oss_fee_grads|out of state fee (graduate students)|
+
+#### Enrollment
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|university|[university ID](Attribute API#university)|
+|geo_id|[location ID](Attribute API#geo)|
+|enrolled_nonresident|enrolled non-residents|
+|enrolled_hawaiian|enrolled hawaiian|
+|enrolled_unknown|enrolled unknown Race|
+|enrolled_men|enrolled men|
+|enrolled_multiracial|enrolled multiracial|
+|enrolled_hispanic|enrolled hispanic|
+|enrolled_black|enrolled black|
+|enrolled_asian|enrolled asian|
+|enrolled_white|enrolled white|
+|enrolled_total|enrolled total|
+|enrolled_native|enrolled native|
+|enrolled_women|enrolled women|
+
+#### Graduates
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|university|[university ID](Attribute API#university)|
+|cip|[course ID](Attribute API#cip)|
+|degree|[degree ID](Attribute API#degree)|
+|geo_id|[location ID](Attribute API#geo)|
+|grads_total|total graduates|
+|grads_men|men graduates|
+|grads_women|women graduates|
+|grads_black_men|black men graduates|
+|grads_multi|multiracial graduates|
+|grads_white_women|white women graduates|
+|grads_hispanic_men|hispanic men graduates|
+|grads_nonresident|non-resident graduates|
+|grads_native|native American graduates|
+|grads_hispanic|hispanic graduates|
+|grads_hawaiian|hawaiian and Pacific Islander graduates|
+|grads_multi_men|multiracial men graduates|
+|grads_black|black graduates|
+|grads_native_women|native women graduates|
+|grads_multi_women|multiracial women graduates|
+|grads_asian_women|asian women graduates|
+|grads_unknown|unknown race graduates|
+|grads_hawaiian_men|hawaiian men graduates|
+|grads_hawaiian_women|hawaiian women graduates|
+|grads_asian|asian graduates|
+|grads_nonresident_women|non-resident women graduates|
+|grads_unknown_men|unknown race men graduates|
+|grads_native_men|native American men graduates|
+|grads_asian_men|asian men graduates|
+|grads_unknown_women|unknown race women graduates|
+|grads_black_women|black women graduates|
+|grads_white_men|white men graduates|
+|grads_white|white graduates|
+|grads_nonresident_men|non-resident men graduates|
+|grads_hispanic_women|hispanic women graduates|
+
+## <a name="pums" href="#pums">ACS PUMS</a>
+
+column name|description
+---|---
+num_records|number of PUMS records collapsed to generate the estimate
+num_records_ft|number of full-time records collapsed to generate the estimate
+num_records_pt|number of part-time records collapsed to generate the estimate
+avg_wage|average wage estimate
+avg_wage_ft|average wage full-time employees estimate
+avg_wage_pt|average wage part-time employees estimate
+avg_wage_moe|average wage margin of error
+avg_wage_ft_moe|average wage full-time margin of error
+avg_wage_pt_moe|average wage part-time margin of error
+num_ppl|estimated number of people in the workforce
+num_ppl_ft|estimated number of full-time employed people
+num_ppl_pt|estimated number of part-time employed people
+num_ppl_moe|estimated number of people margin of error
+num_ppl_ft_moe|estimated number of people full-time margin of error
+num_ppl_pt_moe|estimated number of people part-time margin of error
+avg_age|average age estimate
+avg_age_ft|average age full-time employees estimate
+avg_age_pt|average age part-time employees estimate
+avg_age_moe|average age margin of error
+avg_age_ft_moe|average age margin of error full-time employees
+avg_age_pt_moe|average age margin of error part-time employees
+
+*Note*: `num_ppl` represents people over the age of 16 in the workforce. In the ygb table, `num_ppl` is replaced by `num_over5` to represent all people over the age of 5 years old.
+
+#### Aggregation Methodology
+
+Data USA incorporates 4 universes from the ACS PUMS dataset (the default usually being "Workforce"). Here are is the aggregation criteria for these workforces:
+
+##### Workforce Universe (e.g. num_ppl)
+* WAGP > 0
+* AGEP >= 16
+* ESR is one of: 1, 2, 4, 5
+
+##### Full-time Universe (e.g. num_ppl_ft)
+* WAGP > 0
+* AGEP >= 16
+* WKHP >= 35
+* ESR is one of: 1, 2, 4, 5
+
+##### Part-time Universe (e.g. num_ppl_pt)
+* WAGP > 0
+* AGEP >= 16
+* WKHP < 35
+* ESR is one of: 1, 2, 4, 5
+
+##### 5+ Universe (only for num_over5)
+* AGEP >= 5
+
+All wage estimate values are adjusted using the ADJINC variable.
+
+##### 5-year Estimates
+Geographies, industries and occupation classifications can change in the middle of a single 5-year PUMS estimate. Since data are recorded in the classification in which they are collected, these changes add additional uncertainty to the PUMS 5-year estimate. In order to compensate in many cases for the lack of 1:1 mappings between old and new classifications, we will, apply a randomized redistribution from the old classification system to the new one. For occupations and industries the probability is based upon the Census Bureau's Industry and Occupation Conversion Rates tables. For geography (the issue only arises with PUMA-level data) it is based upon [IPUMS' crosswalk methodology](https://usa.ipums.org/usa/volii/pumas10.shtml).
+
+##### Column Mapping
+
+|Data USA|Base PUMS|
+|---|---|
+|birthplace|POBP|
+|cip|FOD1P|
+|degree|SCHL|
+|naics|NAICSP|
+|soc|SOCP|
+|race|RAC1P|
+|age|AGEP|
+|sex|SEX|
+
+
+## <a name="config" href="#acs">American Community Survey (ACS)</a>
+Data USA provides a view onto several American Community survey data tables. These tables include information on: population, income, veteran status, nativity, poverty, race, property, transportation, language and more. Below are a list of the support data tables and variables for ACS:
+
+#### yg
+*Sources: B01002, B01003, B19013, B08136, B08006, B05001, B25003, B25077, B16001*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|age|median Age|
+|pop|population|
+|non_us_citizens|percentage of population that are Non-US Citizens|
+|mean_commute_minutes|mean Commute Time in Minutes|
+|income|median Household Income|
+|owner_occupied_housing_units|percentage of housing units that are Owner occupied|
+|median_property_value|median property value|
+|median_property_value_moe|median property value, margin of error|
+|pop_rank|rank of population (for its sumlevel)|
+|income_rank|rank of income (for its sumlevel)|
+|us_citizens|percentage of population that are US citizen|
+|non_eng_speakers_pct|percentage of population that speak a language other than English|
+
+#### yg_conflict
+*Source: B21002*
+*Universe: Civilian Veterans 18 Years and Over*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|conflict_total|total number of Veterans|
+|conflict_wwii|total number of World War II Veterans|
+|conflict_korea|total number of Korean War Veterans|
+|conflict_vietnam|total number of Vietnam Veterans|
+|conflict_gulf90s|total number of Gulf War (90s) Veterans|
+|conflict_gulf01|total number of Gulf War (01-present) Veterans|
+
+#### yg_income
+*Source: B19013*
+*Universe: Households*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|income_black|median income for Black people|
+|income_native|median income for Native American people|
+|income_asian|median income for Asian people|
+|income_hawaiian|median income for Hawaiian people|
+|income_white|median income for White people|
+|income_hispanic|median income for Hispanic people|
+|income_2ormore|median income for people of two or more|
+
+#### yg_income_distribution
+*Source: B19001*
+*Universe: Households*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|income_under10|number of households whose income is $10K or less|
+|income_10to15|number of households whose income is between $10-15K|
+|income_15to20|number of households whose income is between $15-20K|
+|income_20to25|number of households whose income is between $20-25K|
+|income_25to30|number of households whose income is between $25-30K|
+|income_30to35|number of households whose income is between $30-35K|
+|income_35to40|number of households whose income is between $35-40K|
+|income_40to45|number of households whose income is between $40-45K|
+|income_45to50|number of households whose income is between $45-50K|
+|income_50to60|number of households whose income is between $50-60K|
+|income_50to60|number of households whose income is between $50-60K|
+|income_60to75|number of households whose income is between $60-75K|
+|income_75to100|number of households whose income is between $75-100K|
+|income_100to125|number of households whose income is between $100-125K|
+|income_125to150|number of households whose income is between $125-150K|
+|income_150to200|number of households whose income is between $150-200K|
+|income_200over|number of households whose income is $200K+|
+|totalhouseholds|total number of households|
+
+
+#### yg_nativity_age
+*Source: B06001*
+*Universe: Total Population in the United States*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|nativity_foreign|number of foreign born (non-Native citizens)|
+|nativity_foreign_under5|population of Foreign born people under the age of 5|
+|nativity_foreign_5to17|foreign born people 5-17 years old|
+|nativity_foreign_18to24|foreign born people 18-24 years old|
+|nativity_foreign_25to34|foreign born people 25-34 years old|
+|nativity_foreign_35to44|foreign born people 35-44 years old|
+|nativity_foreign_45to54|foreign born people 45-54 years old|
+|nativity_foreign_55to59|foreign born people 54-59 years old|
+|nativity_foreign_60to61|foreign born people 60-61 years old|
+|nativity_foreign_62to64|foreign born people 62-64 years old|
+|nativity_foreign_65to74|foreign born people 65-74 years old|
+|nativity_foreign_75over|foreign born people 75+ years old|
+|nativity_us|number of US natives (includes those born in the US as well as those born as natives outside the US)|
+|nativity_us_under5|number of US natives under 5 years old|
+|nativity_us_5to17|US natives 5-17 years old|
+|nativity_us_18to24|US natives 18-24 years old|
+|nativity_us_25to34|US natives 25-34 years old|
+|nativity_us_35to44|US natives 35-44 years old|
+|nativity_us_45to54|US natives 45-54 years old|
+|nativity_us_55to59|US natives 54-59 years old|
+|nativity_us_60to61|US natives 60-61 years old|
+|nativity_us_62to64|US natives 62-64 years old|
+|nativity_us_65to74|US natives 65-74 years old|
+|nativity_us_75over|US natives 75+ years old|
+
+#### yg_poverty
+*Source: B17001*
+*Universe: Population for Whom Poverty Status Is Determined*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|income_below_poverty|population living below the poverty line, for whom poverty status is determined|
+|pop_poverty_status|population for whom poverty status is determined|
+|poverty_female|females with income below poverty level|
+|poverty_male|males with income below poverty level|
+|poverty_female_5|females under 5 years old with income below poverty level|
+|poverty_female_6to11|females 6-11 years old with income below poverty level|
+|poverty_female_12to14|females 12-14 years old with income below poverty level|
+|poverty_female_15|females 15 years old with income below poverty level|
+|poverty_female_16to17|females 16-17 years old with income below poverty level|
+|poverty_female_18to24|females 18-24 years old with income below poverty level|
+|poverty_female_25to34|females 25-34 years old with income below poverty level|
+|poverty_female_35to44|females 35-44 years old with income below poverty level|
+|poverty_female_45to54|females 45-54 years old with income below poverty level|
+|poverty_female_55to64|females 55-64 years old with income below poverty level|
+|poverty_female_65to74|females 65-74 years old with income below poverty level|
+|poverty_female_75over|females 75+ years old with income below poverty level|
+|poverty_male_5|males under 5 years old with income below poverty level|
+|poverty_male_6to11|males 6-11 years old with income below poverty level|
+|poverty_male_12to14|males 12-14 years old with income below poverty level|
+|poverty_male_15|males 15 years old with income below poverty level|
+|poverty_male_16to17|males 16-17 years old with income below poverty level|
+|poverty_male_18to24|males 18-24 years old with income below poverty level|
+|poverty_male_25to34|males 25-34 years old with income below poverty level|
+|poverty_male_35to44|males 35-44 years old with income below poverty level|
+|poverty_male_45to54|males 45-54 years old with income below poverty level|
+|poverty_male_55to64|males 55-64 years old with income below poverty level|
+|poverty_male_65to74|males 65-74 years old with income below poverty level|
+|poverty_male_75over|males 75+ years old with income below poverty level|
+
+
+#### yg_poverty_race
+*Source: B17001A, B17001B, B17001C, B17001D, B17001E, B17001F*
+*Universe: Population for Whom Poverty Status Is Determined*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|poverty_asian|asian population below poverty level|
+|poverty_white|white population below poverty level|
+|poverty_black|black population below poverty level|
+|poverty_native|american Indian and Alaska Native Alone population below poverty level|
+|poverty_other|other Race population below poverty level|
+|poverty_hawaiian|native Hawaiian and Other Pacific Islander population below poverty level|
+|poverty_2ormore|2 or more races population below poverty level|
+|poverty_white_non_hispanic|white non-Hispanic population below poverty level|
+|poverty_hispanic|hispanic population below poverty level|
+
+#### yg_property_tax
+*Source: B25102*
+*Universe: Total population Owner-occupied Housing Units (_Only looking at units with a mortgage_)*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|propertytax_less800|owner-occupied housing units with a mortgage and property taxes less than $800|
+|propertytax_800to1500|owner-occupied housing units with a mortgage and property taxes $800-$1,499|
+|propertytax_1500to2000|owner-occupied housing units with a mortgage and property taxes $1,500-$1,999|
+|propertytax_2000to3000|owner-occupied housing units with a mortgage and property taxes $2,000-$2,999|
+|propertytax_3000over|owner-occupied housing units with a mortgage and property taxes $3000+|
+|propertytax_none|owner-occupied housing units with a mortgage and  no property taxes|
+
+#### yg_property_value
+*Source: B25075*
+*Universe: Total population Owner-occupied Housing Units*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|propertyval_less10k|number of units with property value less than $10,000|
+|propertyval_10kto15k|$10,000 to $14,999|
+|propertyval_15kto20k|$15,000 to $19,999|
+|propertyval_20kto25k|$20,000 to $24,999|
+|propertyval_25kto30k|$25,000 to $29,999|
+|propertyval_30kto35k|$30,000 to $34,999|
+|propertyval_35kto40k|$35,000 to $39,999|
+|propertyval_40kto50k|$40,000 to $49,999|
+|propertyval_50kto60k|$50,000 to $59,999|
+|propertyval_60kto70k|$60,000 to $69,999|
+|propertyval_70kto80k|$70,000 to $79,999|
+|propertyval_80kto90k|$80,000 to $89,999|
+|propertyval_90kto100k|$90,000 to $99,999|
+|propertyval_100kto125k|$100,000 to $124,999|
+|propertyval_125kto150k|$125,000 to $149,999|
+|propertyval_150kto175k|$150,000 to $174,999|
+|propertyval_175kto200k|$175,000 to $199,999|
+|propertyval_200kto250k|$200,000 to $249,999|
+|propertyval_250kto300k|$250,000 to $299,999|
+|propertyval_300kto400k|$300,000 to $399,999|
+|propertyval_400kto500k|$400,000 to $499,999|
+|propertyval_500kto750k|$500,000 to $749,999|
+|propertyval_750kto1M|$750,000 to $999,999|
+|propertyval_1Mormore|$1,000,000 or more|
+
+#### yg_race
+*Source: B03002*
+*Universe: Total population*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|pop_native|population that is American Indian and Alaska Native|
+|pop_black|population that is Black or African American|
+|pop_white|population that is White|
+|pop_asian|population that is Asian|
+|pop_hawaiian|population that is Native Hawaiian and Other Pacific Islander|
+|pop_other|population that is some other race|
+|pop_2ormore|population that is 2 or more races|
+|pop_latino|population that is Hispanic or Latino|
+
+#### yg_tenure
+*Source: B25003*
+*Universe: Occupied Housing Units*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|households_renter_occupied|number of renter-occupied households|
+|households_owner_occupied|number of owner-occupied households|
+|households|number of households|
+
+#### yg_transport
+*Source: B08301*
+*Universe: Workers 16 Years and Over*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|transport_bicycle|number of workers who commute by bicycle|
+|transport_carpooled|number of workers who commute by carpool|
+|transport_drove|number of workers who commute by driving alone?|
+|transport_motorcycle|number of workers who commute by carpool|
+|transport_other|number of workers who commute by other methods|
+|transport_publictrans|number of workers who commute by public transit (excluding taxi)|
+|transport_taxi|number of workers who commute by taxi|
+|transport_walked|number of workers who commute by walking|
+|transport_home|number of workers who work at home|
+|workers|total number of workers|
+
+#### yg_travel_time
+*Source: B08303*
+*Universe: Workers 16 Years and Over Who Did Not Work at Home*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|travel_less5|number of households whose commute time is less than 5 minutes|
+|travel_5to9|number of households whose commute time is 5-9 minutes|
+|travel_10to14|number of households whose commute time is 10-14 minutes|
+|travel_15to19|number of households whose commute time is 15-19 minutes|
+|travel_20to24|number of households whose commute time is 20-24 minutes|
+|travel_25to29|number of households whose commute time is 25-29 minutes|
+|travel_30to34|number of households whose commute time is 30-34 minutes|
+|travel_35to39|number of households whose commute time is 35-39 minutes|
+|travel_40to44|number of households whose commute time is 40-44 minutes|
+|travel_45to59|number of households whose commute time is 45-59 minutes|
+|travel_60to89|number of households whose commute time is 60-89 minutes|
+|travel_90over|number of households whose commute time is 90+ minutes|
+
+
+
+#### yg_vehicles
+*Source: B08014*
+*Universe: Workers 16 Years and Over in Households*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|vehicles_none|households with no vehicles|
+|vehicles_1|households with 1 vehicle|
+|vehicles_2|households with 2 vehicles|
+|vehicles_3|households with 3 vehicles|
+|vehicles_4|households with 4 vehicles|
+|vehicles_5over|households with 5+ vehicles|
+
+
+#### ygi_num_emp
+*Source: C24030*
+*Universe: Civilian Employed Population 16 Years and Over*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|num_emp|number of employees|
+|num_emp_rca|[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|
+
+#### ygl_speakers
+*Source: B16001*
+*Universe: Population 5 Years and Over*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|language|[language ID](Attribute API#language)|
+|num_speakers|number of speakers of the language|
+
+#### ygo_med_earnings
+*Source: B24012*
+*Universe: Civilian Employed Population 16 Years and Over With Earnings*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|acs_occ|[occupation ID](Attribute API#soc)|
+|med_earnings|median earnings|
+
+#### ygo_num_emp
+*Source: C24010*
+*Universe: Civilian Employed Population 16 Years and Over*
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo)|
+|acs_occ|[occupation ID](Attribute API#soc)|
+|num_emp|number of employees|
+|num_emp_male|number of male employees|
+|num_emp_female|number of female employees|
+|num_emp_rca|number of employees [RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage)|
+|num_emp_rca|[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|
+
+## <a name="config" href="#onet">O*NET</a>
+Data USA uses the Skills.txt file from revision 19.0 of the [O*NET Database](http://www.onetcenter.org/dl_files/db_19_0.zip).
+
+#### Skills by Course
+We crosswalk the O*NET codes to CIP codes using data from the [National Crosswalk Service Center](http://www.xwalkcenter.org/index.php/classifications/crosswalks) and compute mean level values for each CIP at 2, 4 and 6-digit levels.
+
+|column name|description|
+|---|---|
+|cip|[course ID](Attribute API#cip)|
+|skill|O*NET skill identifier|
+|value|value describing the importance of the skill to the course|
+|value_rca|RCA calculation for the skill value|
+
+
+#### Skills by Occupation
+We use the level values (SCALEID=LV) for each skill. In addition the values provided directly by O*NET we also compute additional values based on parent grouping. This allows to provide reference data for an occupation's parent grouping if it is not available in the O*NET skills database.
+
+|column name|description|
+|---|---|
+|soc|[occupation ID](Attribute API#soc)|
+|skill|O*NET Skill identifier|
+|value|value describing the importance of the skill to the course|
+|value_rca|RCA calculation for the skill value|
+
+## <a name="bls" href="#bls">Bureau of Labor and Statistics (BLS)</a>
+Data USA contains growth projections for industries and occupations, as well as [CES](http://www.bls.gov/ces/) data on employment from the Bureau of Labor and Statistics.
+
+#### Industry Growth
+|column name|description|
+|---|---|
+|naics|[industry ID](Attribute API#naics)|
+|emp_2002_thousands|number of employees in 2002 (in thousands)|
+|emp_2012_thousands|number of employees in 2012 (in thousands)|
+|emp_2022_thousands|number of employees in 2022 (in thousands)|
+
+#### Occupation Growth
+|column name|description|
+|---|---|
+|soc|[occupation ID](Attribute API#soc)|
+|emp_2012_thousands|number of employees in 2012 (in thousands)|
+|emp_2022_thousands|number of employees in 2022 (in thousands)|
+
+#### CES Data
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|naics|[industry ID](Attribute API#naics)|
+|employees_thousands|employees (in thousands)|
+|avg_hrly_earnings|average hourly earnings|
+|avg_wkly_hrs|average weekly hours|
+
+## <a name="chr" href="#chr">County Health Rankings (CHR)</a>
+Data USA contains data from the University of Wisconsin's County Health Rankings. Visit the [CHR website for more detailed documentation](http://www.countyhealthrankings.org/rankings/data).
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|geo|[location ID](Attribute API#geo) (State or County)|
+|adult_smoking|percentage of adults that reported currently smoking|
+|adult_obesity|percentage of adults that report BMI >= 30|
+|excessive_drinking|percentage of adults that report excessive drinking|
+|motor_vehicle_crash_deaths|motor vehicle crash deaths per 100,000 population|
+|homicide_rate|number or deaths due to homicide per 100,000 population|
+|sexually_transmitted_infections|number of newly diagnosed chlamydia cases per 100,000 population|
+|health_care_costs|amount of price-adjusted Medicare reimbursements per enrollee|
+|diabetes|percentage of adults aged 20 and above with diagnosed diabetes|
+|hiv_prevalence_rate|number of persons living with a diagnosis of human immunodeficiency virus (HIV) infection per 100,000 population|
+|violent_crime|number of reported violent crime offenses per 100,000 population|
+|alcoholimpaired_driving_deaths|percentage of driving deaths with alcohol involvement|
+
+## <a name="bea" href="#bea">Bureau of Economic Analysis (BEA)</a>
+Data USA contains data from the Input/Output tables published by the Bureau of Economic Analysis County Health Rankings.
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|industry_iocode|[BEA industry ID](#iocode)|
+|commodity_iocode|[BEA commodity ID](#iocode)|
+|value_millions|production value in millions USD|
+|industry_level|[industry](#iocode) depth level|
+
+## <a name="cbp" href="#cbp">County Business Patterns (CBP)</a>
+
+|column name|description|
+|---|---|
+|year|year|
+|geo|[location ID](Attribute API#geo) (Nation, State, County)|
+|naics|[industry ID](Attribute API#naics)|
+|est|number of establishments|
+|ap|annual payroll
+|ap_nf|annual payroll noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
+|emp|number of employees|
+|emp_nf|number of employees noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
