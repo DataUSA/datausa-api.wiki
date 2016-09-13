@@ -693,6 +693,10 @@ Data USA contains data from the University of Wisconsin's County Health Rankings
 |---|---|
 |year|4-digit year value|
 |geo|[location ID](Attribute API#geo) (State or County)|
+|primary_care_physicians|ratio of the population to total primary care physicians|
+|dentists|ratio of the county population to total dentists in the county|
+|mental_health_providers|ratio of the county population to the number of mental health providers including psychiatrists, psychologists, licensed clinical social workers, counselors, marriage and family therapists and advanced practice nurses specializing in mental health care|
+|other_primary_care_providers|number of other primary care provders per the population of a county, which include nurse practitioners, physician assistants, and clinical nurse specialists|
 |adult_smoking|percentage of adults that reported currently smoking|
 |adult_obesity|percentage of adults that report BMI >= 30|
 |excessive_drinking|percentage of adults that report excessive drinking|
@@ -704,6 +708,46 @@ Data USA contains data from the University of Wisconsin's County Health Rankings
 |hiv_prevalence_rate|number of persons living with a diagnosis of human immunodeficiency virus (HIV) infection per 100,000 population|
 |violent_crime|number of reported violent crime offenses per 100,000 population|
 |alcoholimpaired_driving_deaths|percentage of driving deaths with alcohol involvement|
+|premature_death|years of potential life lost before age 75 per 100,000 population|
+|poor_or_fair_health|percentage of adults reporting fair or poor health (age-adjusted)|
+|poor_physical_health_days|average number of physically unhealthy days reported in past 30 days (age-adjusted)|
+|poor_mental_health_days|average number of mentally unhealthy days reported in past 30 days (age-adjusted)|
+|low_birthweight|percentage of live births with low birthweight (< 2500 grams)|
+|food_environment_index|takes both proximity to healthy foods and income into account|
+|physical_inactivity|percentage of adults aged 20 and over reporting no leisure-time physical activity|
+|access_to_exercise_opportunities|percentage of individuals who live reasonably close to a location for physical activity|
+|teen_births|number of births per 1,000 female population, ages 15-19|
+|uninsured|percentage of the population under age 65 that has no health insurance coverage|
+|preventable_hospital_stays|the hospital discharge rate for ambulatory care-sensitive conditions per 1,000 fee-for-service Medicare enrollees|
+|diabetic_screening|percentage of diabetic fee-for-service Medicare patients ages 65-75 whose blood sugar control was monitored in the past year using a test of their glycated hemoglobin (HbA1c) levels|
+|mammography_screening|percentage of female fee-for-service Medicare enrollees age 67-69 that had at least one mammogram over a two-year period|
+|high_school_graduation|percentage of the ninth-grade cohort in public schools that graduates from high school in four years|
+|some_college|percentage of the population ages 25-44 with some post-secondary education, such as enrollment in vocational/technical schools, junior colleges, or four-year colleges, including individuals who pursued education following high school but did not receive a degree|
+|children_in_poverty|percentage of children under age 18 living in poverty|
+|children_in_singleparent_households|percentage of children in family households that live in a household headed by a single parent (male or female head of household with no spouse present)|
+|social_associations|number of social associations per 10,000 population, including membership organizations such as civic organizations, bowling centers, golf clubs, fitness centers, sports organizations, religious organizations, political organizations, labor organizations, business organizations, and professional organizations|
+|injury_deaths|number of deaths due to injury per 100,000 population|
+|polution_ppm|average daily density of fine particulate matter in micrograms per cubic meter (PM2.5)|
+|drinking_water_violations|percentage of population being served by community water systems with health-based drinking water violations|
+|severe_housing_problems|percentage of households with at least 1 or more of the following housing problems: housing unit lacks complete kitchen facilities, housing unit lacks complete plumbing facilities, household is severely overcrowded, and/or household is severely cost burdened|
+|population_living_in_a_rural_area|percentage of population living in a rural area|
+|premature_ageadjusted_mortality|years of potential life lost before age 75 per 100,000 population (age-adjusted to the 2000 US population)|
+|infant_mortality|number of deaths among children less than one year of age per 1,000 live births|
+|child_mortality|number of deaths among children under age 18 per 100,000 population|
+|food_insecurity|percentage of the population who did not have access to a reliable source of food during the past year|
+|limited_access_to_healthy_foods|percentage of the population who are low income and do not live close to a grocery store|
+|drug_poisoning_deaths|number of deaths due to drug poisoning per 100,000 population|
+|uninsured_adults|percentage of the population ages 18 to 65 that has no health insurance coverage|
+|uninsured_children|percentage of children under age 19 without health insurance|
+|could_not_see_doctor_due_to_cost|percentage of adults who could not see a doctor in the past 12 months because of cost|
+|children_eligible_for_free_lunch|percentage of children enrolled in public schools eligible for free lunch|
+|unemployment|percentage of the civilian labor force, age 16 and older, that is unemployed but seeking work|
+|income_inequality|ratio of household income at the 80th percentile to that at the 20th percentile|
+|driving_along_to_work|percentage of the workforce that usually drives alone to work|
+|long_commute__driving_alone|percentage of commuters, among those who commute to work by car, truck, or van alone, who drive longer than 30 minutes to work each day|
+|population_that_is_not_proficient_in_english|percentage of population that is not proficient in English|
+|population_estimate|resident population.|
+|median_household_income|income at which half the households earn more and half the households earn less|
 
 ## <a name="bea" href="#bea">Bureau of Economic Analysis (BEA)</a>
 Data USA contains data from the Input/Output tables published by the Bureau of Economic Analysis County Health Rankings.
