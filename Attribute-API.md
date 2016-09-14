@@ -100,7 +100,7 @@ puma|795|Public Use Micro Data Sample Area, a census subdivision of US states
 We have also included a special mechanism for getting both the counties inside an MSA or the tracts inside a place. To do this, indicate `sumlevel=county` but **also specify the geo ID of an MSA** (e.g. `geo=31000US10420`). Ordinarily this would be an API call that would return no data since `geo=31000US10420` is mutually exclusive to `sumlevel=county`, however when this special case arises the API recognizes the discrepancy between the specified geo and the desired sumlevel, and uses that to return all counties within the `31000US10420` MSA.
 
 ```
-http://db.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US10420&year=latest
+http://api.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US10420&year=latest
 ```
 
 ## <a name="cip" href="#cip">Courses (cip)</a>
