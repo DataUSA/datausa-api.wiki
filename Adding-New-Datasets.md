@@ -9,5 +9,8 @@ Geographic identifiers are special strings that denote different levels of the U
 |---|---|---|
 |Nation (United States)|01000US||
 |State|04000USXX|Where XX is a 2-digit FIPS code|
-|County|05000USXXYYY|Where XX is a 2-digit FIPS state code and YYY is a 3-digit county code|
+|County|05000USXXAAA|Where XX is a 2-digit FIPS state code and AAA is a 3-digit county code|
+|Place|1600USXXBBBBB|Where XX is a 2-digit FIPS state code and BBBBB is a 5-digit place code|
+|Metropolitan Statistical Area|3100USCCCCC|Where CCCCC is a 5-digit MSA code|
+|Tract|14000USXXAAADDDDDD|Where XX is a 2-digit FIPS state code and AAA is a 3-digit county code and DDDDD is a 5-digit tract code|
 
