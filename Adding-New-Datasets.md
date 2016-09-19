@@ -21,3 +21,7 @@ By convention, all geography columns should be text fields named *geo*.
 Data USA is primarily built around the PUMS NAICS. For a full listing of all PUMS NAICS codes visit the attribute list at <https://api.datausa.io/attrs/naics/>. As a secondary option, data sets may also use BLS NAICS codes provided as an attribute list at <https://api.datausa.io/attrs/bls_naics/>.
 
 For a dataset to work appropriately, it should either be completely contained by the list of PUMS NAICS or completely contained by the list of BLS NAICS codes (mixing the two lists is considered invalid). Every row of data in a new source should correspond to a valid NAICS code (either PUMS or BLS) to be considered valid data. 
+
+## Occupations (SOC)
+
+Like the industry (NAICS) codes, in Data USA the occupational data is built primarily around the SOC PUMS standard. For a complete listing of valid PUMS codes visit the SOC attribute list <https://api.datausa.io/attrs/soc/>. Also available as a secondary option are the BLS style SOC codes from <https://api.datausa.io/attrs/bls_soc/>. Again, for a dataset to be considered valid, it should either be completely contained by the list of PUMS SOC or completely contained by the list of BLS SOC codes (mixing the two lists is not considered valid). Every row of data in a new source should contain a SOC code that is present in the attribute data.
