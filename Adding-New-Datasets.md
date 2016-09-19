@@ -30,3 +30,11 @@ By convention, all NAICS industry columns should be text fields named *naics*.
 Like the industry (NAICS) codes, in Data USA the occupational data is built primarily around the SOC PUMS standard. For a complete listing of valid PUMS codes visit the SOC attribute list <https://api.datausa.io/attrs/soc/>. Also available as a secondary option are the BLS style SOC codes from <https://api.datausa.io/attrs/bls_soc/>. Again, for a dataset to be considered valid, it should either be completely contained by the list of PUMS SOC or completely contained by the list of BLS SOC codes (mixing the two lists is not considered valid). Every row of data in a new source should contain a SOC code that is present in the attribute data.
 
 By convention, all SOC occupation columns should be text fields named *soc*.
+
+
+## Classification of Instructional Programs (CIP)
+For data on educational majors, Data USA uses the 2010 CIP classification standard. A complete list of valid CIP codes and their descriptions may be found at <https://api.datausa.io/attrs/cip/>.
+
+When including CIP data, ensure that each CIP code is found in the CIP attribute list. 
+
+All CIP fields should be text fields named *cip*.
