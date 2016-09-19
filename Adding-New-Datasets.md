@@ -15,3 +15,9 @@ Geographic identifiers are special strings that denote different levels of the U
 |Tract|14000USXXAAADDDDDD|Where XX is a 2-digit FIPS state code and AAA is a 3-digit county code and DDDDD is a 5-digit tract code|
 
 By convention, all geography columns should be text fields named *geo*.
+
+
+## Industries (NAICS)
+Data USA is primarily built around the PUMS NAICS. For a full listing of all PUMS NAICS codes visit the attribute list at <https://api.datausa.io/attrs/naics/>. As a secondary option, data sets may also use BLS NAICS codes provided as an attribute list at <https://api.datausa.io/attrs/bls_naics/>.
+
+For a dataset to work appropriately, it should either be completely contained by the list of PUMS NAICS or completely contained by the list of BLS NAICS codes (mixing the two lists is considered invalid). Every row of data in a new source should correspond to a valid NAICS code (either PUMS or BLS) to be considered valid data. 
