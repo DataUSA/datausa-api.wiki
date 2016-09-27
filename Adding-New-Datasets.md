@@ -52,5 +52,5 @@ Certain new datasets may introduce new top-level attribute types. For instance a
 ## Attribute table format
 Each attribute table must consist (minimally) of two columns: "id" (text field) and "name" (text field). The table may contain as many more fields as needed but it *must* contain at least the id and name fields.
 
-## Support Hierarchical Sumlevel Filtering
+## Supporting Hierarchical Sumlevel Filtering for New Attributes
 In certain cases of attribute ID systems it will be useful to distinguish among different levels of detail among the raw data. Imagine an attribute could have two basic IDs types: children attributes that are the deepest level of detail in the data, and parent attributes that are a summation of multiple children attributes. If the ID nesting structure is simple (e.g. simply a truncation of digits) no additional work is required. However, if the ID nesting structure is not trivial -- that is, _not_ derivable from the IDs themselves), then the hierarchical relationship *must* be specified in the new attribute table. In these non-trivial cases, each row in the new attribute table should have a parent, grandparent great_grandparent etc. field for each attribute to identify its hierarchical relationships.
