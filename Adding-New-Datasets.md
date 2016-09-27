@@ -47,7 +47,7 @@ Occasionally, when working with a new dataset data may be provided in a classifi
 The crosswalk table should be of the format new_attr_name to existing_attr_name. For instance, if we were to crosswalk industrial codes to the ISIC classiciation we would create a crosswalk table that had two text columns: isic & naics. Note that attribute columns should always be represented as strings.
 
 # Adding New Top Level Attributes
-Certain new datasets may introduce new top-level attribute types. For instance a health dataset may include hospital level data. Instead of repeating the hospital name at each row the raw data, the raw data should include a reference to the hospital's ID and a new *attribute table* must be created.
+Certain new datasets may introduce new top-level attribute types. For instance a health dataset may include hospital level data. Instead of repeating the hospital name at each row the raw data, the raw data should include a reference to the hospital's ID and a new *attribute table* must be created and provided.
 
 ## Attribute table format
-Each attribute table must consist (minimally) of two columns: "id" (may be an integer or text) and "name" (text field).
+Each attribute table must consist (minimally) of two columns: "id" (may be an integer or text) and "name" (text field). The table may contain as many more fields as needed but it *must* contain at least the id and name fields.
