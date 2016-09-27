@@ -40,7 +40,7 @@ When including CIP data, ensure that each CIP code is found in the CIP attribute
 All CIP fields should be text fields named *cip*.
 
 # Crosswalking
-## When codes or classification systems don't align
+## When referencing existing entity codes or classification systems that don't align
 
 Occasionally, when working with a new dataset data may be provided in a classification system that does not match the Geographic, Occupation, Industry or Educational Course classification systems used in Data USA. In these instances, the way to proceed is to provide an additional table that maps the new codes to into the existing code space. An important element of any new crosswalk table is that every *existing* attribute should map to at least one *new* attribute if possible as this will allow the new data to be pulled in on every existing profile page.
 
