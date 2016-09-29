@@ -8,28 +8,17 @@
 Let's breakdown an example join API data call:
 
 ```
-http://api.datausa.io/api/join?show=cip&sumlevel=all
+https://api.datausa.io/api/join?required=income,adult_obesity&show=geo
 ```
 
-In its most basic form, all API calls required two parameters: a show variable and a sumlevel variable. In this example we are showing "cip" (aka CIP, Classification of Instructional Programs) across all sumlevels. CIP codes are available at four basic sumlevels: 2-digit (high level), 4 digit, 6-digit (most detailed) and all (2, 4 and 6).
+In its most basic form, join API calls required two parameters: a show variable and a required variable. In this example we are showing "geo" (aka geographic locations) across all sumlevels (in the join API by default if you do not specify sumlevels it will default to "all"). Note that in the results not all variables are available at all sumlevels across tables.
 
-If we only want the high level CIP codes, we could ask for:
-
-```
-http://api.datausa.io/api/?show=cip&sumlevel=2
-```
-
-If we look at the response, we are receiveing many columns. If we are only interested an a particular column we can ask for just that:
+To see only county-level data we could do:
 
 ```
-http://api.datausa.io/api/?show=cip&sumlevel=2&required=grads_total
+https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&sumlevel=county
 ```
 
-If we want multiple columns, we can provide a comma-separated list to required:
-
-```
-http://api.datausa.io/api/?show=cip&sumlevel=2&required=grads_men,grads_women
-```
 
 ## <a name="params" href="#params">Query Parameters</a>
 parameter|accepted values|description
