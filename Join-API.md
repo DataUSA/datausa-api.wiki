@@ -23,8 +23,7 @@ https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&sumlevel=
 ## <a name="params" href="#params">Query Parameters</a>
 parameter|accepted values|description
 :--|:--|:--
-force|schema_name.table_name ([Example](http://api.datausa.io/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5))|Forces the use of a particular data table.
-limit|integer|Limits the number of rows returned by the query.
+limit|integer|Limits the number of rows returned by the query. (default is 100)
 order|any available column name|Column name to use for ordering the resulting data array.
 show (required)|any available [attribute](Attribute API)|A comma-separated list of attributes to show in the query.
 sort|`desc` or `asc`|Changes the sort order of the returned data array.
