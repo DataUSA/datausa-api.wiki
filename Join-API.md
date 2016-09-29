@@ -32,62 +32,18 @@ where|[see documentation](#where)|Advanced filtering of columns, similar to the 
 year|`latest`, `oldest`, `all`, 4-digit year|Filters the returned data to the given year.
 display_names|0 or 1|Show attribute names in response
 
-## <a name="filter" href="#filter">Basic Filtering</a>
+## <a name="filter" href="#filter">Basic Join Queries</a>
 
-There are two main ways to filter rows in the DataUSA API. One way is through strict equality. For example, if you were looking at all top level NAICS:
-
-```
-http://api.datausa.io/api?show=naics&sumlevel=0
-```
-
-You could filter the results to only show data from NAICS code 23, by adding `&naics=23` to the URL:
+Previously we showed an example Join API call.
 
 ```
-http://api.datausa.io/api?show=naics&sumlevel=0&naics=23
+https://api.datausa.io/api/join?required=income,adult_obesity&show=geo
 ```
 
-This is true for any column: you may restrict API results to that column through strict equality by using **column_name**=**value**.
-
-## <a name="where" href="#where">Advanced Filtering</a>
-
-Sometimes, however, it's necessary to filter not merely by equality but by other mechanisms. Using the `where` query parameter provides access to more complicated expressions. The basic syntax of using where is: `&where**=column_name:condition`
-
-Let's say we wanted to filter the results of an API call to only show top-level industries containing more than an estimated 10M people in the workforce. Here is how we would write that:
+You can also filter the results to only show data from the latest year from each table:
 
 ```
-http://api.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:>10000000
+https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&year=latest
 ```
 
-Here is a list of the available expressions:
-
-expression|operator|example syntax|
----|---|---
-greater than|>|[&where=num_ppl:>10000000](http://api.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:>10000000)
-less than|<|[&where=num_ppl:<10000000](http://api.datausa.io/api/?show=naics&sumlevel=0&where=num_ppl:<10000000)
-string starts with|^|[&where=naics:^23](http://api.datausa.io/api/?show=naics&sumlevel=0&where=naics:^23)
-string ends with|$ (placed after text)|[&where=naics:3$](http://api.datausa.io/api/?show=naics&sumlevel=0&where=naics:3$)
-not equal (integer)|!|[&where=avg_wage_rank:!1](http://api.datausa.io/api/?show=naics&sumlevel=0&where=avg_wage_rank:!1&order=avg_wage_rank&required=avg_wage_rank)
-not equal (string)|str!|[&where=geo:str!04000US25](http://api.datausa.io/api/?show=geo&sumlevel=state&where=geo:str!04000US25)
-
-## <a name="subs" href="#subs">Substitutions</a>
-
-Sometimes, when requesting data for a specific attribute, the underlying dataset may only contain data for a higher level. For example, the [County Health Records (CHR)](#chr) dataset only contains geographies down to the county, so when requesting health data for a deeper geography the API will automatically find the closest parent. Take this example:
-
-```
-http://api.datausa.io/api/?show=geo&required=diabetes&sumlevel=all&geo=31000US14460
-```
-
-Here we are requesting the diabetes rate for the Boston-Cambridge-Newtown, MA-NH Metro Area, but because that depth is not available for this dataset, the API returns data for the state of Massachusetts. When looking at the JSON data that is returned, this substitution is passed as the `"subs"` key:
-
-```json
-{
-  "data": ...,
-  "headers": ...,
-  "source": ...,
-  "subs": {
-    "geo": "04000US25"
-  },
-  "logic": ...
-}
-```
-
+This will pull the latest data available for each variable.
