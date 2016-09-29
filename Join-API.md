@@ -91,7 +91,3 @@ Here we are requesting the diabetes rate for the Boston-Cambridge-Newtown, MA-NH
 }
 ```
 
-## <a name="limitations" href="#limitations">Limitations</a>
-The API mirrors the underlying aggregated table structure. Consequently, currently not all possible variables are available for simultaneous retrieval from the API. Check each dataset's table lists to understand supported variable combinations.
-
-
