@@ -1,7 +1,6 @@
 ## Contents
 * [Introduction](#intro)
 * [Query Parameters](#params)
-* [Download as CSV](#csv)
 
 ## <a name="intro" href="#intro">Introduction</a>
 
@@ -31,6 +30,7 @@ sumlevel (required)|any available sumlevel for the given attribute|This restrict
 required|any available column name|A comma-separated list of column names to be returned in the query.
 where|[see documentation](#where)|Advanced filtering of columns, similar to the WHERE clause on SQL.
 year|`latest`, `oldest`, `all`, 4-digit year|Filters the returned data to the given year.
+display_names|0 or 1|Show attribute names in response
 
 ## <a name="filter" href="#filter">Basic Filtering</a>
 
@@ -94,10 +94,4 @@ Here we are requesting the diabetes rate for the Boston-Cambridge-Newtown, MA-NH
 ## <a name="limitations" href="#limitations">Limitations</a>
 The API mirrors the underlying aggregated table structure. Consequently, currently not all possible variables are available for simultaneous retrieval from the API. Check each dataset's table lists to understand supported variable combinations.
 
-## <a name="csv" href="#csv">Download as CSV</a>
 
-To download the data as a CSV, simply add csv into the URL as follows:
-
-```
-http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_women
-```
