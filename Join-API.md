@@ -47,3 +47,14 @@ https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&year=late
 ```
 
 This will pull the latest data available for each variable.
+
+## <a name="filter" href="#filter">Advanced Join Query Syntax</a>
+
+If you wanted to filter based on associated information (say, you didn't only want the latest year) you can also use the <variable>.<variable in table>:<value> syntax as a filter in the *where* clause. For example:
+
+```
+https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&where=income.year:2013,adult_obesity.year:2016
+```
+
+This query selects the data looking at where income in 2013 and adult obesity in 2016. For a full list of table variables see the [variables endpoint](https://api.datausa.io/api/variables/).
+
