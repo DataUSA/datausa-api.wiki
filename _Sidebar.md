@@ -10,6 +10,7 @@
 	* [Limitations](Data API#limitations)
 	* [Download as CSV](Data API#csv)
 	* [Variables by Dataset](Data API#ipeds)
+* [[Join API]]
 * [Attribute API](Attribute API)
 	* [Finding Datasets](#data)
 	* [Attribute Types](#geo)
