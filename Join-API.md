@@ -1,6 +1,8 @@
 ## Contents
 * [Introduction](#intro)
 * [Query Parameters](#params)
+* [Advanced Filtering](#filter)
+* [Advanced Auto-crosswalking](#aac)
 
 ## <a name="intro" href="#intro">Introduction</a>
 
@@ -59,7 +61,7 @@ https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&where=inc
 
 This query selects the data looking at where income in 2013 and adult obesity in 2016. For a full list of table variables see the [variables endpoint](https://api.datausa.io/api/variables/).
 
-## Advanced Auto Crosswalking
+## <a name="aac" href="#aac">Advanced Auto Crosswalking</a>
 
 By default, joins between tables (with the exception of years columns) look for *exact* matches. So if one dataset has data only at the county level and another has data only the place level, you would not be able to join counties and places. There are instances where you may want to do something like this. For these instances you may use the "auto_crosswalk=1" flag. Here is are examples of the auto-crosswalking API.
 
