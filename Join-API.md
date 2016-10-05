@@ -61,4 +61,10 @@ This query selects the data looking at where income in 2013 and adult obesity in
 
 ## Advanced Auto Crosswalking
 
-By default, joins between tables (with the exception of years columns) look for *exact* matches. So if one dataset has data only at the county level and another has data only the place level, you would not be able to join counties and places. There are instances where you may want to do something like this. For these instances you may use the "auto_crosswalk=1" flag 
+By default, joins between tables (with the exception of years columns) look for *exact* matches. So if one dataset has data only at the county level and another has data only the place level, you would not be able to join counties and places. There are instances where you may want to do something like this. For these instances you may use the "auto_crosswalk=1" flag. Here is are examples of the auto-crosswalking API.
+
+```
+https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&auto_crosswalk=1&where=income.sumlevel:place,adult_obesity.sumlevel:county
+```
+
+To break this down: auto_crosswalk=1 enables the auto crosswalking feature. By default when crosswalking geographies, the crosswalk will produce a cross product join for every related geographic level. To filter the sumlevels of particular variables, we use the special \<variable\>.sumlevel:\<level\> syntax. In this case we restrict the income sumlevel to places and adult_obesity to counties.
