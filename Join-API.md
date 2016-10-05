@@ -31,6 +31,7 @@ required (required)|any available column name|A comma-separated list of column n
 where|[see documentation](#where)|Advanced filtering of columns, similar to the WHERE clause on SQL.
 year|`latest`, `oldest`, `all`, 4-digit year|Filters the returned data to the given year.
 display_names|0 or 1|Show attribute names in response
+auto_crosswalk|0 or 1|Perform an advanced auto-crosswalk join
 
 ## <a name="filter" href="#filter">Basic Join Queries</a>
 
@@ -58,3 +59,6 @@ https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&where=inc
 
 This query selects the data looking at where income in 2013 and adult obesity in 2016. For a full list of table variables see the [variables endpoint](https://api.datausa.io/api/variables/).
 
+## Advanced Auto Crosswalking
+
+By default, joins between tables (with the exception of years columns) look for *exact* matches. So if one dataset has data only at the county level and another has data only the place level, you would not be able to join counties and places. There are instances where you may want to do something like this. For these instances you may use the "auto_crosswalk=1" flag 
