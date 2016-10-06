@@ -3,7 +3,6 @@
 * [Query Parameters](#params)
 * [Basic Join Queries](#basic)
 * [Advanced Join Queries](#advq)
-* [Advanced Filtering](#filter)
 * [Advanced Auto-crosswalking](#aac)
 
 ## <a name="intro" href="#intro">Introduction</a>
