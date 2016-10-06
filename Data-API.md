@@ -15,6 +15,7 @@
   * [County Health Records (CHR)](#chr)
   * [Bureau of Economic Analysis (BEA)](#bea)
   * [County Business Patterns (CBP)](#cbp)
+* [All variables by table](#bytable)
 
 ## <a name="intro" href="#intro">Introduction</a>
 
@@ -772,3 +773,6 @@ Data USA contains data from the Input/Output tables published by the Bureau of E
 |ap_nf|annual payroll noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
 |emp|number of employees|
 |emp_nf|number of employees noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
+
+## <a name="bytable" href="#bytable">All variables by table</a>
+For a complete listing of all tables and their available variables, visit <https://api.datausa.io/api/variables/>
