@@ -1,6 +1,7 @@
 ## Contents
 * [Introduction](#intro)
 * [Query Parameters](#params)
+* [Basic Join Queries](#basic)
 * [Advanced Filtering](#filter)
 * [Advanced Auto-crosswalking](#aac)
 
@@ -35,7 +36,7 @@ year|`latest`, `oldest`, `all`, 4-digit year|Filters the returned data to the gi
 display_names|0 or 1|Show attribute names in response
 auto_crosswalk|0 or 1|Perform an advanced auto-crosswalk join
 
-## <a name="filter" href="#filter">Basic Join Queries</a>
+## <a name="basic" href="#basic">Basic Join Queries</a>
 
 Previously we showed an example Join API call.
 
