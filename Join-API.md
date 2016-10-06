@@ -2,6 +2,7 @@
 * [Introduction](#intro)
 * [Query Parameters](#params)
 * [Basic Join Queries](#basic)
+* [Advanced Join Queries](#advq)
 * [Advanced Filtering](#filter)
 * [Advanced Auto-crosswalking](#aac)
 
@@ -52,7 +53,7 @@ https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&year=late
 
 This will pull the latest data available for each variable.
 
-## <a name="filter" href="#filter">Advanced Join Query Syntax</a>
+## <a name="advq" href="#advq">Advanced Join Queries</a>
 
 If you wanted to filter based on associated information (say, you didn't only want the latest year) you can also use the <variable>.<variable in table>:<value> syntax as a filter in the *where* clause. For example:
 
