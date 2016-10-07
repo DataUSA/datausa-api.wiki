@@ -25,7 +25,7 @@ https://api.datausa.io/api/join?required=income,adult_obesity&show=geo&sumlevel=
 ## <a name="params" href="#params">Query Parameters</a>
 parameter|accepted values|description
 :--|:--|:--
-limit|integer|Limits the number of rows returned by the query. (default is 100)
+limit|integer|Limits the number of rows returned by the query. (Note that the default is 100 rows)
 order|any available column name|Column name to use for ordering the resulting data array.
 show (required)|any available [attribute](Attribute API)|A comma-separated list of attributes to show in the query.
 sort|`desc` or `asc`|Changes the sort order of the returned data array.
