@@ -33,8 +33,8 @@ sumlevel|any available sumlevel for the given attribute|This restricts the data 
 required (required)|any available column name|A comma-separated list of column names to be returned in the query.
 where|[see documentation](#where)|Advanced filtering of columns, similar to the WHERE clause on SQL.
 year|`latest`, `oldest`, `all`, 4-digit year|Filters the returned data to the given year.
-display_names|0 or 1|Show attribute names in response
-auto_crosswalk|0 or 1|Perform an advanced auto-crosswalk join
+display_names|0 or 1|Show attribute names in response (default 0, disabled)
+auto_crosswalk|0 or 1|Perform an advanced auto-crosswalk join (default 0, disabled)
 
 ## <a name="basic" href="#basic">Basic Join Queries</a>
 
