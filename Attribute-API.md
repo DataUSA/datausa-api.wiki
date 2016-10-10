@@ -69,7 +69,6 @@ name_long|the shortest version of the attribute name (ex. `Suffolk County`)
 display_name|cleaned names, used for profile page titles
 url_name|slug name used in URL structure
 sumlevel|attribute sumlevel
-image_path|path to profile image, relative to `http://datausa.io/static/img/splash/`
 image_link|link to image source on [flickr](https://www.flickr.com/)
 image_author|image credit from [flickr](https://www.flickr.com/)
 image_meta|any information about the image's content, if available
@@ -115,7 +114,6 @@ name_long|the shortest version of the attribute name
 url_name|slug name used in URL structure
 level|attribute sumlevel
 is_stem|whether or not the course is a STEM course (`1` for yes, `0` for no)
-image_path|path to profile image, relative to `http://datausa.io/static/img/splash/`
 image_link|link to image source on [flickr](https://www.flickr.com/)
 image_author|image credit from [flickr](https://www.flickr.com/)
 
@@ -139,7 +137,6 @@ url_name|slug name used in URL structure
 level|attribute sumlevel
 parent|parent attribute grouping, if applicable (otherwise it will reference itself)
 grandparent|highest attribute grouping, if applicable (otherwise it will reference itself)
-image_path|path to profile image, relative to `http://datausa.io/static/img/splash/`
 image_link|link to image source on [flickr](https://www.flickr.com/)
 image_author|image credit from [flickr](https://www.flickr.com/)
 
@@ -164,7 +161,6 @@ level|attribute sumlevel
 parent|parent attribute grouping, if applicable (otherwise it will reference itself)
 grandparent|grandparent attribute grouping, if applicable (otherwise it will reference itself)
 great_grandparent|highest attribute grouping, if applicable (otherwise it will reference itself)
-image_path|path to profile image, relative to `http://datausa.io/static/img/splash/`
 image_link|link to image source on [flickr](https://www.flickr.com/)
 image_author|image credit from [flickr](https://www.flickr.com/)
 
