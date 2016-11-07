@@ -22,7 +22,13 @@ Geographic identifiers are special strings that denote different levels of the U
 |Metropolitan Statistical Area|31000USCCCCC|Where CCCCC is a 5-digit MSA code|
 |Tract|14000USXXAAADDDDDD|Where XX is a 2-digit FIPS state code and AAA is a 3-digit county code and DDDDD is a 5-digit tract code|
 
-By convention, all geography columns should be text fields named *geo*.
+By convention, all geography columns should be text fields named *geo*. For example:
+
+|geo|income|
+|---|---|
+|04000US25|58000|
+|04000US36|57000|
+|05000US2511000|52000|
 
 
 ## Industries (NAICS)
