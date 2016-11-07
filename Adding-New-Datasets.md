@@ -1,5 +1,11 @@
 # Overview
 
+## General Guidelines
+* All column names should be lower case and use only alphanumeric characters or underscores.
+* All data should be prepared in .CSV format
+* For every column in a CSV file, there should be an accompanying data dictionary including a sentence describing what the column represents and mentioning the units any measurement.
+* Every desired geographic level must be pre-aggregated: if it is not in the data, it will be not shown on the site. 
+
 ## Part I: Integrating with Existing Attributes
 Data USA is built around four major types of data: geographies, occupations, industries and educational courses. In order to integrate new data with existing data in the platform, it is important that the data are linkable. Below are details on how each one of the four major data types are structured and how they should be structured for any new data source.
 
