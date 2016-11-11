@@ -36,6 +36,24 @@
 |native born|Foreign Born,Native Born|nativity_foreign,nativity_us|
 |race ethnicity|Black Population,Hispanic Population,White Population,Asian Population|pop_black,pop_latino,pop_white,pop_asian|
 |citizen|Citizenship|us_citizens|
+|gini|Gini|gini|
+|inequality|Gini|gini|
+|hispanic|Hispanic Population|pop_latino|
+|latino|Hispanic Population|pop_latino|
+|black|Black Population|pop_black|
+|white|White Population|pop_white|
+|asian|Asian Population|pop_asian|
+|bicycle|Bicycle to Work|transport_bicycle|
+|bikers|Bicycle to Work|transport_bicycle|
+|cyclist|Bicycle to Work|transport_bicycle|
+|carpool|Carpool to Work|transport_carpooled|
+|public transit|Public Transit to Work|transport_publictrans|
+|drive|Drove Alone to Work|transport_drove|
+|cars|Drove Alone to Work|transport_drove|
+|drivers|Drove Alone to Work|transport_drove|
+|taxi|Taxi to Work|transport_taxi|
+|motorcycle|Motorcycled to Work|transport_motorcycle|
+|walk|Walked to Work|transport_walked|
 |african|African Speakers|num_speakers|
 |other slavic|Other Slavic Speakers|num_speakers|
 |scandinavian|Scandinavian Speakers|num_speakers|
@@ -93,7 +111,6 @@
 |south central asia specified|People Born in South Central Asia - Not Specified|num_over5|
 |other asia specified|People Born in Other Asia - Not Specified|num_over5|
 |west indies|People Born in West Indies|num_over5|
-|caribbean- specified|People Born in Caribbean- Not Specified|num_over5|
 |south america|People Born in South America|num_over5|
 |americas- specified|People Born in Americas- Not Specified|num_over5|
 |commonwealth northern mariana islands|People Born in Commonwealth Of The Northern Mariana Islands|num_over5|
@@ -186,7 +203,6 @@
 |salvadorans|People Born in El Salvador|num_over5|
 |finns|People Born in Finland|num_over5|
 |eritreans|People Born in Eritrea|num_over5|
-|georgians|People Born in Georgia|num_over5|
 |guyanese|People Born in Guyana|num_over5|
 |indians|People Born in India|num_over5|
 |italians|People Born in Italy|num_over5|
