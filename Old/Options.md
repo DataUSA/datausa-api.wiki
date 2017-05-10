@@ -1,1 +1,1 @@
-This page has been moved to [here](Data API#params).
+This page has been moved to [here](Data-API#params).

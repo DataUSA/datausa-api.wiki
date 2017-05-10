@@ -1,1 +1,1 @@
-This page has been moved to [here](Attribute API#geo).
+This page has been moved to [here](Attribute-API#geo).

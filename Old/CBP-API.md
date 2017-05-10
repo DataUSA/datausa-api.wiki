@@ -1,1 +1,1 @@
-This page has been moved to [here](Data API#cbp).
+This page has been moved to [here](Data-API#cbp).

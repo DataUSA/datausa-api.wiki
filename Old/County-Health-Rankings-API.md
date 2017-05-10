@@ -1,1 +1,1 @@
-This page has been moved to [here](Data API#chr).
+This page has been moved to [here](Data-API#chr).

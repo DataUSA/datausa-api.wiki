@@ -54,7 +54,7 @@ http://api.datausa.io/attrs/geo/?sumlevel=state
 
 ## <a name="data" href="#data">Finding Datasets</a>
 
-In order to find which datasets contain which attributes, it is possible to perform a call directly to the logic layer of the [Data API](Data API):
+In order to find which datasets contain which attributes, it is possible to perform a call directly to the logic layer of the [Data API](Data-API):
 ```
 http://api.datausa.io/api/logic/?show=geo&sumlevel=all
 ```
@@ -104,7 +104,7 @@ http://api.datausa.io/api/?show=geo&sumlevel=county&required=pop&geo=31000US1042
 
 ## <a name="cip" href="#cip">Courses (cip)</a>
 
-Course data is based upon the 2010 CIP standard. They represent instructional programs and can be found in both [IPEDS](Data API#ipeds) and [ACS PUMS](Data API#pums) data.
+Course data is based upon the 2010 CIP standard. They represent instructional programs and can be found in both [IPEDS](Data-API#ipeds) and [ACS PUMS](Data-API#pums) data.
 
 column name|description
 ---|---
@@ -184,7 +184,7 @@ name|full name
 
 column name|description
 ---|---
-id|[unique O*NET ID](Data API#onet)
+id|[unique O*NET ID](Data-API#onet)
 name|full name
 parent|parent group name
 avg_value|average value
@@ -214,8 +214,8 @@ url|main website of university, if available
 is_stem|whether or not the university contains STEM majors (`1` for yes, `0` for no)
 county|[county ID](#geo)
 state|[state ID](#geo)
-lat|latitute coordinate reported by [IPEDS](Data API#ipeds)
-lng|longitude coordinate reported by [IPEDS](Data API#ipeds)
+lat|latitute coordinate reported by [IPEDS](Data-API#ipeds)
+lng|longitude coordinate reported by [IPEDS](Data-API#ipeds)
 id|unique ID
 msa|[MSA ID](#geo)
 

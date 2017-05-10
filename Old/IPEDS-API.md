@@ -1,1 +1,1 @@
-This page has been moved to [here](Data API#ipeds).
+This page has been moved to [here](Data-API#ipeds).

@@ -51,7 +51,7 @@ parameter|accepted values|description
 force|schema_name.table_name ([Example](http://api.datausa.io/api/?show=geo&sumlevel=state&force=pums_1yr.ygo&limit=5))|Forces the use of a particular data table.
 limit|integer|Limits the number of rows returned by the query.
 order|any available column name|Column name to use for ordering the resulting data array.
-show (required)|any available [attribute](Attribute API)|A comma-separated list of attributes to show in the query.
+show (required)|any available [attribute](Attribute-API)|A comma-separated list of attributes to show in the query.
 sort|`desc` or `asc`|Changes the sort order of the returned data array.
 sumlevel (required)|any available sumlevel for the given attribute|This restricts the data fetched to only display the specified sumlevel(s). If more than one "show" attribute is specified, sumlevel must be a comma-separated list with a value for each attribute.
 required|any available column name|A comma-separated list of column names to be returned in the query.
@@ -135,9 +135,9 @@ http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_wome
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|cip|[course ID](Attribute API#cip)|
-|university|[university ID](Attribute API#university)|
-|sector|[sector ID](Attribute API#sector)|
+|cip|[course ID](Attribute-API#cip)|
+|university|[university ID](Attribute-API#university)|
+|sector|[sector ID](Attribute-API#sector)|
 |oos_tuition|out of state tuition|
 |oos_fee|out of state fee|
 |state_tuition|in-state tuition|
@@ -156,8 +156,8 @@ http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_wome
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|university|[university ID](Attribute API#university)|
-|geo_id|[location ID](Attribute API#geo)|
+|university|[university ID](Attribute-API#university)|
+|geo_id|[location ID](Attribute-API#geo)|
 |enrolled_nonresident|enrolled non-residents|
 |enrolled_hawaiian|enrolled hawaiian|
 |enrolled_unknown|enrolled unknown Race|
@@ -176,10 +176,10 @@ http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_wome
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|university|[university ID](Attribute API#university)|
-|cip|[course ID](Attribute API#cip)|
-|degree|[degree ID](Attribute API#degree)|
-|geo_id|[location ID](Attribute API#geo)|
+|university|[university ID](Attribute-API#university)|
+|cip|[course ID](Attribute-API#cip)|
+|degree|[degree ID](Attribute-API#degree)|
+|geo_id|[location ID](Attribute-API#geo)|
 |grads_total|total graduates|
 |grads_men|men graduates|
 |grads_women|women graduates|
@@ -291,7 +291,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |age|median Age|
 |pop|population|
 |non_us_citizens|percentage of population that are Non-US Citizens|
@@ -312,7 +312,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |conflict_total|total number of Veterans|
 |conflict_wwii|total number of World War II Veterans|
 |conflict_korea|total number of Korean War Veterans|
@@ -327,7 +327,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |income_black|median income for Black people|
 |income_native|median income for Native American people|
 |income_asian|median income for Asian people|
@@ -343,7 +343,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |income_under10|number of households whose income is $10K or less|
 |income_10to15|number of households whose income is between $10-15K|
 |income_15to20|number of households whose income is between $15-20K|
@@ -371,7 +371,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |nativity_foreign|number of foreign born (non-Native citizens)|
 |nativity_foreign_under5|population of Foreign born people under the age of 5|
 |nativity_foreign_5to17|foreign born people 5-17 years old|
@@ -404,7 +404,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |income_below_poverty|population living below the poverty line, for whom poverty status is determined|
 |pop_poverty_status|population for whom poverty status is determined|
 |poverty_female|females with income below poverty level|
@@ -442,7 +442,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |poverty_asian|asian population below poverty level|
 |poverty_white|white population below poverty level|
 |poverty_black|black population below poverty level|
@@ -460,7 +460,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |propertytax_less800|owner-occupied housing units with a mortgage and property taxes less than $800|
 |propertytax_800to1500|owner-occupied housing units with a mortgage and property taxes $800-$1,499|
 |propertytax_1500to2000|owner-occupied housing units with a mortgage and property taxes $1,500-$1,999|
@@ -475,7 +475,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |propertyval_less10k|number of units with property value less than $10,000|
 |propertyval_10kto15k|$10,000 to $14,999|
 |propertyval_15kto20k|$15,000 to $19,999|
@@ -508,7 +508,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |pop_native|population that is American Indian and Alaska Native|
 |pop_black|population that is Black or African American|
 |pop_white|population that is White|
@@ -525,7 +525,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |households_renter_occupied|number of renter-occupied households|
 |households_owner_occupied|number of owner-occupied households|
 |households|number of households|
@@ -537,7 +537,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |transport_bicycle|number of workers who commute by bicycle|
 |transport_carpooled|number of workers who commute by carpool|
 |transport_drove|number of workers who commute by driving alone?|
@@ -556,7 +556,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |travel_less5|number of households whose commute time is less than 5 minutes|
 |travel_5to9|number of households whose commute time is 5-9 minutes|
 |travel_10to14|number of households whose commute time is 10-14 minutes|
@@ -579,7 +579,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |vehicles_none|households with no vehicles|
 |vehicles_1|households with 1 vehicle|
 |vehicles_2|households with 2 vehicles|
@@ -595,7 +595,7 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
+|geo|[location ID](Attribute-API#geo)|
 |num_emp|number of employees|
 |num_emp_rca|[RCA](https://en.wikipedia.org/wiki/Revealed_comparative_advantage) metric based on the number of employees in a given year and geography for a particular industry|
 
@@ -606,8 +606,8 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
-|language|[language ID](Attribute API#language)|
+|geo|[location ID](Attribute-API#geo)|
+|language|[language ID](Attribute-API#language)|
 |num_speakers|number of speakers of the language|
 
 #### ygo_med_earnings
@@ -617,8 +617,8 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
-|acs_occ|[occupation ID](Attribute API#soc)|
+|geo|[location ID](Attribute-API#geo)|
+|acs_occ|[occupation ID](Attribute-API#soc)|
 |med_earnings|median earnings|
 
 #### ygo_num_emp
@@ -628,8 +628,8 @@ Data USA provides a view onto several American Community survey data tables. The
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo)|
-|acs_occ|[occupation ID](Attribute API#soc)|
+|geo|[location ID](Attribute-API#geo)|
+|acs_occ|[occupation ID](Attribute-API#soc)|
 |num_emp|number of employees|
 |num_emp_male|number of male employees|
 |num_emp_female|number of female employees|
@@ -644,7 +644,7 @@ We crosswalk the O*NET codes to CIP codes using data from the [National Crosswal
 
 |column name|description|
 |---|---|
-|cip|[course ID](Attribute API#cip)|
+|cip|[course ID](Attribute-API#cip)|
 |skill|O*NET skill identifier|
 |value|value describing the importance of the skill to the course|
 |value_rca|RCA calculation for the skill value|
@@ -655,7 +655,7 @@ We use the level values (SCALEID=LV) for each skill. In addition the values prov
 
 |column name|description|
 |---|---|
-|soc|[occupation ID](Attribute API#soc)|
+|soc|[occupation ID](Attribute-API#soc)|
 |skill|O*NET Skill identifier|
 |value|value describing the importance of the skill to the course|
 |value_rca|RCA calculation for the skill value|
@@ -666,7 +666,7 @@ Data USA contains growth projections for industries and occupations, as well as 
 #### Industry Growth
 |column name|description|
 |---|---|
-|naics|[industry ID](Attribute API#naics)|
+|naics|[industry ID](Attribute-API#naics)|
 |emp_2002_thousands|number of employees in 2002 (in thousands)|
 |emp_2012_thousands|number of employees in 2012 (in thousands)|
 |emp_2022_thousands|number of employees in 2022 (in thousands)|
@@ -674,7 +674,7 @@ Data USA contains growth projections for industries and occupations, as well as 
 #### Occupation Growth
 |column name|description|
 |---|---|
-|soc|[occupation ID](Attribute API#soc)|
+|soc|[occupation ID](Attribute-API#soc)|
 |emp_2012_thousands|number of employees in 2012 (in thousands)|
 |emp_2022_thousands|number of employees in 2022 (in thousands)|
 
@@ -682,7 +682,7 @@ Data USA contains growth projections for industries and occupations, as well as 
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|naics|[industry ID](Attribute API#naics)|
+|naics|[industry ID](Attribute-API#naics)|
 |employees_thousands|employees (in thousands)|
 |avg_hrly_earnings|average hourly earnings|
 |avg_wkly_hrs|average weekly hours|
@@ -693,7 +693,7 @@ Data USA contains data from the University of Wisconsin's County Health Rankings
 |column name|description|
 |---|---|
 |year|4-digit year value|
-|geo|[location ID](Attribute API#geo) (State or County)|
+|geo|[location ID](Attribute-API#geo) (State or County)|
 |primary_care_physicians|ratio of the population to total primary care physicians|
 |dentists|ratio of the county population to total dentists in the county|
 |mental_health_providers|ratio of the county population to the number of mental health providers including psychiatrists, psychologists, licensed clinical social workers, counselors, marriage and family therapists and advanced practice nurses specializing in mental health care|
@@ -766,8 +766,8 @@ Data USA contains data from the Input/Output tables published by the Bureau of E
 |column name|description|
 |---|---|
 |year|year|
-|geo|[location ID](Attribute API#geo) (Nation, State, County)|
-|naics|[industry ID](Attribute API#naics)|
+|geo|[location ID](Attribute-API#geo) (Nation, State, County)|
+|naics|[industry ID](Attribute-API#naics)|
 |est|number of establishments|
 |ap|annual payroll
 |ap_nf|annual payroll noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|

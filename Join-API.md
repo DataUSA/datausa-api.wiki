@@ -27,7 +27,7 @@ parameter|accepted values|description
 :--|:--|:--
 limit|integer|Limits the number of rows returned by the query. (Note that the default is 100 rows)
 order|any available column name|Column name to use for ordering the resulting data array.
-show (required)|any available [attribute](Attribute API)|A comma-separated list of attributes to show in the query.
+show (required)|any available [attribute](Attribute-API)|A comma-separated list of attributes to show in the query.
 sort|`desc` or `asc`|Changes the sort order of the returned data array.
 sumlevel|any available sumlevel for the given attribute|This restricts the data fetched to only display the specified sumlevel(s). If more than one "show" attribute is specified, sumlevel must be a comma-separated list with a value for each attribute. (default is "all" levels)
 required (required)|any available column name|A comma-separated list of column names to be returned in the query.

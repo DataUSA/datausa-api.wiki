@@ -1,1 +1,1 @@
-This page has been moved to [here](Attribute API).
+This page has been moved to [here](Attribute-API).
