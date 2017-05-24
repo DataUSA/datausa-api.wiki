@@ -78,6 +78,17 @@ image_meta|any information about the image's content, if available
 http://api.datausa.io/attrs/geo/04000US25/parents
 ```
 
+#### Containing (children) Geographies
+```
+http://api.datausa.io/attrs/geo/04000US25/children/
+```
+
+#### Containing (children) Geographies With Sumlevel Filter
+Showing places within Massachusetts.
+```
+http://api.datausa.io/attrs/geo/04000US25/children/?sumlevel=160
+```
+
 #### Neighboring Geographies
 ```
 http://api.datausa.io/attrs/geo/04000US25/neighbors/
