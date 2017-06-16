@@ -789,16 +789,16 @@ yg_reimbursements
 |total_reimbursements_b|Total reimbursements per enrollee (price, age, sex & race-adjusted)|
 | hospital_reimbursements_a |Hospital & skilled nursing facility reimbursements per enrollee (age, sex & race-adjusted)|
 | hospital_reimbursements_b |Total number of Medicare Part A hospital reimbursements (price, age, sex & race-adjusted)|
-| physician_reimbursements_a ||
-| physician_reimbursements_b ||
-| outpatient_reimbursements_a ||
-| outpatient_reimbursements_b ||
-| home_health_reimbursements_a ||
-| home_health_reimbursements_b ||
-| hospice_reimbursements_a ||
-| hospice_reimbursements_b ||
-| medical_equip_reimbursements_a ||
-| medical_equip_reimbursements_b ||
+| physician_reimbursements_a |Physician reimbursements per enrollee (age, sex & race-adjusted)|
+| physician_reimbursements_b |Physician reimbursements per enrollee (price, age, sex & race-adjusted)|
+| outpatient_reimbursements_a |Outpatient facility reimbursements per enrollee (age, sex & race-adjusted)|
+| outpatient_reimbursements_b |Outpatient facility reimbursements per enrollee (price, age, sex & race-adjusted)|
+| home_health_reimbursements_a |Home health agency reimbursements per enrollee (age, sex & race-adjusted)|
+| home_health_reimbursements_b |Home health agency reimbursements per enrollee (price, age, sex & race-adjusted)|
+| hospice_reimbursements_a |Hospice reimbursements per enrollee (age, sex & race-adjusted)|
+| hospice_reimbursements_b |Hospice reimbursements per enrollee (price, age, sex & race-adjusted)|
+| medical_equip_reimbursements_a |Durable medical equipment reimbursements per enrollee (age, sex & race-adjusted)|
+| medical_equip_reimbursements_b |Durable medical equipment reimbursements per enrollee (price, age, sex & race-adjusted)|
 
 ## <a name="cbp" href="#cbp">County Business Patterns (CBP)</a>
 
