@@ -820,28 +820,27 @@ yg_prim_care_access
 | patients_diabetic_medicare_enrollees_65_75_hemoglobin_black |Total number of Black Medicare enrollees having hemoglobin test|
 | patients_diabetic_medicare_enrollees_65_75_hemoglobin_white |Total number of Non-Black Medicare enrollees having hemoglobin test|
 | patients_diabetic_medicare_enrollees_65_75_eye_exam_total |Total number of diabetic Medicare enrollees between age 65 and 75 having eye exam|
-| patients_diabetic_medicare_enrollees_65_75_eye_exam_black |Total number of diabetic Black Medicare enrollees between age 65 and 75 having eye exam|
-| patients_diabetic_medicare_enrollees_65_75_eye_exam_white |Total number of diabetic Non-Black Medicare enrollees between age 65 and 75 having eye exam|
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_black |Total number of black diabetic Medicare enrollees between age 65 and 75 having eye exam|
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_white |Total number of non-black diabetic Medicare enrollees between age 65 and 75 having eye exam|
 | patients_diabetic_medicare_enrollees_65_75_lipid_test_total |Total number of diabetic Medicare enrollees between age 65 and 75 having lipids test|
-| patients_diabetic_medicare_enrollees_65_75_lipid_test_black |Total number of diabetic Black Medicare enrollees between age 65 and 75 having lipids test|
-| patients_diabetic_medicare_enrollees_65_75_lipid_test_white |Total number of diabetic Non-Black Medicare enrollees between age 65 and 75 having lipids test|
-| number_of_females_enrolled_67_69_total ||
-| number_of_females_enrolled_67_69_black ||
-| number_of_females_enrolled_67_69_white ||
-| patients_females_67_69_having_mammogram_total ||
-| patients_females_67_69_having_mammogram_black ||
-| patients_females_67_69_having_mammogram_white ||
-| beneficiaries_part_a_eligible_total ||
-| beneficiaries_part_a_eligible_black ||
-| beneficiaries_part_a_eligible_white ||
-| leg_amputations_per_1000_enrollees_total ||
-| leg_amputations_per_1000_enrollees_black ||
-| leg_amputations_per_1000_enrollees_white ||
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_black |Total number of black diabetic Medicare enrollees between age 65 and 75 having lipids test|
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_white |Total number of non-black diabetic Medicare enrollees between age 65 and 75 having lipids test|
+| number_of_females_enrolled_67_69_total |Number of female Medicare enrollees age 67-69|
+| number_of_females_enrolled_67_69_black |Number of black female Medicare enrollees age 67-69|
+| number_of_females_enrolled_67_69_white |Number of non-black female Medicare enrollees age 67-69|
+| patients_females_67_69_having_mammogram_total |Female Medicare enrollees age 67-69 having at least one mammogram over a two-year period|
+| patients_females_67_69_having_mammogram_black |Black female Medicare enrollees age 67-69 having at least one mammogram over a two-year period|
+| patients_females_67_69_having_mammogram_white |Non-black female Medicare enrollees age 67-69 having at least one mammogram over a two-year period|
+| beneficiaries_part_a_eligible_total |Number of Medicare beneficiaries (Part A eligible)|
+| beneficiaries_part_a_eligible_black |Number of black Medicare beneficiaries (Part A eligible)|
+| beneficiaries_part_a_eligible_white |Number of non-black Medicare beneficiaries (Part A eligible)|
+| leg_amputations_per_1000_enrollees_total |Leg amputations per 1,000 Medicare enrollees|
+| leg_amputations_per_1000_enrollees_black |Leg amputations per 1,000 black Medicare enrollees|
+| leg_amputations_per_1000_enrollees_white |Leg amputations per 1,000 non-black Medicare enrollees|
 | discharges_for_ambulatory_conditions_per_1000_total |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, total|
 | discharges_for_ambulatory_conditions_per_1000_black |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, black|
 | discharges_for_ambulatory_conditions_per_1000_white |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, non-black|
-
-| beneficiaries_part_a_eligible_total ||
+| beneficiaries_part_a_eligible_total |Number of Medicare beneficiaries (Part A eligible)|
 | medicare_beneficiaries_total ||
 
 ## <a name="cbp" href="#cbp">County Business Patterns (CBP)</a>
