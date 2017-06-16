@@ -785,10 +785,10 @@ yg_reimbursements
 |year|year|
 |geo|[location ID](Attribute-API#geo) (Nation, State, County)|
 |total_medicare_enrollees |Total number of Medicare Enrollees|
-|total_reimbursements_a |Total number of Medicare Part A reimbursements|
-|total_reimbursements_b|Total number of Medicare Part B reimbursements|
-| hospital_reimbursements_a |Total number of Medicare Part A hospital reimbursements|
-| hospital_reimbursements_b |Total number of Medicare Part A hospital reimbursements|
+|total_reimbursements_a |Total reimbursements per enrollee (age, sex & race-adjusted)|
+|total_reimbursements_b|Total reimbursements per enrollee (price, age, sex & race-adjusted)|
+| hospital_reimbursements_a |Hospital & skilled nursing facility reimbursements per enrollee (age, sex & race-adjusted)|
+| hospital_reimbursements_b |Total number of Medicare Part A hospital reimbursements (price, age, sex & race-adjusted)|
 | physician_reimbursements_a ||
 | physician_reimbursements_b ||
 | outpatient_reimbursements_a ||
