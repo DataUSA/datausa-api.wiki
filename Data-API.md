@@ -800,6 +800,49 @@ yg_reimbursements
 | medical_equip_reimbursements_a |Durable medical equipment reimbursements per enrollee (age, sex & race-adjusted)|
 | medical_equip_reimbursements_b |Durable medical equipment reimbursements per enrollee (price, age, sex & race-adjusted)|
 
+
+yg_prim_care_access
+
+|column name|description|
+|---|---|
+|year|year|
+|geo|[location ID](Attribute-API#geo) (Nation, State, County)|
+| medicare_beneficiaries_total ||
+| medicare_beneficiaries_black ||
+| patients_with_one_ambulatory_visit_to_pc_total ||
+| patients_with_one_ambulatory_visit_to_pc_black ||
+| patients_with_one_ambulatory_visit_to_pc_white ||
+| diabetic_medicare_enrollees_65_75_total ||
+| diabetic_medicare_enrollees_65_75_black ||
+| diabetic_medicare_enrollees_65_75_white ||
+| patients_diabetic_medicare_enrollees_65_75_hemoglobin_total ||
+| patients_diabetic_medicare_enrollees_65_75_hemoglobin_black ||
+| patients_diabetic_medicare_enrollees_65_75_hemoglobin_white ||
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_total ||
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_black ||
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_white ||
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_total ||
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_black ||
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_white ||
+| number_of_females_enrolled_67_69_total ||
+| number_of_females_enrolled_67_69_black ||
+| number_of_females_enrolled_67_69_white ||
+| patients_females_67_69_having_mammogram_total ||
+| patients_females_67_69_having_mammogram_black ||
+| patients_females_67_69_having_mammogram_white ||
+| beneficiaries_part_a_eligible_total ||
+| beneficiaries_part_a_eligible_black ||
+| beneficiaries_part_a_eligible_white ||
+| leg_amputations_per_1000_enrollees_total ||
+| leg_amputations_per_1000_enrollees_black ||
+| leg_amputations_per_1000_enrollees_white ||
+| discharges_for_ambulatory_conditions_per_1000_total |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, total|
+| discharges_for_ambulatory_conditions_per_1000_black |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, black|
+| discharges_for_ambulatory_conditions_per_1000_white |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, white|
+
+| beneficiaries_part_a_eligible_total ||
+| medicare_beneficiaries_total ||
+
 ## <a name="cbp" href="#cbp">County Business Patterns (CBP)</a>
 
 |column name|description|
