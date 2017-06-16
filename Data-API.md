@@ -807,14 +807,15 @@ yg_prim_care_access
 |---|---|
 |year|year|
 |geo|[location ID](Attribute-API#geo) (Nation, State, County)|
-| medicare_beneficiaries_total ||
-| medicare_beneficiaries_black ||
+| medicare_beneficiaries_total |Total # of Medicare enrollees |
+| medicare_beneficiaries_black |Total # of Black Medicare enrollees  |
+| medicare_beneficiaries_white |Total # of Non-Black Medicare enrollees  |
 | patients_with_one_ambulatory_visit_to_pc_total ||
 | patients_with_one_ambulatory_visit_to_pc_black ||
 | patients_with_one_ambulatory_visit_to_pc_white ||
-| diabetic_medicare_enrollees_65_75_total ||
-| diabetic_medicare_enrollees_65_75_black ||
-| diabetic_medicare_enrollees_65_75_white ||
+| diabetic_medicare_enrollees_65_75_total |Total # of diabetic Medicare enrollees between age 65 and 75 having eye exam|
+| diabetic_medicare_enrollees_65_75_black |Total # of diabetic Black Medicare enrollees between age 65 and 75 having eye exam|
+| diabetic_medicare_enrollees_65_75_white |Total # of diabetic Non-Black Medicare enrollees between age 65 and 75 having eye exam|
 | patients_diabetic_medicare_enrollees_65_75_hemoglobin_total |Total # of Medicare enrollees having hemoglobin test|
 | patients_diabetic_medicare_enrollees_65_75_hemoglobin_black |Total # of Black Medicare enrollees having hemoglobin test|
 | patients_diabetic_medicare_enrollees_65_75_hemoglobin_white |Total # of Non-Black Medicare enrollees having hemoglobin test|
