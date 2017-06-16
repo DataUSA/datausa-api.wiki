@@ -815,15 +815,15 @@ yg_prim_care_access
 | diabetic_medicare_enrollees_65_75_total ||
 | diabetic_medicare_enrollees_65_75_black ||
 | diabetic_medicare_enrollees_65_75_white ||
-| patients_diabetic_medicare_enrollees_65_75_hemoglobin_total ||
-| patients_diabetic_medicare_enrollees_65_75_hemoglobin_black ||
-| patients_diabetic_medicare_enrollees_65_75_hemoglobin_white ||
-| patients_diabetic_medicare_enrollees_65_75_eye_exam_total ||
-| patients_diabetic_medicare_enrollees_65_75_eye_exam_black ||
-| patients_diabetic_medicare_enrollees_65_75_eye_exam_white ||
-| patients_diabetic_medicare_enrollees_65_75_lipid_test_total ||
-| patients_diabetic_medicare_enrollees_65_75_lipid_test_black ||
-| patients_diabetic_medicare_enrollees_65_75_lipid_test_white ||
+| patients_diabetic_medicare_enrollees_65_75_hemoglobin_total |Total # of Medicare enrollees having hemoglobin test|
+| patients_diabetic_medicare_enrollees_65_75_hemoglobin_black |Total # of Black Medicare enrollees having hemoglobin test|
+| patients_diabetic_medicare_enrollees_65_75_hemoglobin_white |Total # of Non-Black Medicare enrollees having hemoglobin test|
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_total |Total # of diabetic Medicare enrollees between age 65 and 75 having eye exam|
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_black |Total # of diabetic Black Medicare enrollees between age 65 and 75 having eye exam|
+| patients_diabetic_medicare_enrollees_65_75_eye_exam_white |Total # of diabetic Non-Black Medicare enrollees between age 65 and 75 having eye exam|
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_total |Total # of diabetic Medicare enrollees between age 65 and 75 having lipids test|
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_black |Total # of diabetic Black Medicare enrollees between age 65 and 75 having lipids test|
+| patients_diabetic_medicare_enrollees_65_75_lipid_test_white |Total # of diabetic Non-Black Medicare enrollees between age 65 and 75 having lipids test|
 | number_of_females_enrolled_67_69_total ||
 | number_of_females_enrolled_67_69_black ||
 | number_of_females_enrolled_67_69_white ||
@@ -838,7 +838,7 @@ yg_prim_care_access
 | leg_amputations_per_1000_enrollees_white ||
 | discharges_for_ambulatory_conditions_per_1000_total |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, total|
 | discharges_for_ambulatory_conditions_per_1000_black |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, black|
-| discharges_for_ambulatory_conditions_per_1000_white |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, white|
+| discharges_for_ambulatory_conditions_per_1000_white |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, non-black|
 
 | beneficiaries_part_a_eligible_total ||
 | medicare_beneficiaries_total ||
