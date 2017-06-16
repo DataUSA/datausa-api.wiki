@@ -778,6 +778,28 @@ yg_post_discharge
 |patients_having_an_ambulatory_visit_within_14_days|Patients of patients who require medical procedures within 2 weeks that can be performed on an outpatient basis|
 |patients_having_an_emergency_room_visit_within_30_days|Patients of patients who require an emergency room visit within 30 days of discharge|
 
+yg_reimbursements
+
+|column name|description|
+|---|---|
+|year|year|
+|geo|[location ID](Attribute-API#geo) (Nation, State, County)|
+|total_medicare_enrollees |Total number of Medicare Enrollees|
+|total_reimbursements_a |Total number of Medicare Part A reimbursements|
+|total_reimbursements_b|Total number of Medicare Part B reimbursements|
+| hospital_reimbursements_a |Total number of Medicare Part A hospital reimbursements|
+| hospital_reimbursements_b |Total number of Medicare Part A hospital reimbursements|
+| physician_reimbursements_a ||
+| physician_reimbursements_b ||
+| outpatient_reimbursements_a ||
+| outpatient_reimbursements_b ||
+| home_health_reimbursements_a ||
+| home_health_reimbursements_b ||
+| hospice_reimbursements_a ||
+| hospice_reimbursements_b ||
+| medical_equip_reimbursements_a ||
+| medical_equip_reimbursements_b ||
+
 ## <a name="cbp" href="#cbp">County Business Patterns (CBP)</a>
 
 |column name|description|
