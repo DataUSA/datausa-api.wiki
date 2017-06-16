@@ -14,7 +14,7 @@
   * [Bureau of Labor and Statistics (BLS)](#bls)
   * [County Health Records (CHR)](#chr)
   * [Bureau of Economic Analysis (BEA)](#bea)
-  * [Dartmouth](#dartmouth)
+  * [Dartmouth Atlas of Health](#dartmouth)
   * [County Business Patterns (CBP)](#cbp)
 
 * [All variables by table](#bytable)
