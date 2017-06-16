@@ -841,7 +841,7 @@ yg_prim_care_access
 | discharges_for_ambulatory_conditions_per_1000_black |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, black|
 | discharges_for_ambulatory_conditions_per_1000_white |Number of hospital discharges for ambulatory sensitive conditions per 1000 medicare enrollees, non-black|
 | beneficiaries_part_a_eligible_total |Number of Medicare beneficiaries (Part A eligible)|
-| medicare_beneficiaries_total ||
+| medicare_beneficiaries_total|Number of Medicare beneficiaries |
 
 ## <a name="cbp" href="#cbp">County Business Patterns (CBP)</a>
 
