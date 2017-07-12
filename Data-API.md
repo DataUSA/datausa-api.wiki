@@ -766,13 +766,13 @@ Data USA contains data from the Input/Output tables published by the Bureau of E
 
 ## <a name="dartmouth" href="#dartmouth">Dartmouth Atlas of Health</a>
 
-yg_post_discharge
+ygc_post_discharge
 
 |column name|description|
 |---|---|
 |year|year|
 |geo|[location ID](Attribute-API#geo) (Nation, State, County)|
-|patients_in_cohort|The number of patients who qualified |
+|cohort|Cohort (AMI, pneumonia, CHF, surgical, medical) |
 |patients_readmitted_within_30_days_of_discharge|Patients of patients who return back to hospital within 30 days after discharge|
 |patients_seeing_a_primary_care_physician_within_14_days|Patients of patients who see a primary care physician 2 weeks after discharge|
 |patients_having_an_ambulatory_visit_within_14_days|Patients of patients who require medical procedures within 2 weeks that can be performed on an outpatient basis|
