@@ -18,7 +18,7 @@
   * [County Business Patterns (CBP)](#cbp)
 
 * [All variables by table](#bytable)
-
+* [Data coming soon](#preview)
 ## <a name="intro" href="#intro">Introduction</a>
 
 Let's breakdown an example data call:
@@ -858,3 +858,46 @@ yg_prim_care_access
 
 ## <a name="bytable" href="#bytable">All variables by table</a>
 For a complete listing of all tables and their available variables, visit <https://api.datausa.io/api/variables/>
+
+
+## <a name="preview" href="#preview">Data Coming Soon</a>
+
+### Undergraduate Admissions by Institution
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|university|[University ID](Attribute-API#university)|
+|applicants_total|Coming soon...|
+|applicants_men|Coming soon...|
+|applicants_women|Coming soon...|
+|admissions_total|Coming soon...|
+|admissions_men|Coming soon...|
+|admissions_women|Coming soon...|
+|enrolled_total|Coming soon...|
+|enrolled_men|Coming soon...|
+|enrolled_women|Coming soon...|
+|enrolled_ft_total|Coming soon...|
+|enrolled_ft_men|Coming soon...|
+|enrolled_ft_women|Coming soon...|
+|enrolled_pt_total|Coming soon...|
+|enrolled_pt_men|Coming soon...|
+|enrolled_pt_women|Coming soon...|
+|sub_sat_scores_num|Coming soon...|
+|sub_act_scores_num|Coming soon...|
+|sub_sat_scores_pct|Coming soon...|
+|sub_act_scores_pct|Coming soon...|
+|sat_cr_25|Coming soon...|
+|sat_cr_75|Coming soon...|
+|sat_math_25|Coming soon...|
+|sat_math_75|Coming soon...|
+|sat_writing_25|Coming soon...|
+|sat_writing_75|Coming soon...|
+|act_composite_25|Coming soon...|
+|act_composite_75|Coming soon...|
+|act_english_25|Coming soon...|
+|act_english_75|Coming soon...|
+|act_math_25|Coming soon...|
+|act_math_75|Coming soon...|
+|act_writing_25|Coming soon...|
+|act_writing_75|Coming soon...|
