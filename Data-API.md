@@ -913,3 +913,15 @@ For a complete listing of all tables and their available variables, visit <https
 |_cohort_size_|Enrollment in year t-4 or t-2 for 4/2 year institutions respectively|
 |_num_finishers_|Number of student who completed degree within 150% of completion time|
 |_grad_rate_|Percentage of cohort completing degree within 150% of completion time|
+
+### Retention Rate Data
+
+Descriptions for columns in this table come directly from IPEDS.
+
+|column name|description|
+|---|---|
+|**year**|4-digit year value|
+|**university**|[University ID](Attribute-API#university)|
+| _retention_rate_pt_ |The part-time retention rate is the percent of the (fall part-time cohort from the prior year minus exclusions from the fall part-time cohort) that re-enrolled at the institution as either full- or part-time in the current year|
+|_retention_rate_ft_|The full-time retention rate is the percent of the (fall full-time cohort from the prior year minus exclusions from the fall full-time cohort) that re-enrolled at the institution as either full- or part-time in the current year|
+|_student_faculty_ratio_|Student-to-faculty ratio - Total FTE students not in graduate or professional programs divided by total FTE instructional staff not teaching in graduate or professional programs.|
