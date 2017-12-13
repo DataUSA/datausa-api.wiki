@@ -910,6 +910,6 @@ For a complete listing of all tables and their available variables, visit <https
 |**university**|[University ID](Attribute-API#university)|
 |**sex**|[Sex](Attribute-API#sex)||
 |**ipeds_race**|Coming soon...|
-|_cohort_size_|Coming soon...|
-|_num_finishers_|Coming soon...|
-|_grad_rate_|Coming soon...|
+|_cohort_size_|Enrollment in year t-4 or t-2 for 4/2 year institutions respectively|
+|_num_finishers_|Number of student who completed degree within 150% of completion time|
+|_grad_rate_|Percentage of cohort completing degree within 150% of completion time|
