@@ -901,3 +901,15 @@ For a complete listing of all tables and their available variables, visit <https
 |act_math_75|Coming soon...|
 |act_writing_25|Coming soon...|
 |act_writing_75|Coming soon...|
+
+### Graduation Rate Data
+
+|column name|description|
+|---|---|
+|**year**|4-digit year value|
+|**university**|[University ID](Attribute-API#university)|
+|**sex**|[Sex](Attribute-API#sex)||
+|**ipeds_race**|Coming soon...|
+|_cohort_size_|Coming soon...|
+|_num_finishers_|Coming soon...|
+|_grad_rate_|Coming soon...|
