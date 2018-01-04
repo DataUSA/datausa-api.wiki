@@ -925,3 +925,17 @@ Descriptions for columns in this table come directly from IPEDS.
 | _retention_rate_pt_ |The part-time retention rate is the percent of the (fall part-time cohort from the prior year minus exclusions from the fall part-time cohort) that re-enrolled at the institution as either full- or part-time in the current year|
 |_retention_rate_ft_|The full-time retention rate is the percent of the (fall full-time cohort from the prior year minus exclusions from the fall full-time cohort) that re-enrolled at the institution as either full- or part-time in the current year|
 |_student_faculty_ratio_|Student-to-faculty ratio - Total FTE students not in graduate or professional programs divided by total FTE instructional staff not teaching in graduate or professional programs.|
+
+### FAF data
+
+Descriptions for columns in this table come directly from IPEDS.
+
+|column name|description|
+|---|---|
+|**year**|4-digit year value|
+|**origin_geo**|Origin geography|
+|**destination_geo**|Destination geography|
+|**transportation_mode**|Mode of Transportation|
+|**sctg**|SCTG product code|
+|tons|Tonnage of goods|
+|millions_of_2012_dollars|Value of goods in millions of 2012 dollars|
