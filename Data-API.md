@@ -926,7 +926,7 @@ Descriptions for columns in this table come directly from IPEDS.
 |_retention_rate_ft_|The full-time retention rate is the percent of the (fall full-time cohort from the prior year minus exclusions from the fall full-time cohort) that re-enrolled at the institution as either full- or part-time in the current year|
 |_student_faculty_ratio_|Student-to-faculty ratio - Total FTE students not in graduate or professional programs divided by total FTE instructional staff not teaching in graduate or professional programs.|
 
-### FAF data
+### Freight Analysis Framework (FAF) data
 
 Descriptions for columns in this table come directly from IPEDS.
 
