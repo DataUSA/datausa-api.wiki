@@ -16,6 +16,7 @@
   * [Bureau of Economic Analysis (BEA)](#bea)
   * [Dartmouth Atlas of Health](#dartmouth)
   * [County Business Patterns (CBP)](#cbp)
+  * [Opiods Data](#opiods)
 
 * [All variables by table](#bytable)
 * [Data coming soon](#preview)
@@ -855,6 +856,29 @@ yg_prim_care_access
 |ap_nf|annual payroll noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
 |emp|number of employees|
 |emp_nf|number of employees noise flag (see [CBP methodology](http://www.census.gov/econ/cbp/methodology.htm))|
+
+## <a name="opiods" href="#opiods">Opiods</a>
+|column name|description|
+|---|---|
+|year|year|
+|geo|[location ID](Attribute-API#geo) (Nation, State, County)|
+|opioid_overdose_deathrate_ageadjusted|Opioid overdose death rate per 100,000 population (age-adjusted)|
+
+|column name|description|
+|---|---|
+|year|year|
+|geo|[location ID](Attribute-API#geo) (Nation, State, County)|
+|drug_overdose_ageadjusted|All drugs overdose death rate per 100,000 population (age-adjusted)|
+
+|column name|description|
+|---|---|
+|year|year|
+|geo|[location ID](Attribute-API#geo) (Nation, State, County)|
+|non_medical_use_of_pain_relievers| Nonmedical use of prescription pain relievers in the past year among people aged 12 or older, by region and state: percentages, annual averages based on combined 2012 to 2014 NSDUHs|
+|non_medical_use_of_pain_relievers_lci|Lower Confidence Interval|
+|non_medical_use_of_pain_relievers_uci|Upper Confidence Interval|
+
+
 
 ## <a name="bytable" href="#bytable">All variables by table</a>
 For a complete listing of all tables and their available variables, visit <https://api.datausa.io/api/variables/>
