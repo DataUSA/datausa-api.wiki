@@ -223,11 +223,11 @@ http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_wome
 |total_expenses|Total expenses as represented by F1D02, F2B02 and F3B02 from IPEDS|
 |total_salaries|Total salaries as represented by F1C192, F2E132, and F3E072 from IPEDS|
 |endowment_value_fiscal_year_end|Total endowment at fiscal year year as represented by F1H02 and F1H02|
-|investment_income||
-|research_total||
-|federal_grants_and_contracts||
-|state_grants_and_contracts||
-|local_grants_and_contracts||
+|investment_income|Income on investments represented by F1B17, F2D10, F3D05|
+|research_total|Total spending on research represented by F1C021, F2E021, F3E02A1|
+|federal_grants_and_contracts|Total value of federal grants and contracts based on F1B02, F2D05, F3D02B|
+|state_grants_and_contracts|State grants and contracts based on: F1B03, F2D06, F3D03B|
+|local_grants_and_contracts|Local grants and contracts based on: F1B04A, F2D07, F3D03D|
 |private_grants||
 |pell_grants||
 |other_federal_grants||
