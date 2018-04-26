@@ -214,6 +214,27 @@ http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_wome
 |grads_nonresident_men|non-resident men graduates|
 |grads_hispanic_women|hispanic women graduates|
 
+#### University Financials
+
+|column name|description|
+|---|---|
+|year|4-digit year value|
+|university|[university ID](Attribute-API#university)|
+|total_expenses|Total expenses as represented by F1D02, F2B02 and F3B02 from IPEDS|
+|total_salaries|Total salaries as represented by F1C192, F2E132, and F3E072 from IPEDS|
+|endowment_value_fiscal_year_end|Total endowment at fiscal year year as represented by F1H02 and F1H02|
+|investment_income||
+|research_total||
+|federal_grants_and_contracts||
+|state_grants_and_contracts||
+|local_grants_and_contracts||
+|private_grants||
+|pell_grants||
+|other_federal_grants||
+|state_grants||
+|local_grants||
+|tuition_and_fees||
+
 ## <a name="pums" href="#pums">ACS PUMS</a>
 
 column name|description
