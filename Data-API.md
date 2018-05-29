@@ -156,23 +156,7 @@ http://api.datausa.io/api/csv/?show=cip&sumlevel=2&required=grads_men,grads_wome
 
 #### Enrollment
 
-|column name|description|
-|---|---|
-|year|4-digit year value|
-|university|[university ID](Attribute-API#university)|
-|geo_id|[location ID](Attribute-API#geo)|
-|enrolled_nonresident|enrolled non-residents|
-|enrolled_hawaiian|enrolled hawaiian|
-|enrolled_unknown|enrolled unknown Race|
-|enrolled_men|enrolled men|
-|enrolled_multiracial|enrolled multiracial|
-|enrolled_hispanic|enrolled hispanic|
-|enrolled_black|enrolled black|
-|enrolled_asian|enrolled asian|
-|enrolled_white|enrolled white|
-|enrolled_total|enrolled total|
-|enrolled_native|enrolled native|
-|enrolled_women|enrolled women|
+(5/29/18) Updated documentation on expanded enrollment data coming soon
 
 #### Graduates
 
