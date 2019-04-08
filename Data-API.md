@@ -1,4 +1,6 @@
 ## Contents
+Legacy PUMS API:
+
 * [Introduction](#intro)
 * [Query Parameters](#params)
 * [Basic Filtering](#filter)
@@ -20,6 +22,7 @@
 
 * [All variables by table](#bytable)
 * [Data coming soon](#preview)
+* [New PUMS MOE Metholdogy](#new-moe)
 ## <a name="intro" href="#intro">Introduction</a>
 
 Let's breakdown an example data call:
@@ -968,3 +971,7 @@ Descriptions for columns in this table come directly from IPEDS.
 |**sctg**|SCTG product code|
 |tons|Tonnage of goods|
 |millions_of_2012_dollars|Value of goods in millions of 2012 dollars|
+
+
+## <a name="new-moe" href="#new-moe">New PUMS MOE Methodology</a>
+Moving forward, the PUMS margins of error will be calculated using a modified version of ACS' generalized approximation formula instead of the previous replicate weight method. The trade-off is that this less computational intense methodology will allow us to provide deeper cuts to the PUMS data while still retaining an element of the margin of error.
