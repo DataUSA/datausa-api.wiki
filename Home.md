@@ -1,6 +1,8 @@
-The Data USA API allows users to access slices of data across multiple government sources. Data is available in both JSON and CSV formats.
+**⚠️ Deprecated ⚠️: The API that this documentation refers to (api.datausa.io) went into legacy mode in November 2018, and was be replaced by a newer version of the API with access to new & expanded data: [https://datausa.io/about/api/](https://datausa.io/about/api/)**
 
-**PLEASE NOTE: The existing Data USA API (api.datausa.io) will go into legacy mode starting in November 2018 and will be replaced by a newer version of the API with access to new & expanded data.**
+---
+
+The Data USA API allows users to access slices of data across multiple government sources. Data is available in both JSON and CSV formats.
 
 ## Endpoints
 There are 3 different endpoints for the API, each one fulfilling a different role of extracting data from the site:
